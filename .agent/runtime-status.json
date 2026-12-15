@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T15:13:00.853957+00:00",
+  "checked_at": "2026-12-15T16:09:43.026081+00:00",
   "checks": [
     {
       "name": "readme",
@@ -14,7 +14,7 @@
   "consecutive_failed_checks": 0,
   "domain_checkpoints": [
     {
-      "age_seconds": 218.853957,
+      "age_seconds": 3621.026081,
       "domain": "engineering",
       "fresh": true,
       "status": "partial"
@@ -26,7 +26,7 @@
     "publish": "verify_in_workflow_log",
     "verify": "partial"
   },
-  "inspected_revision": "d68d0bb8de652f724c775a7ac77b609d3c752b50",
+  "inspected_revision": "0946153b3c452f33e33151135a3dca2fca69ef66",
   "last_passing_checks_revision": null,
   "lessons": [
     "A recent heartbeat does not establish source freshness or product correctness.",
@@ -39,9 +39,9 @@
   },
   "next_task": "Repair failed checks, then recover missing/stale domain checkpoints.",
   "owner": "infrastructure",
-  "previous_checked_at": "2026-12-15T14:46:52.338858+00:00",
+  "previous_checked_at": "2026-12-15T15:13:00.853957+00:00",
   "repository": "sp33dracerx/Scepscrap",
   "schema_version": 1,
   "status": "partial",
-  "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49572846391"
+  "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49585458163"
 }
