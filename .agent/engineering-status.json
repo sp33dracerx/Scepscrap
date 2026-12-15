@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T21:13:36.310Z",
+  "checked_at": "2026-12-15T22:12:34.260Z",
   "status": "checked_no_change",
-  "inspected_revision": "b8daec19ec5bd874fbe4250c1f2cb1bd9e42ddab",
+  "inspected_revision": "e37748d853c3b7c06f2079a8074f1909cd19f901",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "deployed_shared_runtime",
+      "name": "recent_hosted_ci",
       "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49648500612",
-      "scope": "Pinned runtime rejection suite and actual inventory product checks; published runtime checked_no_change"
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49648969941",
+      "scope": "Latest hosted checks inspected; no product edits or certificate queries"
     },
     {
-      "name": "consumer_pin_bytes",
-      "result": "matched",
-      "revision": "267e7a486c53603aa1c9cbd7271f7582d213281e"
+      "name": "owned_head_inspection",
+      "result": "passed",
+      "scope": "Current owned non-archived repository and head verified"
     }
   ],
   "source_freshness": {
@@ -50,7 +50,7 @@
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain offline inventory; preserve current shared pin. Next toolkit task is offline commissioning evidence/retest revisions with explicit current/superseded states.",
+  "next_task": "Maintain offline inventory and current shared runtime pin; toolkit next rotates to offline critical-load curtailment simulation.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
