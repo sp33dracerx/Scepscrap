@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T18:12:50+00:00",
-  "status": "partial",
-  "inspected_revision": "1980789592d7693bce2be8351c966b384292583c",
+  "checked_at": "2026-12-15T19:09:22+00:00",
+  "status": "changed_verified",
+  "inspected_revision": "3ae3b0e246da238876dfe75d82441c37b500f34b",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -25,6 +25,13 @@
       "name": "hosted_behavior_ci",
       "result": "passed",
       "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49612008483"
+    },
+    {
+      "name": "shared_runtime_behavior",
+      "result": "passed",
+      "exit_code": 0,
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49623420627",
+      "scope": "Deployed runtime executed the real inventory suite; empty suites rejected by shared regression"
     }
   ],
   "source_freshness": {
@@ -34,7 +41,7 @@
     "scope": "Technical documentation read; no certificate or live-source access"
   },
   "evidence": {
-    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49585458163",
+    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49623420627",
     "inventory": {
       "verified_commit": "db5572eeaa746e59f38a64c899bc6ba05739785d",
       "blobs": {
@@ -50,22 +57,22 @@
         "https://docs.python.org/3.12/library/urllib.parse.html",
         "https://docs.python.org/3.12/library/html.parser.html"
       ]
-    }
+    },
+    "pinned_harness_revision": "183a5548be3ff19f653e51836e722d5423067700"
   },
   "publication": {
-    "scope": "offline inventory code, seven tests, MIT license, engineering instructions, README and separate read-only CI",
+    "scope": "Verified offline inventory plus deployed shared-runtime behavior contract",
     "verification": "Public blobs matched tested local bytes; actual hosted CI passed"
   },
   "unresolved_gaps": [
-    "Pinned shared runtime still hardcodes Scepscrap as a legacy example and does not run its new product suite.",
-    "Candidate links do not establish certificate contents, validity, trust or enrollment support."
+    "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Register Scepscrap as a tested product in the shared harness with zero-test and successful-behavior regressions; publish, update all five pins, verify deployed runtime and then revise the legacy classification documentation.",
+  "next_task": "Maintain offline inventory behavior; coordinate original non-destructive workbook-copy implementation and test contract in excel-copy.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
   ],
-  "task_graph": "Recovered checkpoint -> primary parsing documentation -> bounded origin contract -> implementation/tests/CLI -> privacy/license review -> public blob match and CI; shared runtime registration remains pending",
+  "task_graph": "Inventory published and byte-verified -> real behavior and zero-suite regressions -> shared harness published -> consumer pin verified -> deployed product checks passed; domain checkpoint refreshed",
   "attempts": {
     "implementation": 1,
     "connector_publication": 1,
