@@ -20,7 +20,7 @@ HTML is limited to 1 MiB of UTF-8 and 10000 anchors; resolved URLs are limited t
 
 ## Verification, sources and rights
 
-Seven synthetic tests cover resolution, origin/default ports, credentials/schemes, fragments/entities/deduplication, ignored HTML base/scripts, invalid hrefs/base URLs, limits and actual CLI behavior. Read-only CI runs the tests using a pinned checkout action. The separate hourly shared runtime currently classifies this repository as a legacy example and does not yet execute these product tests; its partial status must remain until that behavior contract is deliberately upgraded and deployed. A successful workflow is not certificate-validation evidence.
+Seven synthetic tests cover resolution, origin/default ports, credentials/schemes, fragments/entities/deduplication, ignored HTML base/scripts, invalid hrefs/base URLs, limits and actual CLI behavior. Read-only CI runs the tests using a pinned checkout action. The separate hourly shared runtime also executes this product suite using a checked pinned harness revision. Empty suites fail instead of passing from a test-looking filename. Actual deployed behavior evidence is recorded in .agent/engineering-status.json. A successful workflow is not certificate-validation evidence.
 
 Primary Python 3.12 documentation read 2026-12-15:
 
