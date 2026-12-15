@@ -1,27 +1,34 @@
-# Define the URL of the SCEP server
-$URL = "https://example.com"
+# Offline certificate-link inventory
 
-# Invoke the web request to get the HTML content
-$response = Invoke-WebRequest -Uri $URL
+Original Python 3.10+ standard-library CLI/API for extracting candidate PEM links from local HTML. No install step or third-party package is required. This replaces the README-only example with runnable code and synthetic behavior checks. It is not a SCEP client: it does not enroll, fetch, parse, trust or validate certificates, or operate equipment.
 
-# Parse the HTML content to find certificate information
-$certificates = $response.ParsedHtml.getElementsByTagName("a") | Where-Object { $_.href -like "*.pem" }
+```sh
+printf '<a href="ca.pem">Example</a>' > sample.html
+python3 cert_links.py sample.html --base-url https://example.test/certs/index.html
+python3 -m unittest discover -s tests -v
+```
 
-# Create an array to store certificate information
-$certInfo = @()
+The JSON `urls` list contains `https://example.test/certs/ca.pem`. `network_requests` is always 0 and `certificate_contents_verified` is false. The API is `cert_links.inventory(html_text, base_url)`; it returns an object with sorted unique candidate URLs, anchor and rejected-anchor counts. API input errors raise ValueError. CLI success exits 0, including an empty inventory; invalid files, UTF-8 or limits exit 2 with stderr diagnostics and no JSON output.
 
-# Iterate through each certificate and extract its details
-foreach ($cert in $certificates) {
-    $certUrl = $URL + $cert.href
-    $certName = $cert.innerText
-    $certInfo += [PSCustomObject]@{
-        Name = $certName
-        URL = $certUrl
-    }
-}
+## Explicit URL and parser contract
 
-# Export the certificate information to a CSV file
-$certInfo | Export-Csv -Path "SCEP_Certificates.csv" -NoTypeInformation
+The supplied base must be an absolute HTTP or HTTPS URL with an ASCII DNS/IPv4-style hostname, valid optional port, no credentials, query or fragment. IPv6, raw Unicode/IDN hostnames, trailing-dot hosts, whitespace, controls, backslashes and malformed percent escapes are unsupported. No DNS lookup occurs.
 
-# Display a message indicating the CSV export is complete
-Write-Host "SCEP certificate information exported to SCEP_Certificates.csv"
+Only literal anchor elements with exactly one nonempty href are considered. Relative links resolve against the supplied base; HTML base elements are ignored. After resolution, the scheme, lowercased hostname and effective port must equal the base origin. Default ports are normalized; cross-origin links, credential-bearing URLs and other schemes are rejected. The path must literally end in .pem, case-insensitively. Query strings are retained, fragments removed, and serialized URLs deduplicated/sorted. Percent escapes are not decoded or normalized; equivalent encodings can remain distinct. Duplicate accepted anchors count as seen but are not rejected. Rejected anchors include non-PEM, missing/ambiguous hrefs and disallowed URLs.
+
+HTML is limited to 1 MiB of UTF-8 and 10000 anchors; resolved URLs are limited to 2048 characters. The parser accepts imperfect HTML and is not a browser DOM or HTML conformance validator. Truncated/malformed markup can produce an incomplete inventory; no completeness claim is made. Script/style contents are not executed. There is no CSV output, live crawling, redirect policy, certificate-content inspection or SCEP protocol support. A .pem suffix does not establish that a file is a certificate; PEM may contain other data. This output is not a safe-fetch authorization policy. Keep private HTML and sensitive query parameters out of public examples and inventories.
+
+## Verification, sources and rights
+
+Seven synthetic tests cover resolution, origin/default ports, credentials/schemes, fragments/entities/deduplication, ignored HTML base/scripts, invalid hrefs/base URLs, limits and actual CLI behavior. Read-only CI runs the tests using a pinned checkout action. The separate hourly shared runtime currently classifies this repository as a legacy example and does not yet execute these product tests; its partial status must remain until that behavior contract is deliberately upgraded and deployed. A successful workflow is not certificate-validation evidence.
+
+Primary Python 3.12 documentation read 2026-12-15:
+
+- https://docs.python.org/3.12/library/urllib.parse.html : relative URL joining can select an absolute external origin, and parsing alone is not validation. This implementation adds explicit origin and syntax rules.
+- https://docs.python.org/3.12/library/html.parser.html : anchor attributes and character references are parsed through HTMLParser callbacks. Its permissive parsing is distinct from browser rendering.
+
+Original implementation, tests and documentation are MIT licensed; see LICENSE. No third-party code, source text, datasets or certificate material copied. Documentation is referenced rather than redistributed; public availability alone is not redistribution permission. No API credentials, rate limits, source measurement/publication timestamps or live-service validation apply because this tool is offline. See AGENTS.md and .agent/engineering-status.json for engineering instructions and the exact next task.
+
+## Changelog
+
+0.1.0, 2026-12-15: add bounded offline JSON CLI/API, original MIT license, seven behavior tests and pinned read-only CI. Live crawling and certificate/SCEP validation remain unimplemented.
