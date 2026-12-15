@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T22:12:34.260Z",
+  "checked_at": "2026-12-15T23:10:28.348Z",
   "status": "checked_no_change",
-  "inspected_revision": "e37748d853c3b7c06f2079a8074f1909cd19f901",
+  "inspected_revision": "d37ba7abdca9721eb4444885118d1ce0ed38b439",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "recent_hosted_ci",
+      "name": "latest_hosted_ci",
       "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49648969941",
-      "scope": "Latest hosted checks inspected; no product edits or certificate queries"
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49660602179",
+      "scope": "Recent checks inspected; no source changes or certificate queries"
     },
     {
-      "name": "owned_head_inspection",
+      "name": "ownership_head_and_issue_inspection",
       "result": "passed",
-      "scope": "Current owned non-archived repository and head verified"
+      "scope": "Owned non-archived head and no open issues inspected"
     }
   ],
   "source_freshness": {
@@ -50,7 +50,7 @@
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain offline inventory and current shared runtime pin; toolkit next rotates to offline critical-load curtailment simulation.",
+  "next_task": "Maintain offline inventory and shared runtime pin; next engineering node is workbook range/dimension validation.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
