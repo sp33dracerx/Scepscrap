@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-15T15:09:22+00:00",
+  "status": "partial",
+  "inspected_revision": "b1fc3a68b2e277b6dfead35957b460e5a776e02f",
+  "execution": "scheduled_engineering",
+  "checks": [
+    {
+      "name": "repository_audit",
+      "result": "passed",
+      "findings": "README example and pinned hourly workflow only; no executable product or behavior tests; no AGENTS.md or license found in inspected tree"
+    },
+    {
+      "name": "workflow_contract",
+      "result": "passed",
+      "pinned_harness_revision": "59172bf8c21cb7f08208c54185faa1b2a353dab0"
+    },
+    {
+      "name": "product_behavior",
+      "result": "not_run",
+      "reason": "no_runnable_product_test_contract"
+    }
+  ],
+  "source_freshness": {
+    "upstream_fetch": null,
+    "measurement": null,
+    "publication": null,
+    "scope": "static repository audit only; no external service queried"
+  },
+  "evidence": {
+    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49567142298"
+  },
+  "publication": {
+    "scope": ".agent/engineering-status.json only",
+    "verification": "compare published blob against checked local bytes after commit"
+  },
+  "unresolved_gaps": [
+    "README enumerates PEM links in HTML; this does not implement or validate the SCEP protocol.",
+    "Static review: naive URL concatenation and ParsedHtml portability require a bounded offline parsing contract."
+  ],
+  "next_task": "Implement original offline HTML certificate-link inventory with proper URL resolution, explicit host/scheme rules, synthetic fixtures and license; do not claim SCEP enrollment support."
+}
