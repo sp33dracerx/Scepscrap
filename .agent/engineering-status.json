@@ -1,37 +1,20 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T19:09:22+00:00",
-  "status": "changed_verified",
-  "inspected_revision": "3ae3b0e246da238876dfe75d82441c37b500f34b",
+  "checked_at": "2026-12-15T20:09:43.270Z",
+  "status": "checked_no_change",
+  "inspected_revision": "d53ccc95d44888357613e96cd3297de74d798b85",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "offline_product_tests",
+      "name": "hosted_runtime_inspection",
       "result": "passed",
-      "tests": 7,
-      "command": "python3 -m unittest discover -s tests -v"
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49624233165",
+      "scope": "Existing actual product checks passed; engineering checkpoint fresh at execution; runtime published checked_no_change"
     },
     {
-      "name": "actual_cli",
+      "name": "repository_health_inspection",
       "result": "passed",
-      "scope": "synthetic local HTML success and malformed UTF-8 exit 2"
-    },
-    {
-      "name": "public_bytes",
-      "result": "matched",
-      "scope": "source, tests, README, license, AGENTS and read-only CI"
-    },
-    {
-      "name": "hosted_behavior_ci",
-      "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49612008483"
-    },
-    {
-      "name": "shared_runtime_behavior",
-      "result": "passed",
-      "exit_code": 0,
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49623420627",
-      "scope": "Deployed runtime executed the real inventory suite; empty suites rejected by shared regression"
+      "scope": "Fresh head and status inspected, no open issues; no source changes or live certificate queries"
     }
   ],
   "source_freshness": {
@@ -41,7 +24,7 @@
     "scope": "Technical documentation read; no certificate or live-source access"
   },
   "evidence": {
-    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49623420627",
+    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49624233165",
     "inventory": {
       "verified_commit": "db5572eeaa746e59f38a64c899bc6ba05739785d",
       "blobs": {
@@ -61,13 +44,13 @@
     "pinned_harness_revision": "183a5548be3ff19f653e51836e722d5423067700"
   },
   "publication": {
-    "scope": "Verified offline inventory plus deployed shared-runtime behavior contract",
-    "verification": "Public blobs matched tested local bytes; actual hosted CI passed"
+    "scope": "engineering heartbeat only",
+    "verification": "Compare remote checkpoint after publication"
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain offline inventory behavior; coordinate original non-destructive workbook-copy implementation and test contract in excel-copy.",
+  "next_task": "Maintain offline inventory; coordinate excel-copy shared-runtime registration with isolated dependencies and nonempty tests; preserve current shared pin until verified replacement.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
