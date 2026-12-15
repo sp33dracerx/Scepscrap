@@ -1,30 +1,19 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T16:10:08+00:00",
+  "checked_at": "2026-12-15T17:12:53+00:00",
   "status": "partial",
-  "inspected_revision": "efcd24e732ca064bd81741619c122dc696bba9fa",
+  "inspected_revision": "fb5eab59cefeecb69cc25cb769c319811aa730b1",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "repository_audit",
-      "result": "passed",
-      "findings": "README example and pinned hourly workflow only; no executable product or behavior tests; no AGENTS.md or license found in inspected tree"
-    },
-    {
-      "name": "workflow_contract",
-      "result": "passed",
-      "pinned_harness_revision": "e3355f187accbe4a8279dc26b7b28221a5ebe706"
+      "name": "current_repository_tree_and_recent_ci",
+      "result": "checked_no_change",
+      "findings": "No executable product or behavior tests added; recent workflow completed successfully, runtime product status remains partial"
     },
     {
       "name": "product_behavior",
       "result": "not_run",
       "reason": "no_runnable_product_test_contract"
-    },
-    {
-      "name": "runtime_validation_upgrade",
-      "result": "verified_published",
-      "revision": "e3355f187accbe4a8279dc26b7b28221a5ebe706",
-      "scope": "workflow-only pin change; product remains unverified"
     }
   ],
   "source_freshness": {
