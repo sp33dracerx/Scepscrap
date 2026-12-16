@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T17:12:44.824Z",
+  "checked_at": "2026-12-16T17:16:47.085Z",
   "status": "changed_verified",
-  "inspected_revision": "22944748344a0216fdba35aa2fa2f587d6edd96f",
+  "inspected_revision": "3012b167bfb26b537cb0d9faa34ef62e9a7fce74",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -16,9 +16,9 @@
       "scope": "13 local product tests including6 new methods/actual CLI0/2. Eight assertions failed before; first post-fix suite passed. Public source/test hashes match checked bytes; hosted13 passed49855802827."
     },
     {
-      "name": "runtime",
-      "result": "inspected",
-      "scope": "Prior16:14UTC inventory7-product report predates correction; fresh13-test dispatch pending. No network/certificate checks."
+      "name": "deployed_runtime",
+      "result": "passed",
+      "scope": "Fresh17:14UTC manual run49856463675 passed13 product/17 harness. Actual repository VERIFIED_PUBLICATION receipt and exact-head report bytes verified; fresh engineering, overall checked_no_change. No scheduled-event continuity or certificate validation claim."
     }
   ],
   "source_freshness": {
@@ -47,14 +47,14 @@
     },
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
     "runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49843139054",
-      "publication_commit": "5846483ff1ff33f4d3a6cd7400df801fcc05ffaf",
-      "runtime_blob": "15ad592feece595a0173da651a186431f94cc88d",
-      "checked_at": "2026-12-16T16:14:00.719057+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49856463675",
+      "publication_commit": "3012b167bfb26b537cb0d9faa34ef62e9a7fce74",
+      "runtime_blob": "db94d602f9a437f2877a835b97c04aef93281db2",
+      "checked_at": "2026-12-16T17:14:47.399795+00:00",
       "status": "checked_no_change",
-      "product_tests": 7,
+      "product_tests": 13,
       "harness_tests": 17,
-      "publication_receipt": "Actual repository VERIFIED_PUBLICATION receipt and exact-head report bytes verified."
+      "publication_receipt": "Actual repository receipt and exact-head bytes verified; manually dispatched execution."
     },
     "url_validation": {
       "commit": "22944748344a0216fdba35aa2fa2f587d6edd96f",
@@ -73,7 +73,7 @@
   },
   "publication": {
     "scope": "URL validation correction/tests/docs/new durable handoff",
-    "verification": "Source/test public hashes and hosted13 verified; final checkpoint read follows commit."
+    "verification": "Public checked source/test hashes, hosted13, fresh deployed13/17 and exact-head report/receipt verified. Final checkpoint read follows commit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -83,7 +83,8 @@
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract.",
-    "Validate explicit authorities before joining; normalized results can conceal a missing host or empty port."
+    "Validate explicit authorities before joining; normalized results can conceal a missing host or empty port.",
+    "Manual workflow success proves execution/publication, not scheduled-event continuity."
   ],
   "task_graph": "recover -> primary URL/parser API -> failing fixtures -> prejoin authority checks ->13 tests/CLI -> public hashes/CI -> runtime follow-up -> handoff",
   "attempts": {
