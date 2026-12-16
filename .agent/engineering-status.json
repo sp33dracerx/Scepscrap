@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T16:12:54.505Z",
+  "checked_at": "2026-12-16T16:15:29.971Z",
   "status": "checked_no_change",
-  "inspected_revision": "a0fd686ac46ca4dc16ccaa0dab7d113c43c8320e",
+  "inspected_revision": "5846483ff1ff33f4d3a6cd7400df801fcc05ffaf",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -11,9 +11,9 @@
       "scope": "Fresh owned head/AGENTS/checkpoint/issues/recent CI inspected; no source edits or new local inventory tests this run."
     },
     {
-      "name": "prior_runtime",
-      "result": "inspected",
-      "scope": "14:23UTC inventory report49818796967 passed7 products/17 harness; aging report requires fresh follow-up, not evidence of new local tests."
+      "name": "deployed_runtime",
+      "result": "passed",
+      "scope": "Fresh16:14UTC run49843139054 passed7 inventory/17 harness. Actual repository publication receipt and exact-head report bytes verified; overall checked_no_change with fresh engineering. No certificate fetch/trust validation."
     }
   ],
   "source_freshness": {
@@ -42,19 +42,19 @@
     },
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
     "runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49818796967",
-      "publication_commit": "d62e77da1f3b8b01c32898514db9a40524d48103",
-      "runtime_blob": "2c59e8b95b48c3215b62c8ecb959647f1218f00d",
-      "checked_at": "2026-12-16T14:23:07.734109+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49843139054",
+      "publication_commit": "5846483ff1ff33f4d3a6cd7400df801fcc05ffaf",
+      "runtime_blob": "15ad592feece595a0173da651a186431f94cc88d",
+      "checked_at": "2026-12-16T16:14:00.719057+00:00",
       "status": "checked_no_change",
       "product_tests": 7,
       "harness_tests": 17,
-      "publication_receipt": "Actual VERIFIED_PUBLICATION repository receipt and exact-head report bytes verified."
+      "publication_receipt": "Actual repository VERIFIED_PUBLICATION receipt and exact-head report bytes verified."
     }
   },
   "publication": {
     "scope": "Operational checkpoint only",
-    "verification": "Fresh narrow edit; exact public read follows commit."
+    "verification": "Fresh report/receipt inspected; final checkpoint public read follows commit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
