@@ -10,6 +10,12 @@
       "result": "passed",
       "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49671280197",
       "scope": "Latest successful CI inspected; no product changes or certificate queries"
+    },
+    {
+      "name": "fresh_deployed_runtime",
+      "result": "passed",
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49680696064",
+      "scope": "Actual inventory checks passed; fresh engineering domain; runtime checked_no_change"
     }
   ],
   "source_freshness": {
@@ -19,7 +25,7 @@
     "scope": "Technical documentation read; no certificate or live-source access"
   },
   "evidence": {
-    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49648500612",
+    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49680696064",
     "inventory": {
       "verified_commit": "db5572eeaa746e59f38a64c899bc6ba05739785d",
       "blobs": {
@@ -43,8 +49,7 @@
     "verification": "Compare remote checkpoint after publication"
   },
   "unresolved_gaps": [
-    "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
-    "Runtime report older than two hours at inspection; refresh and verify separately."
+    "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
   "next_task": "Maintain offline inventory and shared runtime pin; engineering next researches offline Modbus point-map validation.",
   "lessons": [
