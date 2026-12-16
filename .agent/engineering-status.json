@@ -1,22 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T03:07:32.196Z",
+  "checked_at": "2026-12-16T04:17:55.311Z",
   "status": "checked_no_change",
-  "inspected_revision": "7f0a9910fbc5ad484eacf79d6a7cfb720e466851",
+  "inspected_revision": "5d27159b7884eccc08a1774d31776e561e753ba7",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "latest_hosted_ci",
+      "name": "latest_ci",
       "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49699660974",
-      "scope": "Latest completed CI inspected; no product edits or certificate queries"
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49707335808",
+      "scope": "Latest standalone CI inspected; no inventory product edits or certificate queries"
     },
     {
-      "name": "prior_runtime_inspection",
+      "name": "fresh_deployed_runtime",
       "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49699200824",
-      "checked_at": "2026-12-16T02:11:09.911509+00:00",
-      "scope": "Prior actual inventory product checks passed; no new execution claimed"
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
+      "scope": "Actual product checks exit0 and runtime checked_no_change; engineering fresh"
     }
   ],
   "source_freshness": {
@@ -26,7 +25,7 @@
     "scope": "No certificate or upstream domain-source refresh this run"
   },
   "evidence": {
-    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49699200824",
+    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
     "inventory": {
       "verified_commit": "db5572eeaa746e59f38a64c899bc6ba05739785d",
       "blobs": {
@@ -46,13 +45,13 @@
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e"
   },
   "publication": {
-    "scope": "Engineering checkpoint only",
+    "scope": "Engineering heartbeat only",
     "verification": "Exact-head checkpoint read after commit"
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain offline inventory and pinned runtime; next engineering task rotates to excel-copy ZIP-container preflight with synthetic archive tests.",
+  "next_task": "Maintain offline inventory and pinned runtime; engineering next finishes workbook streamed ZIP byte budgets and CRC error checks without XML safety claims.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
