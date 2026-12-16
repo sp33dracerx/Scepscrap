@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T21:13:16.248Z",
+  "checked_at": "2026-12-16T21:15:44.115Z",
   "status": "checked_no_change",
-  "inspected_revision": "d71f7470cddc7e5e29f4a023ca29ef269ea95c0a",
+  "inspected_revision": "fd609d904c0324792bb66fe3bd7bb3fc88008aea",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -11,9 +11,9 @@
       "scope": "Five fresh owned heads/instructions/state/issues/latest CI inspected; no assigned source edits or local toolkit/inventory product rerun. Workbook47 tests recorded in its domain."
     },
     {
-      "name": "runtime_freshness",
-      "result": "partial",
-      "scope": "Prior assigned reports inspected; inventory19:01 older than2hours. Actual fresh runtime execution pending, not implied by this heartbeat. Toolkit separate threat-intel checkpoint remains missing."
+      "name": "fresh_deployed_runtime",
+      "result": "passed",
+      "scope": "Manual run49906310608 passed13 products/17 harness and publishedfd609d904c0324792bb66fe3bd7bb3fc88008aea. Actual repository receipt/exact-commit report bytes verified. Fresh engineering; runtime checked_no_change. Workbook isolated pinned install passed where applicable. No scheduled-event continuity, upstream freshness or live validation claim."
     }
   ],
   "source_freshness": {
@@ -23,7 +23,7 @@
     "scope": "Coordination/health inspection only; no upstream-data refresh."
   },
   "evidence": {
-    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49856463675",
+    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
     "inventory": {
       "verified_commit": "db5572eeaa746e59f38a64c899bc6ba05739785d",
       "blobs": {
@@ -42,14 +42,14 @@
     },
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
     "runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49856463675",
-      "publication_commit": "3012b167bfb26b537cb0d9faa34ef62e9a7fce74",
-      "runtime_blob": "db94d602f9a437f2877a835b97c04aef93281db2",
-      "checked_at": "2026-12-16T17:14:47.399795+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
+      "publication_commit": "fd609d904c0324792bb66fe3bd7bb3fc88008aea",
+      "runtime_blob": "fd8b588b3fe3a45ce6debf6d946f6e0a68fe1217",
+      "checked_at": "2026-12-16T21:13:50.081688+00:00",
       "status": "checked_no_change",
       "product_tests": 13,
       "harness_tests": 17,
-      "publication_receipt": "Actual repository receipt and exact-head bytes verified; manually dispatched execution."
+      "publication_receipt": "Actual repository VERIFIED_PUBLICATION receipt and exact-commit report verified; manual dispatch."
     },
     "url_validation": {
       "commit": "22944748344a0216fdba35aa2fa2f587d6edd96f",
@@ -68,7 +68,7 @@
   },
   "publication": {
     "scope": "Engineering operational checkpoint and task coordination",
-    "verification": "Current health and prior reports inspected; fresh execution follow-up pending; public checkpoint read follows commit."
+    "verification": "Public source/test hashes and hosted47 workbook capability verified. Fresh assigned runtime reports passed products/harness and actual receipts/exact-commit bytes verified; toolkit partial solely separate missing threat-intel checkpoint. Final public checkpoint read follows commit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
