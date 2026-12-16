@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T12:18:11.900Z",
+  "checked_at": "2026-12-16T13:15:35.102Z",
   "status": "checked_no_change",
-  "inspected_revision": "ce6390b5b2f897180b9b4806d2945b4349d6c241",
+  "inspected_revision": "10fcd66c0a395aed684db1fde0af7240cf84a47c",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh owned nonarchived heads/latest CI/issues inspected; no toolkit/inventory code edits or new local product tests. Workbook feature checked separately."
+      "scope": "Five current owned nonarchived heads/latest CI/issues inspected; no toolkit/inventory source changes or new local behavior checks; workbook checked separately."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No domain-data refresh or new local toolkit/inventory checks; existing11:10-11:11UTC runtime separately timed."
+    "scope": "No data refresh or new local toolkit/inventory tests. Older11:10-11:11UTC runtime reports stale; follow-up pending."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
@@ -39,12 +39,12 @@
   },
   "publication": {
     "scope": "Engineering health/coordination checkpoint",
-    "verification": "Exact-head read follows commit; workbook XML result tracked in its own repository."
+    "verification": "Exact-head read follows commit; fresh runtime follow-up pending."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Read the excel-copy source once into a bounded private snapshot used for both preflight and workbook parsing; synthetic source-replacement/mutation tests; retain no-clobber output and document snapshot/authenticity limits.",
+  "next_task": "Implement an offline relay-event CSV timeline normalizer with explicit source/event/UTC timestamp fields, deterministic ordering and duplicate handling; original synthetic fixtures and actual CLI tests; no protection-setting recommendations or event-authenticity claims.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
