@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T18:15:30.248Z",
+  "checked_at": "2026-12-16T19:13:56.663Z",
   "status": "checked_no_change",
-  "inspected_revision": "c639db9d814a539e595fbf9cc81f67b905ac51b0",
+  "inspected_revision": "8b4b2b7b7e2befa4b7befb7eac6aef458839fbec",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "repository_health",
       "result": "passed",
-      "scope": "Fresh owned nonarchived head, applicable instructions, durable state, issues and latest CI inspected; no product edits, new local behavior tests or dependency installation this run."
+      "scope": "Fresh head/owned nonarchived status/AGENTS/checkpoint/issues/latest CI inspected. No source edits or new local product tests/install this run."
     },
     {
-      "name": "prior_deployed_runtime",
+      "name": "observed_runtime",
       "result": "passed",
-      "scope": "Inspected prior17:14UTC run49856463675/report:13 product and17 harness checks passed; actual receipt remains recorded. No new runtime execution, certificate validation or scheduled continuity claimed."
+      "scope": "Inspected runtime report 2026-12-16T19:01:41.032204+00:00 from run49879062099; actual check exit codes passed. This is an earlier execution, not refreshed domain data or a new local test."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "Repository health/state inspection only; no domain source-data refresh."
+    "scope": "Health/state inspection only; no upstream-data refresh."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49856463675",
@@ -67,14 +67,14 @@
     }
   },
   "publication": {
-    "scope": "Operational engineering checkpoint only",
-    "verification": "Prior timestamped runtime report and current repository health inspected; exact public checkpoint read follows commit."
+    "scope": "Operational engineering heartbeat only",
+    "verification": "Current head/instructions/CI and earlier runtime report inspected; public exact-head checkpoint verification follows commit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Preserve URL validation and offline candidate inventory; next substantive engineering node is toolkit solar/BESS reserve policy, with no live certificate-fetch or enrollment claim.",
+  "next_task": "Preserve passed offline URL inventory. Next bounded engineering node is workbook content-type audit; no live certificate fetch or enrollment claim.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract.",
@@ -83,7 +83,7 @@
   ],
   "task_graph": "recover -> primary URL/parser API -> failing fixtures -> prejoin authority checks ->13 tests/CLI -> public hashes/CI -> runtime follow-up -> handoff",
   "attempts": {
-    "connector": "Historical integration403 remains unresolved; no repository mutation attempted through connector this run.",
+    "connector": "No connector mutation attempted in this repository; toolkit probe403 once.",
     "browser": "Authorized signed-in UI checkpoint publication."
   }
 }
