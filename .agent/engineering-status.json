@@ -1,34 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T07:15:48.515Z",
+  "checked_at": "2026-12-16T08:52:18.804Z",
   "status": "checked_no_change",
-  "inspected_revision": "3c760115fdaaa3b805035ce25969b91a2dbd8d6a",
+  "inspected_revision": "1a242f78c2ff748ddf9eb2535e2a67dbee874e3a",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh ownership/head/latest successful CI inspected; no open issues."
+      "scope": "Fresh head/ownership/open issues inspected; no assigned open issues or domain-code changes."
     },
     {
-      "name": "offline_product",
+      "name": "prior_runtime_report",
       "result": "passed",
-      "tests": 7,
-      "scope": "Synthetic offline inventory and actual CLI tests; no live fetch."
-    },
-    {
-      "name": "prior_hourly_runtime",
-      "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49734895605",
-      "checked_at": "2026-12-16T06:26:59.532893+00:00",
-      "scope": "Recent deployed product checks and fresh engineering domain at execution; no new workflow run claimed."
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49743519861",
+      "checked_at": "2026-12-16T07:25:14.650961+00:00",
+      "scope": "Existing deployed product checks passed with fresh domain at execution; no new product execution claimed."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No upstream source-data refresh; offline local behavior audit only."
+    "scope": "No upstream data/source refresh; repository health and existing evidence inspected."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
@@ -52,20 +46,20 @@
   },
   "publication": {
     "scope": "Engineering heartbeat",
-    "verification": "Exact-head status read follows browser commit; prior runtime evidence remains separately timed."
+    "verification": "Exact-head public status read follows commit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain current product contract; engineering continuation: Define and implement offline timestamped fleet-snapshot comparison with explicit caller-declared stable identity, counter reset/replacement/missing-device handling and interval timing before deriving share deltas; synthetic/CLI tests, no polling or automatic dispatch.",
+  "next_task": "Maintain existing product contract; infrastructure continuation: Offline waste-heat planning balance with explicit mining electric load, recoverable fraction, heat demand and parasitic power; primary-source applicability review, seasonal synthetic scenarios and CLI tests, no control or guaranteed savings claims.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
   ],
   "task_graph": "Inventory published and byte-verified -> real behavior and zero-suite regressions -> shared harness published -> consumer pin verified -> deployed product checks passed; domain checkpoint refreshed",
   "attempts": {
-    "product_checks": 1,
-    "connector_publication": "Toolkit capability probe denied403 once; no repeated denied calls.",
-    "browser_publication": "Authorized signed-in publication; stale editor prompts verified before replay."
+    "product_checks": "Prior verified22 workbook/7 inventory checks retained; no new product run claimed.",
+    "connector_publication": "Toolkit403 once, no repeated denied writes.",
+    "browser_publication": "Authorized signed-in browser recovered."
   }
 }
