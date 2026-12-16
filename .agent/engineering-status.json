@@ -1,19 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T22:14:53.857Z",
+  "checked_at": "2026-12-16T23:08:05.755Z",
   "status": "checked_no_change",
-  "inspected_revision": "096873d47cb3bd7ff981c66493fb90fb5fb06cae",
+  "inspected_revision": "62f9c3f1578f24bdf667f3ff8e94d252503f83a1",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "owned_health",
+      "name": "repository_health",
       "result": "passed",
-      "scope": "Fresh owned nonarchived head/instructions/checkpoint/issues/latest CI inspected; no product edits or local workbook/inventory tests/install this run."
-    },
-    {
-      "name": "prior_runtime_inspection",
-      "result": "passed",
-      "scope": "Inspected assigned21:13-21:14UTC reports; actual product checks passed. These are earlier executions, not fresh data or new local checks; original receipts/timestamps retained."
+      "scope": "Current owned nonarchived head, AGENTS/status/runtime/issues/latest CI inspected; no open issues or failed CI. Earlier21:13 runtime13 product/17 harness passed; fresh deployed verification pending, no local inventory product run this execution."
     }
   ],
   "source_freshness": {
@@ -68,13 +63,13 @@
   },
   "publication": {
     "scope": "Engineering operational checkpoint only",
-    "verification": "Current health and earlier runtime inspected; final exact-head checkpoint read follows commit."
+    "verification": "Engineering checkpoint published; exact-head read and fresh unchanged-product runtime verification pending. No certificate-content/trust or upstream freshness claim."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Implement an offline Modbus batch-response validator/extractor over planned spans, with exact returned register-count and word-range checks, explicit batch identity matching and reuse of existing point decoding where suitable. Use synthetic/actual CLI tests; no network polling, device writes or response-authenticity claim.",
+  "next_task": "Implement an offline service maintenance due-date tracker with explicit UTC as-of and last-completed dates, positive day intervals, due/overdue/unknown states and synthetic/actual CLI tests. Missing completion evidence must remain unknown; no work-order dispatch or equipment operation.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract.",
