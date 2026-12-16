@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T15:16:12.937Z",
+  "checked_at": "2026-12-16T16:12:54.505Z",
   "status": "checked_no_change",
-  "inspected_revision": "c922043c8fb060847c1a3e92ce317dc2a38c51c4",
+  "inspected_revision": "a0fd686ac46ca4dc16ccaa0dab7d113c43c8320e",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "repository_health",
       "result": "passed",
-      "scope": "Fresh head/AGENTS/checkpoints/ownership/recent CI/issues inspected; no source edits or new local inventory behavior tests this run."
+      "scope": "Fresh owned head/AGENTS/checkpoint/issues/recent CI inspected; no source edits or new local inventory tests this run."
     },
     {
-      "name": "deployed_runtime",
+      "name": "prior_runtime",
       "result": "inspected",
-      "scope": "14:23UTC report49818796967 passes7 product/17 harness from prior verified execution; no new runtime execution claimed."
+      "scope": "14:23UTC inventory report49818796967 passed7 products/17 harness; aging report requires fresh follow-up, not evidence of new local tests."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "Health/state inspection only; no certificate fetch/trust/content validation or upstream refresh."
+    "scope": "Health only; no certificate fetch/content/trust validation or data refresh."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
@@ -53,13 +53,13 @@
     }
   },
   "publication": {
-    "scope": "Operational engineering checkpoint only",
-    "verification": "Narrow fresh file edit; exact public bytes checked after commit."
+    "scope": "Operational checkpoint only",
+    "verification": "Fresh narrow edit; exact public read follows commit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Preserve offline inventory; malformed URL/base-element fixture expansion remains candidate after workbook relationship-target node.",
+  "next_task": "Audit Scepscrap URL/base-element handling with synthetic malformed-port, credential, fragment and cross-origin fixtures; fix demonstrated defects with actual CLI checks and preserve offline inventory scope.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
