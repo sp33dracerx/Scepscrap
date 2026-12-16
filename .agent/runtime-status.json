@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T21:13:50.081688+00:00",
+  "checked_at": "2026-12-16T23:08:42.528361+00:00",
   "checks": [
     {
       "name": "readme",
@@ -18,7 +18,7 @@
   "consecutive_failed_checks": 0,
   "domain_checkpoints": [
     {
-      "age_seconds": 33.833688,
+      "age_seconds": 36.773361,
       "domain": "engineering",
       "fresh": true,
       "status": "checked_no_change"
@@ -30,8 +30,8 @@
     "publish": "verify_in_workflow_log",
     "verify": "checked_no_change"
   },
-  "inspected_revision": "7cf42c4edbb3d2f127490c4d761d3512d0aa18b2",
-  "last_passing_checks_revision": "7cf42c4edbb3d2f127490c4d761d3512d0aa18b2",
+  "inspected_revision": "bad47281d6ea4b98386bf03bd69e63ba89a470f4",
+  "last_passing_checks_revision": "bad47281d6ea4b98386bf03bd69e63ba89a470f4",
   "lessons": [
     "A recent heartbeat does not establish source freshness or product correctness.",
     "Missing, stale or blocked domain checkpoints cannot produce a healthy status."
@@ -43,9 +43,9 @@
   },
   "next_task": "Resume the domain backlog and verify upstream freshness.",
   "owner": "infrastructure",
-  "previous_checked_at": "2026-12-16T19:01:41.032204+00:00",
+  "previous_checked_at": "2026-12-16T21:13:50.081688+00:00",
   "repository": "sp33dracerx/Scepscrap",
   "schema_version": 1,
   "status": "checked_no_change",
-  "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608"
+  "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49928320316"
 }
