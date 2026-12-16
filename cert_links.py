@@ -15,6 +15,8 @@ def parts(value):
             or re.search(r'%(?![0-9A-Fa-f]{2})', value)):
         raise ValueError('URL must be nonblank ASCII without whitespace, controls or invalid escapes')
     p = urlsplit(value)
+    if p.netloc.endswith(':'):
+        raise ValueError('explicit port must not be empty')
     if p.scheme not in ('http', 'https') or not p.hostname or p.username is not None or p.password is not None:
         raise ValueError('HTTP(S) URL without credentials required')
     host = p.hostname.lower()
@@ -31,7 +33,7 @@ def inventory(html, base_url):
     if not isinstance(html, str) or len(html.encode('utf-8')) > MAX_BYTES:
         raise ValueError('HTML must be text at most 1 MiB UTF-8')
     base, origin = parts(base_url)
-    if base.query or base.fragment:
+    if '?' in base_url or '#' in base_url:
         raise ValueError('base URL must omit query and fragment')
 
     class Parser(HTMLParser):
@@ -54,6 +56,10 @@ def inventory(html, base_url):
                 href = hrefs[0]
                 if not isinstance(href, str) or not href or any(ord(c) <= 32 or ord(c) >= 127 for c in href) or '\\' in href:
                     raise ValueError('invalid href text')
+                reference = urlsplit(href)
+                if reference.scheme or href.startswith('//'):
+                    # Joining can conceal a missing authority or an empty port.
+                    parts(href if reference.scheme else base.scheme + ':' + href)
                 p, target = parts(urljoin(base_url, href))
                 if target != origin or not p.path.lower().endswith('.pem'):
                     raise ValueError('outside origin or PEM suffix')
