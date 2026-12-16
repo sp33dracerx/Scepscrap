@@ -1,28 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T08:52:18.804Z",
+  "checked_at": "2026-12-16T09:17:05.836Z",
   "status": "checked_no_change",
-  "inspected_revision": "1a242f78c2ff748ddf9eb2535e2a67dbee874e3a",
+  "inspected_revision": "d6420ea1906949af7963df67c2b0e0e0310e827e",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh head/ownership/open issues inspected; no assigned open issues or domain-code changes."
-    },
-    {
-      "name": "prior_runtime_report",
-      "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49743519861",
-      "checked_at": "2026-12-16T07:25:14.650961+00:00",
-      "scope": "Existing deployed product checks passed with fresh domain at execution; no new product execution claimed."
+      "scope": "Fresh head/ownership/latest successful CI/open issues inspected; no domain-code changes or open issues."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No upstream data/source refresh; repository health and existing evidence inspected."
+    "scope": "No data refresh or new local product checks; fresh runtime follow-up is separate."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
@@ -46,20 +39,19 @@
   },
   "publication": {
     "scope": "Engineering heartbeat",
-    "verification": "Exact-head public status read follows commit."
+    "verification": "Exact-head read after commit; runtime follow-up pending."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain existing product contract; infrastructure continuation: Offline waste-heat planning balance with explicit mining electric load, recoverable fraction, heat demand and parasitic power; primary-source applicability review, seasonal synthetic scenarios and CLI tests, no control or guaranteed savings claims.",
+  "next_task": "Maintain product contract; infrastructure continuation: Offline balanced single/three-phase AC current and capacity budget with explicit voltage reference, real power, power factor and caller-supplied usable rating; primary formula review and synthetic/CLI tests; no universal 80% factor or code-compliance claim.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
   ],
   "task_graph": "Inventory published and byte-verified -> real behavior and zero-suite regressions -> shared harness published -> consumer pin verified -> deployed product checks passed; domain checkpoint refreshed",
   "attempts": {
-    "product_checks": "Prior verified22 workbook/7 inventory checks retained; no new product run claimed.",
-    "connector_publication": "Toolkit403 once, no repeated denied writes.",
-    "browser_publication": "Authorized signed-in browser recovered."
+    "connector": "Toolkit probe403 once; no repeated denied writes.",
+    "browser": "Authorized signed-in publication"
   }
 }
