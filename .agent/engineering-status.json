@@ -1,21 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T13:15:35.102Z",
+  "checked_at": "2026-12-16T14:21:39.706Z",
   "status": "checked_no_change",
-  "inspected_revision": "10fcd66c0a395aed684db1fde0af7240cf84a47c",
+  "inspected_revision": "6937c7bbc3c064b7e6e6f6baa0c18294b97e7e45",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "owned_health",
+      "name": "repository_health",
       "result": "passed",
-      "scope": "Five current owned nonarchived heads/latest CI/issues inspected; no toolkit/inventory source changes or new local behavior checks; workbook checked separately."
+      "scope": "Fresh head, AGENTS/checkpoints, ownership, recent CI and issues inspected; no source change or new local inventory behavior tests this run."
+    },
+    {
+      "name": "deployed_runtime",
+      "result": "inspected",
+      "scope": "13:16UTC report run49805475639 checked_no_change; product exit0,7 product/17 harness from prior verified run. Follow-up dispatch pending."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No data refresh or new local toolkit/inventory tests. Older11:10-11:11UTC runtime reports stale; follow-up pending."
+    "scope": "No certificate fetch/content/trust validation or data refresh; health/state inspection only."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
@@ -38,13 +43,13 @@
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e"
   },
   "publication": {
-    "scope": "Engineering health/coordination checkpoint",
-    "verification": "Exact-head read follows commit; fresh runtime follow-up pending."
+    "scope": "Operational engineering checkpoint only",
+    "verification": "Fresh expected file edited narrowly; exact public bytes checked after commit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Implement an offline relay-event CSV timeline normalizer with explicit source/event/UTC timestamp fields, deterministic ordering and duplicate handling; original synthetic fixtures and actual CLI tests; no protection-setting recommendations or event-authenticity claims.",
+  "next_task": "Preserve offline same-origin link inventory. Candidate: documented malformed URL/base-element fixture expansion after toolkit solar/BESS interval node; no live fetch or enrollment.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
