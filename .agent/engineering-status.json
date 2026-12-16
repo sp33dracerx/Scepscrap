@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T11:08:11.029Z",
+  "checked_at": "2026-12-16T12:18:11.900Z",
   "status": "checked_no_change",
-  "inspected_revision": "d71818ee8491436d6ba7214406d8bc6189403703",
+  "inspected_revision": "ce6390b5b2f897180b9b4806d2945b4349d6c241",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh owned nonarchived head/latest successful CI/open issues inspected; no issues or domain code changes."
+      "scope": "Fresh owned nonarchived heads/latest CI/issues inspected; no toolkit/inventory code edits or new local product tests. Workbook feature checked separately."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No live source-data refresh or new local product checks; deployed runtime follow-up separate."
+    "scope": "No domain-data refresh or new local toolkit/inventory checks; existing11:10-11:11UTC runtime separately timed."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
@@ -38,20 +38,20 @@
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e"
   },
   "publication": {
-    "scope": "Engineering health checkpoint",
-    "verification": "Exact-head read after commit; runtime follow-up pending."
+    "scope": "Engineering health/coordination checkpoint",
+    "verification": "Exact-head read follows commit; workbook XML result tracked in its own repository."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Audit and harden excel-copy XML parsing against entity expansion with compatible pinned parser configuration and synthetic fixtures; preserve ZIP budgets, source immutability and no-clobber output; document remaining parser and sandbox limits.",
+  "next_task": "Read the excel-copy source once into a bounded private snapshot used for both preflight and workbook parsing; synthetic source-replacement/mutation tests; retain no-clobber output and document snapshot/authenticity limits.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
   ],
   "task_graph": "Inventory published and byte-verified -> real behavior and zero-suite regressions -> shared harness published -> consumer pin verified -> deployed product checks passed; domain checkpoint refreshed",
   "attempts": {
-    "connector": "Toolkit probe403 once, no repeated denied writes.",
+    "connector": "Workbook403 once, no identical retry.",
     "browser": "Authorized signed-in publication."
   }
 }
