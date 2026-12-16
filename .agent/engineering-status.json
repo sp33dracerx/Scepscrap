@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T20:09:26.962Z",
+  "checked_at": "2026-12-16T21:13:16.248Z",
   "status": "checked_no_change",
-  "inspected_revision": "35039f8346906c5c6ff640683592650b1f1f293d",
+  "inspected_revision": "d71f7470cddc7e5e29f4a023ca29ef269ea95c0a",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Five fresh owned heads/instructions/state/issues/latest CI inspected. No local toolkit/inventory behavior rerun or domain code change; workbook43 testing belongs in its domain checkpoint."
+      "scope": "Five fresh owned heads/instructions/state/issues/latest CI inspected; no assigned source edits or local toolkit/inventory product rerun. Workbook47 tests recorded in its domain."
     },
     {
-      "name": "prior_runtime_inspection",
-      "result": "passed",
-      "scope": "Assigned reports18:59-19:14UTC inspected; actual product checks passed. These are earlier executions, not refreshed domain checks. Toolkit partial solely separate missing threat-intel checkpoint."
+      "name": "runtime_freshness",
+      "result": "partial",
+      "scope": "Prior assigned reports inspected; inventory19:01 older than2hours. Actual fresh runtime execution pending, not implied by this heartbeat. Toolkit separate threat-intel checkpoint remains missing."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "Coordination/health inspection only; workbook research ledger stays in workbook repository."
+    "scope": "Coordination/health inspection only; no upstream-data refresh."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49856463675",
@@ -67,14 +67,14 @@
     }
   },
   "publication": {
-    "scope": "Operational engineering checkpoint and next-task coordination",
-    "verification": "Current repository health and earlier runtime inspected; final exact-head checkpoint read follows publication."
+    "scope": "Engineering operational checkpoint and task coordination",
+    "verification": "Current health and prior reports inspected; fresh execution follow-up pending; public checkpoint read follows commit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Audit workbook sheet relationship-Id references against workbook relationships under the optional strict policy; add missing/duplicate/wrong-type synthetic fixtures and actual CLI checks, preserving source capture, XML/ZIP limits, content-type checks and no-clobber export. No full OPC conformance claim.",
+  "next_task": "Implement an offline Modbus read-batch planner over the existing validated point map with explicit register-span/gap policy, deterministic grouping and no point split; verify official protocol limits and add synthetic/actual CLI tests. No network polling or device writes.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract.",
@@ -84,6 +84,6 @@
   "task_graph": "recover -> primary URL/parser API -> failing fixtures -> prejoin authority checks ->13 tests/CLI -> public hashes/CI -> runtime follow-up -> handoff",
   "attempts": {
     "connector": "Workbook probe403 once; no identical retry.",
-    "browser": "Authorized signed-in UI publishing."
+    "browser": "Authorized signed-in UI publication."
   }
 }
