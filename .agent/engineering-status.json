@@ -1,20 +1,15 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T23:10:28.348Z",
+  "checked_at": "2026-12-16T00:07:13.955Z",
   "status": "checked_no_change",
-  "inspected_revision": "d37ba7abdca9721eb4444885118d1ce0ed38b439",
+  "inspected_revision": "4e0e3bab20a874e8df3f45a21875f5dab100dadf",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "latest_hosted_ci",
       "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49660602179",
-      "scope": "Recent checks inspected; no source changes or certificate queries"
-    },
-    {
-      "name": "ownership_head_and_issue_inspection",
-      "result": "passed",
-      "scope": "Owned non-archived head and no open issues inspected"
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49671280197",
+      "scope": "Latest successful CI inspected; no product changes or certificate queries"
     }
   ],
   "source_freshness": {
@@ -48,9 +43,10 @@
     "verification": "Compare remote checkpoint after publication"
   },
   "unresolved_gaps": [
-    "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
+    "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
+    "Runtime report older than two hours at inspection; refresh and verify separately."
   ],
-  "next_task": "Maintain offline inventory and shared runtime pin; next engineering node is workbook range/dimension validation.",
+  "next_task": "Maintain offline inventory and shared runtime pin; engineering next researches offline Modbus point-map validation.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
