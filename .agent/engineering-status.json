@@ -1,21 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T02:13:55.786Z",
+  "checked_at": "2026-12-16T03:07:32.196Z",
   "status": "checked_no_change",
-  "inspected_revision": "ec83fc1b40e9d4760e90a93eab212609bf1360d4",
+  "inspected_revision": "7f0a9910fbc5ad484eacf79d6a7cfb720e466851",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "latest_ci",
+      "name": "latest_hosted_ci",
       "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49691786098",
-      "scope": "Inspected latest standalone CI; no certificate queries or product changes"
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49699660974",
+      "scope": "Latest completed CI inspected; no product edits or certificate queries"
     },
     {
-      "name": "fresh_deployed_runtime",
+      "name": "prior_runtime_inspection",
       "result": "passed",
       "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49699200824",
-      "scope": "Actual inventory product checks exit0, published checked_no_change and fresh engineering checkpoint"
+      "checked_at": "2026-12-16T02:11:09.911509+00:00",
+      "scope": "Prior actual inventory product checks passed; no new execution claimed"
     }
   ],
   "source_freshness": {
@@ -45,13 +46,13 @@
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e"
   },
   "publication": {
-    "scope": "Engineering heartbeat only",
-    "verification": "Exact-head read after commit"
+    "scope": "Engineering checkpoint only",
+    "verification": "Exact-head checkpoint read after commit"
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain offline inventory and pinned runtime; next engineering task rotates to optional readiness-history chronology validation in infrastructure-toolkit.",
+  "next_task": "Maintain offline inventory and pinned runtime; next engineering task rotates to excel-copy ZIP-container preflight with synthetic archive tests.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
