@@ -1,32 +1,31 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T01:20:01.144Z",
+  "checked_at": "2026-12-16T02:13:55.786Z",
   "status": "checked_no_change",
-  "inspected_revision": "eee3711d4fb30fd375629114534509df30058b2d",
+  "inspected_revision": "ec83fc1b40e9d4760e90a93eab212609bf1360d4",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "latest_hosted_ci",
+      "name": "latest_ci",
       "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49680892382",
-      "scope": "Latest completed successful CI inspected; no product edits or certificate queries"
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49691786098",
+      "scope": "Inspected latest standalone CI; no certificate queries or product changes"
     },
     {
-      "name": "prior_deployed_runtime_inspection",
+      "name": "fresh_deployed_runtime",
       "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49680696064",
-      "checked_at": "2026-12-16T00:09:39.341659+00:00",
-      "scope": "Prior actual inventory product checks exit0; report checked_no_change, not a new test execution"
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49699200824",
+      "scope": "Actual inventory product checks exit0, published checked_no_change and fresh engineering checkpoint"
     }
   ],
   "source_freshness": {
     "upstream_fetch": null,
     "measurement": null,
     "publication": null,
-    "scope": "No certificate queries or technical-source refresh this run"
+    "scope": "No certificate or upstream domain-source refresh this run"
   },
   "evidence": {
-    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49680696064",
+    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49699200824",
     "inventory": {
       "verified_commit": "db5572eeaa746e59f38a64c899bc6ba05739785d",
       "blobs": {
@@ -47,12 +46,12 @@
   },
   "publication": {
     "scope": "Engineering heartbeat only",
-    "verification": "Compare exact-head checkpoint after publication"
+    "verification": "Exact-head read after commit"
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain offline inventory and pinned runtime; next engineering capability is offline register-value decoding in infrastructure-toolkit with synthetic known-byte vectors.",
+  "next_task": "Maintain offline inventory and pinned runtime; next engineering task rotates to optional readiness-history chronology validation in infrastructure-toolkit.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
