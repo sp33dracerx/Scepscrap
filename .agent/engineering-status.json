@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T14:24:35.125Z",
+  "checked_at": "2026-12-16T15:16:12.937Z",
   "status": "checked_no_change",
-  "inspected_revision": "d62e77da1f3b8b01c32898514db9a40524d48103",
+  "inspected_revision": "c922043c8fb060847c1a3e92ce317dc2a38c51c4",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "repository_health",
       "result": "passed",
-      "scope": "Fresh head, AGENTS/checkpoints, ownership, recent CI and issues inspected; no source change or new local inventory behavior tests this run."
+      "scope": "Fresh head/AGENTS/checkpoints/ownership/recent CI/issues inspected; no source edits or new local inventory behavior tests this run."
     },
     {
       "name": "deployed_runtime",
-      "result": "passed",
-      "scope": "Fresh14:23UTC run49818796967:17 harness/7 inventory tests passed; actual repository publication receipt and exact-head report inspected. Engineering fresh, overall checked_no_change; no certificate fetch or validation."
+      "result": "inspected",
+      "scope": "14:23UTC report49818796967 passes7 product/17 harness from prior verified execution; no new runtime execution claimed."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No certificate fetch/content/trust validation or data refresh; health/state inspection only."
+    "scope": "Health/state inspection only; no certificate fetch/trust/content validation or upstream refresh."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
@@ -54,12 +54,12 @@
   },
   "publication": {
     "scope": "Operational engineering checkpoint only",
-    "verification": "Fresh engineering/runtime report bytes and actual runtime publication receipt inspected; final checkpoint read follows commit."
+    "verification": "Narrow fresh file edit; exact public bytes checked after commit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Preserve offline same-origin link inventory. Candidate: documented malformed URL/base-element fixture expansion after toolkit solar/BESS interval node; no live fetch or enrollment.",
+  "next_task": "Preserve offline inventory; malformed URL/base-element fixture expansion remains candidate after workbook relationship-target node.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
