@@ -1,21 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T04:17:55.311Z",
+  "checked_at": "2026-12-16T05:16:07.907Z",
   "status": "checked_no_change",
-  "inspected_revision": "5d27159b7884eccc08a1774d31776e561e753ba7",
+  "inspected_revision": "9552281472db72c1f728c627060eb79e46300acc",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "latest_ci",
       "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49707335808",
-      "scope": "Latest standalone CI inspected; no inventory product edits or certificate queries"
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49717100749",
+      "scope": "Latest standalone CI inspected; no product edits or certificate queries"
     },
     {
-      "name": "fresh_deployed_runtime",
+      "name": "prior_runtime_inspection",
       "result": "passed",
       "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
-      "scope": "Actual product checks exit0 and runtime checked_no_change; engineering fresh"
+      "checked_at": "2026-12-16T04:13:16.768098+00:00",
+      "scope": "Prior actual inventory checks passed; no new execution claimed"
     }
   ],
   "source_freshness": {
@@ -51,7 +52,7 @@
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain offline inventory and pinned runtime; engineering next finishes workbook streamed ZIP byte budgets and CRC error checks without XML safety claims.",
+  "next_task": "Maintain offline inventory and pinned runtime; engineering rotates to offline cgminer SUMMARY fixture normalization in infrastructure-toolkit with explicit units and missing metrics.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
