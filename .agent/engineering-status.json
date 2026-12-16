@@ -1,34 +1,29 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T17:16:47.085Z",
-  "status": "changed_verified",
-  "inspected_revision": "3012b167bfb26b537cb0d9faa34ef62e9a7fce74",
+  "checked_at": "2026-12-16T18:15:30.248Z",
+  "status": "checked_no_change",
+  "inspected_revision": "c639db9d814a539e595fbf9cc81f67b905ac51b0",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "owned_health",
+      "name": "repository_health",
       "result": "passed",
-      "scope": "Five fresh owned nonarchived heads/instructions/current state/issues/recent CI inspected; no assigned issues/failures; ERCOT MCP issue1 stays with owner."
+      "scope": "Fresh owned nonarchived head, applicable instructions, durable state, issues and latest CI inspected; no product edits, new local behavior tests or dependency installation this run."
     },
     {
-      "name": "url_contract",
+      "name": "prior_deployed_runtime",
       "result": "passed",
-      "scope": "13 local product tests including6 new methods/actual CLI0/2. Eight assertions failed before; first post-fix suite passed. Public source/test hashes match checked bytes; hosted13 passed49855802827."
-    },
-    {
-      "name": "deployed_runtime",
-      "result": "passed",
-      "scope": "Fresh17:14UTC manual run49856463675 passed13 product/17 harness. Actual repository VERIFIED_PUBLICATION receipt and exact-head report bytes verified; fresh engineering, overall checked_no_change. No scheduled-event continuity or certificate validation claim."
+      "scope": "Inspected prior17:14UTC run49856463675/report:13 product and17 harness checks passed; actual receipt remains recorded. No new runtime execution, certificate validation or scheduled continuity claimed."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
-    "upstream_fetch": "2026-12-16",
-    "scope": "Python3.12 urllib.parse/html.parser official API pages reviewed; no certificate fetch or upstream data refresh."
+    "upstream_fetch": null,
+    "scope": "Repository health/state inspection only; no domain source-data refresh."
   },
   "evidence": {
-    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
+    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49856463675",
     "inventory": {
       "verified_commit": "db5572eeaa746e59f38a64c899bc6ba05739785d",
       "blobs": {
@@ -72,14 +67,14 @@
     }
   },
   "publication": {
-    "scope": "URL validation correction/tests/docs/new durable handoff",
-    "verification": "Public checked source/test hashes, hosted13, fresh deployed13/17 and exact-head report/receipt verified. Final checkpoint read follows commit."
+    "scope": "Operational engineering checkpoint only",
+    "verification": "Prior timestamped runtime report and current repository health inspected; exact public checkpoint read follows commit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Implement an offline commissioning evidence-file manifest verifier with bounded relative paths, SHA-256 match/missing/mismatch states and synthetic/actual CLI tests; no evidence-truth, signature, certification or equipment-authorization claims.",
+  "next_task": "Preserve URL validation and offline candidate inventory; next substantive engineering node is toolkit solar/BESS reserve policy, with no live certificate-fetch or enrollment claim.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract.",
@@ -88,8 +83,7 @@
   ],
   "task_graph": "recover -> primary URL/parser API -> failing fixtures -> prejoin authority checks ->13 tests/CLI -> public hashes/CI -> runtime follow-up -> handoff",
   "attempts": {
-    "connector": "403 once; no identical retry.",
-    "implementation": "Eight pre-fix assertion failures; all13 passed first post-fix run.",
-    "browser": "Authorized signed-in publication; plugin unavailable."
+    "connector": "Historical integration403 remains unresolved; no repository mutation attempted through connector this run.",
+    "browser": "Authorized signed-in UI checkpoint publication."
   }
 }
