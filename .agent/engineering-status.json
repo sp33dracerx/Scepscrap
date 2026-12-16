@@ -1,29 +1,27 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T05:16:07.907Z",
+  "checked_at": "2026-12-16T06:25:59.542Z",
   "status": "checked_no_change",
-  "inspected_revision": "9552281472db72c1f728c627060eb79e46300acc",
+  "inspected_revision": "32d413343adc230e8dee1fc5419e7c718cf8c264",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "latest_ci",
+      "name": "owned_health",
       "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49717100749",
-      "scope": "Latest standalone CI inspected; no product edits or certificate queries"
+      "scope": "Fresh ownership/head/latest successful CI inspected; no open issues."
     },
     {
-      "name": "prior_runtime_inspection",
+      "name": "offline_product",
       "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
-      "checked_at": "2026-12-16T04:13:16.768098+00:00",
-      "scope": "Prior actual inventory checks passed; no new execution claimed"
+      "tests": 7,
+      "scope": "Synthetic inventory and actual CLI tests; no network fetching."
     }
   ],
   "source_freshness": {
-    "upstream_fetch": null,
     "measurement": null,
     "publication": null,
-    "scope": "No certificate or upstream domain-source refresh this run"
+    "upstream_fetch": null,
+    "scope": "No upstream data refresh; offline product checks only."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
@@ -46,20 +44,21 @@
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e"
   },
   "publication": {
-    "scope": "Engineering heartbeat only",
-    "verification": "Exact-head checkpoint read after commit"
+    "scope": "Engineering heartbeat",
+    "verification": "Exact-head read after browser commit; fresh runtime follow-up pending."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain offline inventory and pinned runtime; engineering rotates to offline cgminer SUMMARY fixture normalization in infrastructure-toolkit with explicit units and missing metrics.",
+  "next_task": "Maintain current product contracts; engineering next: Offline cgminer DEVS fixture normalizer: explicit device IDs/status, per-device MHS av and temperature semantics, missing watts null, synthetic/CLI tests; no aggregation, network polling or vendor compatibility claims.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
   ],
   "task_graph": "Inventory published and byte-verified -> real behavior and zero-suite regressions -> shared harness published -> consumer pin verified -> deployed product checks passed; domain checkpoint refreshed",
   "attempts": {
-    "connector_publication": "Known integration403 verified once in toolkit; no repeated denied write",
-    "browser_publication": "succeeded"
+    "product_checks": 1,
+    "connector_publication": "Denied403 in toolkit; no duplicate denied requests.",
+    "browser_publication": "authorized signed-in browser"
   }
 }
