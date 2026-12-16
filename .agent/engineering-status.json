@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T21:15:44.115Z",
+  "checked_at": "2026-12-16T22:14:53.857Z",
   "status": "checked_no_change",
-  "inspected_revision": "fd609d904c0324792bb66fe3bd7bb3fc88008aea",
+  "inspected_revision": "096873d47cb3bd7ff981c66493fb90fb5fb06cae",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Five fresh owned heads/instructions/state/issues/latest CI inspected; no assigned source edits or local toolkit/inventory product rerun. Workbook47 tests recorded in its domain."
+      "scope": "Fresh owned nonarchived head/instructions/checkpoint/issues/latest CI inspected; no product edits or local workbook/inventory tests/install this run."
     },
     {
-      "name": "fresh_deployed_runtime",
+      "name": "prior_runtime_inspection",
       "result": "passed",
-      "scope": "Manual run49906310608 passed13 products/17 harness and publishedfd609d904c0324792bb66fe3bd7bb3fc88008aea. Actual repository receipt/exact-commit report bytes verified. Fresh engineering; runtime checked_no_change. Workbook isolated pinned install passed where applicable. No scheduled-event continuity, upstream freshness or live validation claim."
+      "scope": "Inspected assigned21:13-21:14UTC reports; actual product checks passed. These are earlier executions, not fresh data or new local checks; original receipts/timestamps retained."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "Coordination/health inspection only; no upstream-data refresh."
+    "scope": "Health/state inspection only; no upstream-data refresh."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -67,14 +67,14 @@
     }
   },
   "publication": {
-    "scope": "Engineering operational checkpoint and task coordination",
-    "verification": "Public source/test hashes and hosted47 workbook capability verified. Fresh assigned runtime reports passed products/harness and actual receipts/exact-commit bytes verified; toolkit partial solely separate missing threat-intel checkpoint. Final public checkpoint read follows commit."
+    "scope": "Engineering operational checkpoint only",
+    "verification": "Current health and earlier runtime inspected; final exact-head checkpoint read follows commit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Implement an offline Modbus read-batch planner over the existing validated point map with explicit register-span/gap policy, deterministic grouping and no point split; verify official protocol limits and add synthetic/actual CLI tests. No network polling or device writes.",
+  "next_task": "Implement an offline Modbus batch-response validator/extractor over planned spans, with exact returned register-count and word-range checks, explicit batch identity matching and reuse of existing point decoding where suitable. Use synthetic/actual CLI tests; no network polling, device writes or response-authenticity claim.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract.",
@@ -83,7 +83,7 @@
   ],
   "task_graph": "recover -> primary URL/parser API -> failing fixtures -> prejoin authority checks ->13 tests/CLI -> public hashes/CI -> runtime follow-up -> handoff",
   "attempts": {
-    "connector": "Workbook probe403 once; no identical retry.",
-    "browser": "Authorized signed-in UI publication."
+    "connector": "Toolkit probe403 once; no identical retry.",
+    "browser": "Authorized signed-in UI checkpoint publication."
   }
 }
