@@ -1,21 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T09:17:05.836Z",
+  "checked_at": "2026-12-16T10:36:29.653Z",
   "status": "checked_no_change",
-  "inspected_revision": "d6420ea1906949af7963df67c2b0e0e0310e827e",
+  "inspected_revision": "c825452461ef5ad888e4b48da22f5fab72f1765d",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh head/ownership/latest successful CI/open issues inspected; no domain-code changes or open issues."
+      "scope": "Fresh head/owned nonarchived metadata/latest successful CI/open issues inspected; no open issues or domain-code edits."
+    },
+    {
+      "name": "existing_runtime",
+      "result": "passed",
+      "scope": "09:18-09:20UTC existing report inspected with passed product checks and fresh engineering at execution; no new runtime claimed."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No data refresh or new local product checks; fresh runtime follow-up is separate."
+    "scope": "No source data refresh or new local product checks."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
@@ -38,20 +43,20 @@
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e"
   },
   "publication": {
-    "scope": "Engineering heartbeat",
-    "verification": "Exact-head read after commit; runtime follow-up pending."
+    "scope": "Engineering health checkpoint",
+    "verification": "Exact-head read follows commit; existing runtime is independently timed."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain product contract; infrastructure continuation: Offline balanced single/three-phase AC current and capacity budget with explicit voltage reference, real power, power factor and caller-supplied usable rating; primary formula review and synthetic/CLI tests; no universal 80% factor or code-compliance claim.",
+  "next_task": "Maintain product contract; infrastructure continuation: Offline battery-only critical-load runtime with explicit usable DC energy, discharge efficiency, inverter AC limit and constant AC critical/parasitic loads; analytical/CLI tests and primary-source applicability review; no transfer, charging, solar or live controls.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
   ],
   "task_graph": "Inventory published and byte-verified -> real behavior and zero-suite regressions -> shared harness published -> consumer pin verified -> deployed product checks passed; domain checkpoint refreshed",
   "attempts": {
-    "connector": "Toolkit probe403 once; no repeated denied writes.",
-    "browser": "Authorized signed-in publication"
+    "connector": "Toolkit write probe403 once; no identical retry.",
+    "browser": "Authorized signed-in publication after transient recovery."
   }
 }
