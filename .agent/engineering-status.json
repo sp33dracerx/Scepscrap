@@ -1,28 +1,29 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T00:07:13.955Z",
+  "checked_at": "2026-12-16T01:20:01.144Z",
   "status": "checked_no_change",
-  "inspected_revision": "4e0e3bab20a874e8df3f45a21875f5dab100dadf",
+  "inspected_revision": "eee3711d4fb30fd375629114534509df30058b2d",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "latest_hosted_ci",
       "result": "passed",
-      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49671280197",
-      "scope": "Latest successful CI inspected; no product changes or certificate queries"
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49680892382",
+      "scope": "Latest completed successful CI inspected; no product edits or certificate queries"
     },
     {
-      "name": "fresh_deployed_runtime",
+      "name": "prior_deployed_runtime_inspection",
       "result": "passed",
       "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49680696064",
-      "scope": "Actual inventory checks passed; fresh engineering domain; runtime checked_no_change"
+      "checked_at": "2026-12-16T00:09:39.341659+00:00",
+      "scope": "Prior actual inventory product checks exit0; report checked_no_change, not a new test execution"
     }
   ],
   "source_freshness": {
     "upstream_fetch": null,
     "measurement": null,
     "publication": null,
-    "scope": "Technical documentation read; no certificate or live-source access"
+    "scope": "No certificate queries or technical-source refresh this run"
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49680696064",
@@ -45,21 +46,20 @@
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e"
   },
   "publication": {
-    "scope": "engineering heartbeat only",
-    "verification": "Compare remote checkpoint after publication"
+    "scope": "Engineering heartbeat only",
+    "verification": "Compare exact-head checkpoint after publication"
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain offline inventory and shared runtime pin; engineering next researches offline Modbus point-map validation.",
+  "next_task": "Maintain offline inventory and pinned runtime; next engineering capability is offline register-value decoding in infrastructure-toolkit with synthetic known-byte vectors.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
   ],
   "task_graph": "Inventory published and byte-verified -> real behavior and zero-suite regressions -> shared harness published -> consumer pin verified -> deployed product checks passed; domain checkpoint refreshed",
   "attempts": {
-    "implementation": 1,
-    "connector_publication": 1,
-    "browser_publication": "succeeded after integration HTTP 403"
+    "connector_publication": "Known integration403 verified once in toolkit; no repeated denied write",
+    "browser_publication": "succeeded"
   }
 }
