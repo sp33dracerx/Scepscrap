@@ -1,26 +1,31 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T16:15:29.971Z",
-  "status": "checked_no_change",
-  "inspected_revision": "5846483ff1ff33f4d3a6cd7400df801fcc05ffaf",
+  "checked_at": "2026-12-16T17:12:44.824Z",
+  "status": "changed_verified",
+  "inspected_revision": "22944748344a0216fdba35aa2fa2f587d6edd96f",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "repository_health",
+      "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh owned head/AGENTS/checkpoint/issues/recent CI inspected; no source edits or new local inventory tests this run."
+      "scope": "Five fresh owned nonarchived heads/instructions/current state/issues/recent CI inspected; no assigned issues/failures; ERCOT MCP issue1 stays with owner."
     },
     {
-      "name": "deployed_runtime",
+      "name": "url_contract",
       "result": "passed",
-      "scope": "Fresh16:14UTC run49843139054 passed7 inventory/17 harness. Actual repository publication receipt and exact-head report bytes verified; overall checked_no_change with fresh engineering. No certificate fetch/trust validation."
+      "scope": "13 local product tests including6 new methods/actual CLI0/2. Eight assertions failed before; first post-fix suite passed. Public source/test hashes match checked bytes; hosted13 passed49855802827."
+    },
+    {
+      "name": "runtime",
+      "result": "inspected",
+      "scope": "Prior16:14UTC inventory7-product report predates correction; fresh13-test dispatch pending. No network/certificate checks."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
-    "upstream_fetch": null,
-    "scope": "Health only; no certificate fetch/content/trust validation or data refresh."
+    "upstream_fetch": "2026-12-16",
+    "scope": "Python3.12 urllib.parse/html.parser official API pages reviewed; no certificate fetch or upstream data refresh."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
@@ -50,23 +55,40 @@
       "product_tests": 7,
       "harness_tests": 17,
       "publication_receipt": "Actual repository VERIFIED_PUBLICATION receipt and exact-head report bytes verified."
+    },
+    "url_validation": {
+      "commit": "22944748344a0216fdba35aa2fa2f587d6edd96f",
+      "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49855802827",
+      "blobs": {
+        "cert_links.py": "d35b2295a64a44cbb84c714ba72f22e8a118af03",
+        "tests/test_url_boundaries.py": "6035114115d0bbb9991e8614b73e159da8e43b87"
+      },
+      "sources": [
+        "https://docs.python.org/3.12/library/urllib.parse.html",
+        "https://docs.python.org/3.12/library/html.parser.html"
+      ],
+      "source_review_date": "2026-12-16",
+      "live_integration": false
     }
   },
   "publication": {
-    "scope": "Operational checkpoint only",
-    "verification": "Fresh report/receipt inspected; final checkpoint public read follows commit."
+    "scope": "URL validation correction/tests/docs/new durable handoff",
+    "verification": "Source/test public hashes and hosted13 verified; final checkpoint read follows commit."
   },
   "unresolved_gaps": [
-    "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
+    "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
+    "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Audit Scepscrap URL/base-element handling with synthetic malformed-port, credential, fragment and cross-origin fixtures; fix demonstrated defects with actual CLI checks and preserve offline inventory scope.",
+  "next_task": "Implement an offline commissioning evidence-file manifest verifier with bounded relative paths, SHA-256 match/missing/mismatch states and synthetic/actual CLI tests; no evidence-truth, signature, certification or equipment-authorization claims.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
-    "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
+    "Passing standalone CI does not upgrade a separately pinned runtime behavior contract.",
+    "Validate explicit authorities before joining; normalized results can conceal a missing host or empty port."
   ],
-  "task_graph": "Inventory published and byte-verified -> real behavior and zero-suite regressions -> shared harness published -> consumer pin verified -> deployed product checks passed; domain checkpoint refreshed",
+  "task_graph": "recover -> primary URL/parser API -> failing fixtures -> prejoin authority checks ->13 tests/CLI -> public hashes/CI -> runtime follow-up -> handoff",
   "attempts": {
-    "connector": "Workbook403 once, no identical retry.",
-    "browser": "Authorized signed-in publication."
+    "connector": "403 once; no identical retry.",
+    "implementation": "Eight pre-fix assertion failures; all13 passed first post-fix run.",
+    "browser": "Authorized signed-in publication; plugin unavailable."
   }
 }
