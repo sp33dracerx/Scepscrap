@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T06:25:59.542Z",
+  "checked_at": "2026-12-16T07:15:48.515Z",
   "status": "checked_no_change",
-  "inspected_revision": "32d413343adc230e8dee1fc5419e7c718cf8c264",
+  "inspected_revision": "3c760115fdaaa3b805035ce25969b91a2dbd8d6a",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -14,14 +14,21 @@
       "name": "offline_product",
       "result": "passed",
       "tests": 7,
-      "scope": "Synthetic inventory and actual CLI tests; no network fetching."
+      "scope": "Synthetic offline inventory and actual CLI tests; no live fetch."
+    },
+    {
+      "name": "prior_hourly_runtime",
+      "result": "passed",
+      "url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49734895605",
+      "checked_at": "2026-12-16T06:26:59.532893+00:00",
+      "scope": "Recent deployed product checks and fresh engineering domain at execution; no new workflow run claimed."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No upstream data refresh; offline product checks only."
+    "scope": "No upstream source-data refresh; offline local behavior audit only."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
@@ -45,12 +52,12 @@
   },
   "publication": {
     "scope": "Engineering heartbeat",
-    "verification": "Exact-head read after browser commit; fresh runtime follow-up pending."
+    "verification": "Exact-head status read follows browser commit; prior runtime evidence remains separately timed."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain current product contracts; engineering next: Offline cgminer DEVS fixture normalizer: explicit device IDs/status, per-device MHS av and temperature semantics, missing watts null, synthetic/CLI tests; no aggregation, network polling or vendor compatibility claims.",
+  "next_task": "Maintain current product contract; engineering continuation: Define and implement offline timestamped fleet-snapshot comparison with explicit caller-declared stable identity, counter reset/replacement/missing-device handling and interval timing before deriving share deltas; synthetic/CLI tests, no polling or automatic dispatch.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
@@ -58,7 +65,7 @@
   "task_graph": "Inventory published and byte-verified -> real behavior and zero-suite regressions -> shared harness published -> consumer pin verified -> deployed product checks passed; domain checkpoint refreshed",
   "attempts": {
     "product_checks": 1,
-    "connector_publication": "Denied403 in toolkit; no duplicate denied requests.",
-    "browser_publication": "authorized signed-in browser"
+    "connector_publication": "Toolkit capability probe denied403 once; no repeated denied calls.",
+    "browser_publication": "Authorized signed-in publication; stale editor prompts verified before replay."
   }
 }
