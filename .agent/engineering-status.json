@@ -1,26 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T10:36:29.653Z",
+  "checked_at": "2026-12-16T11:08:11.029Z",
   "status": "checked_no_change",
-  "inspected_revision": "c825452461ef5ad888e4b48da22f5fab72f1765d",
+  "inspected_revision": "d71818ee8491436d6ba7214406d8bc6189403703",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh head/owned nonarchived metadata/latest successful CI/open issues inspected; no open issues or domain-code edits."
-    },
-    {
-      "name": "existing_runtime",
-      "result": "passed",
-      "scope": "09:18-09:20UTC existing report inspected with passed product checks and fresh engineering at execution; no new runtime claimed."
+      "scope": "Fresh owned nonarchived head/latest successful CI/open issues inspected; no issues or domain code changes."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No source data refresh or new local product checks."
+    "scope": "No live source-data refresh or new local product checks; deployed runtime follow-up separate."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49716389866",
@@ -44,19 +39,19 @@
   },
   "publication": {
     "scope": "Engineering health checkpoint",
-    "verification": "Exact-head read follows commit; existing runtime is independently timed."
+    "verification": "Exact-head read after commit; runtime follow-up pending."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
   ],
-  "next_task": "Maintain product contract; infrastructure continuation: Offline battery-only critical-load runtime with explicit usable DC energy, discharge efficiency, inverter AC limit and constant AC critical/parasitic loads; analytical/CLI tests and primary-source applicability review; no transfer, charging, solar or live controls.",
+  "next_task": "Audit and harden excel-copy XML parsing against entity expansion with compatible pinned parser configuration and synthetic fixtures; preserve ZIP budgets, source immutability and no-clobber output; document remaining parser and sandbox limits.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract."
   ],
   "task_graph": "Inventory published and byte-verified -> real behavior and zero-suite regressions -> shared harness published -> consumer pin verified -> deployed product checks passed; domain checkpoint refreshed",
   "attempts": {
-    "connector": "Toolkit write probe403 once; no identical retry.",
-    "browser": "Authorized signed-in publication after transient recovery."
+    "connector": "Toolkit probe403 once, no repeated denied writes.",
+    "browser": "Authorized signed-in publication."
   }
 }
