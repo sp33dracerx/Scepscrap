@@ -1,14 +1,19 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T23:08:05.755Z",
+  "checked_at": "2026-12-16T23:10:11.199Z",
   "status": "checked_no_change",
-  "inspected_revision": "62f9c3f1578f24bdf667f3ff8e94d252503f83a1",
+  "inspected_revision": "dade02945526e5de85aa15320e0a825d7de7ba58",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "repository_health",
       "result": "passed",
       "scope": "Current owned nonarchived head, AGENTS/status/runtime/issues/latest CI inspected; no open issues or failed CI. Earlier21:13 runtime13 product/17 harness passed; fresh deployed verification pending, no local inventory product run this execution."
+    },
+    {
+      "name": "current_deployed_runtime",
+      "result": "passed",
+      "scope": "Manual49928320316 passed13 product/17 harness; actual VERIFIED_PUBLICATION and exact-commit runtime bytes verified. Fresh engineering, overall checked_no_change. No certificate-content/trust, upstream refresh or scheduled continuity claim."
     }
   ],
   "source_freshness": {
@@ -37,14 +42,13 @@
     },
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
     "runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
-      "publication_commit": "fd609d904c0324792bb66fe3bd7bb3fc88008aea",
-      "runtime_blob": "fd8b588b3fe3a45ce6debf6d946f6e0a68fe1217",
-      "checked_at": "2026-12-16T21:13:50.081688+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49928320316",
+      "publication_commit": "dade02945526e5de85aa15320e0a825d7de7ba58",
+      "runtime_blob": "546bd046866e18584ae456203325a416c34d5f3f",
+      "checked_at": "2026-12-16T23:08:42.528361+00:00",
       "status": "checked_no_change",
       "product_tests": 13,
-      "harness_tests": 17,
-      "publication_receipt": "Actual repository VERIFIED_PUBLICATION receipt and exact-commit report verified; manual dispatch."
+      "harness_tests": 17
     },
     "url_validation": {
       "commit": "22944748344a0216fdba35aa2fa2f587d6edd96f",
@@ -63,7 +67,7 @@
   },
   "publication": {
     "scope": "Engineering operational checkpoint only",
-    "verification": "Engineering checkpoint published; exact-head read and fresh unchanged-product runtime verification pending. No certificate-content/trust or upstream freshness claim."
+    "verification": "Fresh deployed13/17 and exact publication receipt/report verified; engineering checkpoint published and read at exact head."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
