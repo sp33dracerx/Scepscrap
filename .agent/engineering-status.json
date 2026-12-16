@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T14:21:39.706Z",
+  "checked_at": "2026-12-16T14:24:35.125Z",
   "status": "checked_no_change",
-  "inspected_revision": "6937c7bbc3c064b7e6e6f6baa0c18294b97e7e45",
+  "inspected_revision": "d62e77da1f3b8b01c32898514db9a40524d48103",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -12,8 +12,8 @@
     },
     {
       "name": "deployed_runtime",
-      "result": "inspected",
-      "scope": "13:16UTC report run49805475639 checked_no_change; product exit0,7 product/17 harness from prior verified run. Follow-up dispatch pending."
+      "result": "passed",
+      "scope": "Fresh14:23UTC run49818796967:17 harness/7 inventory tests passed; actual repository publication receipt and exact-head report inspected. Engineering fresh, overall checked_no_change; no certificate fetch or validation."
     }
   ],
   "source_freshness": {
@@ -40,11 +40,21 @@
         "https://docs.python.org/3.12/library/html.parser.html"
       ]
     },
-    "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e"
+    "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
+    "runtime_verification": {
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49818796967",
+      "publication_commit": "d62e77da1f3b8b01c32898514db9a40524d48103",
+      "runtime_blob": "2c59e8b95b48c3215b62c8ecb959647f1218f00d",
+      "checked_at": "2026-12-16T14:23:07.734109+00:00",
+      "status": "checked_no_change",
+      "product_tests": 7,
+      "harness_tests": 17,
+      "publication_receipt": "Actual VERIFIED_PUBLICATION repository receipt and exact-head report bytes verified."
+    }
   },
   "publication": {
     "scope": "Operational engineering checkpoint only",
-    "verification": "Fresh expected file edited narrowly; exact public bytes checked after commit."
+    "verification": "Fresh engineering/runtime report bytes and actual runtime publication receipt inspected; final checkpoint read follows commit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool."
