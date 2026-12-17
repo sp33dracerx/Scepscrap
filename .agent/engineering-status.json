@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T05:11:42.926Z",
+  "checked_at": "2026-12-17T05:14:25.084Z",
   "status": "checked_no_change",
-  "inspected_revision": "3cf66f200d700bfb8247738b6a7276ce1c1dbf41",
+  "inspected_revision": "e8bd90d632d24468a63d37737b92e27a839c9402",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -24,6 +24,11 @@
       "name": "prior_runtime_inspection",
       "result": "passed",
       "scope": "Earlier toolkit04:13UTC236/17 and workbook/inventory03:15UTC47/18 plus17 harness passed. Workbook/inventory near2h age; new actual runtime receipts recorded separately after execution. Heartbeats do not refresh execution/source data."
+    },
+    {
+      "name": "current_deployed_runtime",
+      "result": "passed",
+      "scope": "Manual49981767790 passed18 product/17 harness. Actual VERIFIED_PUBLICATION and exact-commit report bytes verified; workbook isolated venv/install/product exit0. Engineering fresh; workbook/inventory healthy, toolkit partial solely missing separate threat-intel checkpoint. Shared pin unchanged. Manual runs do not establish scheduled continuity."
     }
   ],
   "source_freshness": {
@@ -52,10 +57,10 @@
     },
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
     "runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49966046758",
-      "publication_commit": "e7817ea66259b73c14ade2d65b193e75d39cc3de",
-      "runtime_blob": "f198a8e85b29adf56d1fac8651075f15eec72cc3",
-      "checked_at": "2026-12-17T03:15:30.451029+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49981767790",
+      "publication_commit": "e8bd90d632d24468a63d37737b92e27a839c9402",
+      "runtime_blob": "6bc6a182daef61d9f4dc12e55c08a38e8eb6a358",
+      "checked_at": "2026-12-17T05:12:39.375039+00:00",
       "status": "checked_no_change",
       "product_tests": 18,
       "harness_tests": 17,
@@ -94,33 +99,33 @@
     },
     "assigned_runtime_runs": [
       {
+        "repository": "excel-copy",
+        "run": 49981726428,
+        "publication_commit": "d1ba814c6ea92c376b7fb226f09320577f0b61cd",
+        "runtime_blob": "a01e6584687d2ca46646465f3de2e7cb7b3b0811",
+        "checked_at": "2026-12-17T05:12:29.239663+00:00",
+        "status": "checked_no_change",
+        "product_tests": 53,
+        "harness_tests": 17
+      },
+      {
         "repository": "Scepscrap",
-        "run": 49966046758,
-        "publication_commit": "e7817ea66259b73c14ade2d65b193e75d39cc3de",
-        "runtime_blob": "f198a8e85b29adf56d1fac8651075f15eec72cc3",
-        "checked_at": "2026-12-17T03:15:30.451029+00:00",
+        "run": 49981767790,
+        "publication_commit": "e8bd90d632d24468a63d37737b92e27a839c9402",
+        "runtime_blob": "6bc6a182daef61d9f4dc12e55c08a38e8eb6a358",
+        "checked_at": "2026-12-17T05:12:39.375039+00:00",
         "status": "checked_no_change",
         "product_tests": 18,
         "harness_tests": 17
       },
       {
-        "repository": "excel-copy",
-        "run": 49966115664,
-        "publication_commit": "d679821cf8baf4dd16618f5673cedd3f7c54d5a3",
-        "runtime_blob": "612ce65aac0cb0640d9f9de09fe7c4c17a32f020",
-        "checked_at": "2026-12-17T03:15:59.242300+00:00",
-        "status": "checked_no_change",
-        "product_tests": 47,
-        "harness_tests": 17
-      },
-      {
         "repository": "infrastructure-toolkit",
-        "run": 49966163466,
-        "publication_commit": "8b6ab4452f4c87095977b22910cf479bd9cf32a3",
-        "runtime_blob": "d0c97d472e871db5afda29bec2e90981302f53c1",
-        "checked_at": "2026-12-17T03:16:22.985482+00:00",
+        "run": 49981812985,
+        "publication_commit": "d951273212d4b3c67c9dffeebe5cd4d9b7095d94",
+        "runtime_blob": "8678f11c7dc473864fcc471c37c86241b1d862b0",
+        "checked_at": "2026-12-17T05:13:02.331434+00:00",
         "status": "partial",
-        "product_tests": 229,
+        "product_tests": 236,
         "harness_tests": 17
       }
     ],
@@ -162,7 +167,7 @@
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Workbook capability source/test hashes, hosted53 and docs verified; fresh runtime receipts pending separately."
+    "scope": "Workbook capability hashes/hosted53/docs verified. Fresh assigned manual runtime receipts verified at exact returned commits. No release object created."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -181,7 +186,8 @@
       "root_namespace_stream_checks",
       "53_workbook_236_toolkit_18_inventory_17_harness",
       "privacy_license_review",
-      "public_hashes_hosted53"
+      "public_hashes_hosted53",
+      "three_fresh_deployed_runtime_receipts_verified"
     ],
     "next": "offline_cgminer_pools_normalizer"
   },
