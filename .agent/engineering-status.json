@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T20:12:41.216Z",
+  "checked_at": "2026-12-17T21:06:19.930Z",
   "status": "checked_no_change",
-  "inspected_revision": "61393493be6b7c90f137d88fb9afdc6044077b1b",
+  "inspected_revision": "5279ce7b63a8f6fba2877eeaa23a247078cf1998",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -236,9 +236,9 @@
   },
   "current_run_health": {
     "checks": [
-      "Fresh owned head/instructions/issues/latestCI inspected; no open issue returned",
-      "22 inventory tests including actual CLI passed locally",
-      "19:49 deployed report inspected; checks passed, fresh engineering and checked_no_change"
+      "Fresh head/instructions/checkpoints/latestCI inspected; no open issues returned",
+      "22 inventory tests including actual CLI passed",
+      "19:49 deployed runtime report inspected, product passes and checked_no_change; prior execution not refreshed by heartbeat"
     ],
     "source_freshness": "No upstream fetch/content/trust validation; source unchanged",
     "publication": "Engineering heartbeat only",
@@ -247,7 +247,7 @@
     ],
     "next_task": "Recover fresh inventory head/instructions/issues/CI/runtime and inspect candidate-link subset before selecting a demonstrated bounded improvement; no fetching/content/trust/SCEP claims.",
     "blockers": [
-      "Connector403; authorized signed-in browser publishing works"
+      "Connector403; authorized signed-in browser works"
     ]
   }
 }
