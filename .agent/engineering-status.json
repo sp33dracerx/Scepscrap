@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T07:21:30.217Z",
+  "checked_at": "2026-12-17T08:06:39.958Z",
   "status": "checked_no_change",
-  "inspected_revision": "63cea0ca69d55d21638741c0510e836e860aa592",
+  "inspected_revision": "ba3d32e37850587f28d2d08ab6b064e1e3bb248b",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh owned head/AGENTS/domain/runtime/issues/latest CI inspected; no assigned issue/CI failure or product changes."
+      "scope": "Fresh owned head/AGENTS/domain/runtime/issues/latest CI inspected; no issue/CI failure or product change."
     },
     {
-      "name": "current_deployed_behavior",
+      "name": "deployed_runtime_inspection",
       "result": "passed",
-      "scope": "Manual49999699033 passed18 inventory/17 harness; VERIFIED_PUBLICATION and exact-commit report verified. Engineering fresh age91.134098s checked_no_change; overall checked_no_change. No local inventory suite claimed, no upstream data refresh or certificate content validation. Manual dispatch does not prove scheduled continuity."
+      "scope": "Existing run50000633453 report checked07:26:05.607559UTC inspected at current head. Product exit0; engineering fresh and overall checked_no_change. Earlier execution time retained; no local suite or new execution/content validation claimed."
     }
   ],
   "source_freshness": {
@@ -171,7 +171,7 @@
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Fresh engineering health and deployed18/17 runtime49999699033 verified public. No product/dependency/license changes or release."
+    "scope": "Existing offline inventory capability and current operational state inspected; health checkpoint only. No product/dependency/license or source-data change."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -183,13 +183,11 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh_head_instructions_issues_CI_prior_runtime",
-      "fresh18_17_runtime_receipt"
+      "fresh_head_instructions_health_runtime_inspection"
     ],
-    "next": "recover_fresh_inventory_health"
+    "next": "recover_next_fresh_head_and_inventory_subset"
   },
   "attempts": {
-    "publication": "Narrow authorized signed-in status edit; no product/dependency/license/other-owner changes.",
-    "checks": "Fresh deployed18/17 passed; no local inventory suite claimed."
+    "checks": "Read-only health/runtime inspection; no product edit or new local execution."
   }
 }
