@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T01:13:02.992Z",
+  "checked_at": "2026-12-17T01:19:53.761Z",
   "status": "checked_no_change",
-  "inspected_revision": "cdb0a6d6be1fc4e02b05cd8bb6102b0f17a75850",
+  "inspected_revision": "05b420ed33fe0b98536aab2d312dcc29265e891b",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health_runtime_inspection",
       "result": "passed",
-      "scope": "Fresh head/AGENTS/checkpoints/issues/latest CI inspected; no issues/failures. Actual deployed00:58:51UTC report49946359823 product exit0 and fresh engineering inspected. Earlier execution, not a new local inventory test or certificate/content/source refresh."
+      "scope": "Fresh owned head/AGENTS/state/issues/latest CI inspected, no issues/failures. Earlier actual00:58UTC13 product/17 harness passed; report inspected, no new local inventory checks or certificate/content/source refresh."
     }
   ],
   "source_freshness": {
@@ -62,13 +62,13 @@
   },
   "publication": {
     "scope": "Engineering operational checkpoint only",
-    "verification": "Engineering checkpoint exact-head read verified; recent00:58UTC deployed13/17 and actual publication receipt/report verified. No new inventory product edits or certificate/content/upstream freshness claim."
+    "verification": "Assigned engineering checkpoint published; exact-head verification pending. Existing verified runtime receipts retained at actual execution times, no inventory product edit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Implement an offline pump hydraulic and electrical power balance from explicit SI flow, head, density and pump/motor/VFD efficiencies. Add unit, zero-flow, finite-value and analytical/actual CLI tests. Do not infer system operating points, equipment suitability or guaranteed savings.",
+  "next_task": "Implement an offline tank and irrigation water-balance simulator with explicit litres, timestep duration, inflow and withdrawal requests, pump-flow limits, initial/capacity bounds, overflow and unmet demand. Use deterministic conservation and synthetic/actual CLI tests. No sensor/network reads or actuation.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract.",
