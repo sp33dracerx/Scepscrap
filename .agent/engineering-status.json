@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T08:06:39.958Z",
+  "checked_at": "2026-12-17T09:10:48.751Z",
   "status": "checked_no_change",
-  "inspected_revision": "ba3d32e37850587f28d2d08ab6b064e1e3bb248b",
+  "inspected_revision": "411d12b934c28ec9b23381a5805399a98e19a519",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -11,9 +11,9 @@
       "scope": "Fresh owned head/AGENTS/domain/runtime/issues/latest CI inspected; no issue/CI failure or product change."
     },
     {
-      "name": "deployed_runtime_inspection",
+      "name": "prior_runtime_inspection",
       "result": "passed",
-      "scope": "Existing run50000633453 report checked07:26:05.607559UTC inspected at current head. Product exit0; engineering fresh and overall checked_no_change. Earlier execution time retained; no local suite or new execution/content validation claimed."
+      "scope": "Existing07:26UTC runtime reports passing product checks. Earlier execution time retained; approaching2h age. Fresh manual follow-up pending; no local suite/source refresh or content validation claimed."
     }
   ],
   "source_freshness": {
@@ -171,7 +171,7 @@
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Existing offline inventory capability and current operational state inspected; health checkpoint only. No product/dependency/license or source-data change."
+    "scope": "Health checkpoint only; existing offline inventory unchanged. Fresh runtime follow-up pending."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -183,9 +183,9 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh_head_instructions_health_runtime_inspection"
+      "fresh_head_instructions_health_prior_runtime"
     ],
-    "next": "recover_next_fresh_head_and_inventory_subset"
+    "next": "fresh_inventory_runtime_receipt"
   },
   "attempts": {
     "checks": "Read-only health/runtime inspection; no product edit or new local execution."
