@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T09:13:04.686Z",
+  "checked_at": "2026-12-17T10:14:34.875Z",
   "status": "checked_no_change",
-  "inspected_revision": "717bcf596c0c6c8628d6b1e98268b4232a5a074a",
+  "inspected_revision": "5d07d8c1c570dbaf46756474a220573ab59b63dc",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -11,9 +11,9 @@
       "scope": "Fresh owned head/AGENTS/domain/runtime/issues/latest CI inspected; no issue/CI failure or product change."
     },
     {
-      "name": "fresh_deployed_behavior",
+      "name": "runtime_inspection",
       "result": "passed",
-      "scope": "Manual50017786510 passed18 inventory/17 harness. VERIFIED_PUBLICATION and exact-commit report inspected. Engineering fresh age58.644962seconds; overall checked_no_change. No local suite, product/source-data change, certificate-content validation or scheduled-continuity claim."
+      "scope": "Existing09:11:47UTC runtime50017786510 passed18 product/17 harness, product exit0. Earlier execution time retained; no new local suite/source-data freshness/content validation claimed."
     }
   ],
   "source_freshness": {
@@ -171,7 +171,7 @@
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Fresh health and deployed18/17 runtime receipt verified. No product/dependency/license changes."
+    "scope": "Existing offline inventory/runtime inspected; health checkpoint only. No product/dependency/license change."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -183,10 +183,9 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh_head_instructions_health_prior_runtime",
-      "fresh18_17_runtime_receipt"
+      "fresh_head_instructions_health_runtime"
     ],
-    "next": "recover_fresh_inventory_health_and_subset"
+    "next": "recover_next_fresh_inventory_health_and_subset"
   },
   "attempts": {
     "checks": "Read-only health/runtime inspection; no product edit or new local execution."
