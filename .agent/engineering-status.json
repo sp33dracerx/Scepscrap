@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T11:16:28.359Z",
+  "checked_at": "2026-12-17T11:20:44.542Z",
   "status": "checked_no_change",
-  "inspected_revision": "ce5c4c1adde5cea15237776e37d129c48c8bb884",
+  "inspected_revision": "6e003cd6deb63e66fc40faf97a52818a23468795",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -11,9 +11,9 @@
       "scope": "Fresh owned head/AGENTS/domain/runtime/issues/latest CI inspected; no assigned issue/latest CI failure or inventory code change."
     },
     {
-      "name": "runtime_inspection",
-      "result": "pending",
-      "scope": "Prior09:11:47UTC runtime18/17 is older than2h; new deployed follow-up will verify actual product checks. No new local inventory suite or upstream data claimed."
+      "name": "deployed_runtime",
+      "result": "passed",
+      "scope": "Manual50040439445 passed18 product/17 harness, product exit0; actual repository-scoped VERIFIED_PUBLICATION and exact-commit report inspected. checked_no_change with fresh engineering age90.999375seconds. No new local inventory suite, live fetching, content/trust validation or source-data refresh."
     }
   ],
   "source_freshness": {
@@ -42,14 +42,14 @@
     },
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
     "runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50017786510",
-      "publication_commit": "717bcf596c0c6c8628d6b1e98268b4232a5a074a",
-      "runtime_blob": "38af7570e6796eb2343496bf76c9b8013a5a571f",
-      "checked_at": "2026-12-17T09:11:47.395962+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50040439445",
+      "publication_commit": "6e003cd6deb63e66fc40faf97a52818a23468795",
+      "runtime_blob": "0cff6cec6618da84345d77c598064c4b356da32a",
+      "checked_at": "2026-12-17T11:17:59.358375+00:00",
       "status": "checked_no_change",
       "product_tests": 18,
       "harness_tests": 17,
-      "publication_receipt": "Actual VERIFIED_PUBLICATION and exact-commit report inspected; manual dispatch."
+      "publication_receipt": "Actual repository-scoped log receipt and exact-commit report inspected; manual dispatch."
     },
     "url_validation": {
       "commit": "22944748344a0216fdba35aa2fa2f587d6edd96f",
@@ -171,7 +171,7 @@
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Existing offline inventory healthy at inspected head; engineering checkpoint only. New deployed execution follow-up pending."
+    "scope": "Inventory code unchanged; fresh engineering checkpoint and deployed18 runtime verified. Shared pin unchanged."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -179,16 +179,19 @@
   ],
   "next_task": "On the next run, inspect fresh inventory head/instructions/issues/CI/runtime and its documented URL subset before selecting a bounded link-inventory improvement. Preserve offline/no-fetch/content-trust limitations.",
   "lessons": [
-    "Engineering freshness cannot substitute for actual runtime execution or source-data freshness."
+    "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
+    "Select the exact repository publication receipt; harness tests also emit example receipts."
   ],
   "task_graph": {
     "completed": [
-      "fresh_owned_health_instructions_issues_CI_runtime"
+      "fresh_owned_health_instructions_issues_CI_runtime",
+      "deployed18_report_and_receipt_verified"
     ],
-    "next": "verify_fresh_deployed_inventory_execution"
+    "next": "recover_next_fresh_inventory_health_and_subset"
   },
   "attempts": {
     "checks": "Read-only inventory health; no code edit/new local suite. Prior execution retained as historical.",
-    "publication": "Authorized signed-in browser checkpoint publication; no access/identity/history changes."
+    "publication": "Authorized signed-in browser checkpoint publication; no access/identity/history changes.",
+    "receipts": "Initial generic parser selected harness example hash/404; exact repository receipt then verified. No claim from example."
   }
 }
