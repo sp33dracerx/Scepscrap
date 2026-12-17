@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T01:11:11.720Z",
+  "checked_at": "2026-12-17T01:13:02.992Z",
   "status": "checked_no_change",
   "inspected_revision": "cdb0a6d6be1fc4e02b05cd8bb6102b0f17a75850",
   "execution": "scheduled_engineering",
@@ -37,10 +37,10 @@
     },
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
     "runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49928320316",
-      "publication_commit": "dade02945526e5de85aa15320e0a825d7de7ba58",
-      "runtime_blob": "546bd046866e18584ae456203325a416c34d5f3f",
-      "checked_at": "2026-12-16T23:08:42.528361+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49946359823",
+      "publication_commit": "cdb0a6d6be1fc4e02b05cd8bb6102b0f17a75850",
+      "runtime_blob": "f642f28cf92695f102278db5239a2903b22e7acb",
+      "checked_at": "2026-12-17T00:58:51.043969+00:00",
       "status": "checked_no_change",
       "product_tests": 13,
       "harness_tests": 17
@@ -62,7 +62,7 @@
   },
   "publication": {
     "scope": "Engineering operational checkpoint only",
-    "verification": "Fresh assigned engineering checkpoint; exact-head read pending. No inventory product changes. Earlier runtime evidence retained separately."
+    "verification": "Engineering checkpoint exact-head read verified; recent00:58UTC deployed13/17 and actual publication receipt/report verified. No new inventory product edits or certificate/content/upstream freshness claim."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
