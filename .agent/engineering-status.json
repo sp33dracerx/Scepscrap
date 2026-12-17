@@ -62,7 +62,7 @@
   },
   "publication": {
     "scope": "Engineering operational checkpoint only",
-    "verification": "Assigned engineering checkpoint published; exact-head verification pending. Existing verified runtime receipts retained at actual execution times, no inventory product edit."
+    "verification": "Assigned engineering checkpoint published and exact-head inspected; earlier verified runtime receipts retained at actual execution times. No inventory product edit or certificate/source freshness."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
