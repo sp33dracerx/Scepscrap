@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T15:18:00Z",
-  "status": "partial",
+  "checked_at": "2026-12-17T15:21:00Z",
+  "status": "checked_no_change",
   "inspected_revision": "79b5e6a69db2ac8959f53a8dc290c975c4343db3",
   "execution": "scheduled_engineering",
   "checks": [
@@ -194,14 +194,18 @@
   },
   "current_run": {
     "checks": [
-      "Latest3 Actions runs inspected, all success",
-      "Runtime13:17:47UTC inspected: product checks passed, then checked_no_change"
+      "Hosted18 inventory behavior tests and17 harness checks passed in fresh runtime50086955102",
+      "Published runtime report inspected; engineering checkpoint fresh; runtime overall partial reflects prior pending checkpoint"
     ],
-    "source_freshness": "No new local inventory tests or upstream refresh; prior deployed evidence only",
-    "publication": "heartbeat only; source unchanged",
+    "runtime_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50086955102",
+    "runtime_publication_commit": "564110b54a7e7d40f64ab4bf33e5cd065c8b87fb",
+    "runtime_blob": "7a64556e8c74beca8d5cdd7469c93ab00edcbaaf",
+    "runtime_checked_at": "2026-12-17T15:20:39.041487+00:00",
+    "source_freshness": "Offline synthetic tests only; no upstream content fetch or certificate verification",
+    "publication": "Heartbeat verified through signed-in browser; no source changes",
     "unresolved_gaps": [
-      "Runtime execution is now older than2hours; fresh dispatch/report verification pending"
+      "No live fetching/content/trust validation; next runtime must consume this cleared checkpoint"
     ],
-    "next_task": "Recover fresh candidate URL policy/tests and demonstrate a bounded offline inventory gap before implementation. Preserve no-fetch/no-enrollment/no-content-trust boundaries."
+    "next_task": "On the next run, inspect fresh inventory head/instructions/issues/CI/runtime and its documented URL subset before selecting a bounded link-inventory improvement. Preserve offline/no-fetch/content-trust limitations."
   }
 }
