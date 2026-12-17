@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T15:21:00Z",
-  "status": "checked_no_change",
-  "inspected_revision": "79b5e6a69db2ac8959f53a8dc290c975c4343db3",
+  "checked_at": "2026-12-17T16:12:00Z",
+  "status": "changed_verified",
+  "inspected_revision": "3ef8e37c8654b810a5f4ee81d61c4fa394004063",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -177,7 +177,7 @@
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "On the next run, inspect fresh inventory head/instructions/issues/CI/runtime and its documented URL subset before selecting a bounded link-inventory improvement. Preserve offline/no-fetch/content-trust limitations.",
+  "next_task": "Inspect toolkit Modbus PDU contracts and official TCP guide; demonstrate the gap then implement a bounded offline single-response MBAP envelope inspector with explicit request transaction/unit/function/quantity checks. No polling or authenticated-association claim.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts."
@@ -194,18 +194,33 @@
   },
   "current_run": {
     "checks": [
-      "Hosted18 inventory behavior tests and17 harness checks passed in fresh runtime50086955102",
-      "Published runtime report inspected; engineering checkpoint fresh; runtime overall partial reflects prior pending checkpoint"
+      "22 inventory tests and actual CLI0/2 passed; four new methods produced9 baseline failures",
+      "293 toolkit,17 harness and64 isolated workbook tests passed",
+      "Original MIT/std lib, whitespace, credential-pattern, licensing/privacy and narrow diff reviewed"
     ],
-    "runtime_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50086955102",
-    "runtime_publication_commit": "564110b54a7e7d40f64ab4bf33e5cd065c8b87fb",
-    "runtime_blob": "7a64556e8c74beca8d5cdd7469c93ab00edcbaaf",
-    "runtime_checked_at": "2026-12-17T15:20:39.041487+00:00",
-    "source_freshness": "Offline synthetic tests only; no upstream content fetch or certificate verification",
-    "publication": "Heartbeat verified through signed-in browser; no source changes",
+    "source_freshness": {
+      "source": "https://docs.python.org/3.12/library/urllib.parse.html#urllib.parse.urljoin",
+      "read_date_utc": "2026-12-17",
+      "upstream_measurements": null,
+      "scope": "primary reference only; no live fetch/certificate validation"
+    },
+    "publication": {
+      "status": "verified_public",
+      "commit": "96d13c21751603180eb803ca3df49ee37e535427",
+      "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50097239445",
+      "source_blob": "2f3f9a8a8d03433b913080a63b43936cd4e8d9c5",
+      "test_blob": "b2f83b064d83fac3bea9530890ef356555645233",
+      "README_blob": "4008ff3b3f07b59458f8b7d788d33d01c5c37b84"
+    },
+    "attempts": {
+      "implementation": 1,
+      "connector": "403 once/no retry",
+      "browser": "published"
+    },
     "unresolved_gaps": [
-      "No live fetching/content/trust validation; next runtime must consume this cleared checkpoint"
+      "Fresh22 deployed runtime follow-up pending; prior15:20 report executed18 product tests",
+      "Candidate inventory only; no safe-fetch/content/trust/DOM conformance"
     ],
-    "next_task": "On the next run, inspect fresh inventory head/instructions/issues/CI/runtime and its documented URL subset before selecting a bounded link-inventory improvement. Preserve offline/no-fetch/content-trust limitations."
+    "next_task": "Inspect toolkit Modbus PDU contracts and official TCP guide; demonstrate the gap then implement a bounded offline single-response MBAP envelope inspector with explicit request transaction/unit/function/quantity checks. No polling or authenticated-association claim."
   }
 }
