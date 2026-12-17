@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T16:12:00Z",
+  "checked_at": "2026-12-17T16:14:00Z",
   "status": "changed_verified",
   "inspected_revision": "3ef8e37c8654b810a5f4ee81d61c4fa394004063",
   "execution": "scheduled_engineering",
@@ -196,7 +196,8 @@
     "checks": [
       "22 inventory tests and actual CLI0/2 passed; four new methods produced9 baseline failures",
       "293 toolkit,17 harness and64 isolated workbook tests passed",
-      "Original MIT/std lib, whitespace, credential-pattern, licensing/privacy and narrow diff reviewed"
+      "Original MIT/std lib, whitespace, credential-pattern, licensing/privacy and narrow diff reviewed",
+      "Fresh deployed22 behavior and17 harness passed; published runtime bytes/status inspected"
     ],
     "source_freshness": {
       "source": "https://docs.python.org/3.12/library/urllib.parse.html#urllib.parse.urljoin",
@@ -218,9 +219,19 @@
       "browser": "published"
     },
     "unresolved_gaps": [
-      "Fresh22 deployed runtime follow-up pending; prior15:20 report executed18 product tests",
       "Candidate inventory only; no safe-fetch/content/trust/DOM conformance"
     ],
-    "next_task": "Inspect toolkit Modbus PDU contracts and official TCP guide; demonstrate the gap then implement a bounded offline single-response MBAP envelope inspector with explicit request transaction/unit/function/quantity checks. No polling or authenticated-association claim."
+    "next_task": "Inspect toolkit Modbus PDU contracts and official TCP guide; demonstrate the gap then implement a bounded offline single-response MBAP envelope inspector with explicit request transaction/unit/function/quantity checks. No polling or authenticated-association claim.",
+    "deployed": {
+      "run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50098002045",
+      "publication_commit": "139d69b9ef1f3caf60fee65de5e5dff8de1633b9",
+      "runtime_blob": "9d4ecf978d6905b6036f1fdb2dceed543752187a",
+      "checked_at": "2026-12-17T16:13:55.079705+00:00",
+      "product_tests": 22,
+      "harness_tests": 17,
+      "status": "checked_no_change",
+      "engineering_fresh": true,
+      "publication_receipt": "Observed VERIFIED_PUBLICATION in actual job log"
+    }
   }
 }
