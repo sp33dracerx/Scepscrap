@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T21:06:19.930Z",
+  "checked_at": "2026-12-17T22:13:27.692Z",
   "status": "checked_no_change",
-  "inspected_revision": "5279ce7b63a8f6fba2877eeaa23a247078cf1998",
+  "inspected_revision": "2aafd0c6da31754df5a90dbcceef6b77bf18f776",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -177,7 +177,7 @@
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Recover fresh inventory head/instructions/issues/CI/runtime and inspect candidate-link subset before selecting a demonstrated bounded improvement; no fetching/content/trust/SCEP claims.",
+  "next_task": "Rotate to Scepscrap: add an opt-in reject-query candidate URL policy while preserving default allow behavior. Count query_disallowed rejections, treat an explicit empty query delimiter consistently before normalization, and cover relative/absolute URLs, fragments, duplicates, synthetic fixtures and actual CLI. No fetching, certificate content/trust or URL-secrecy guarantee.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts."
@@ -236,18 +236,19 @@
   },
   "current_run_health": {
     "checks": [
-      "Fresh head/instructions/checkpoints/latestCI inspected; no open issues returned",
+      "Fresh head/instructions/state/latestCI inspected; no open issue returned",
       "22 inventory tests including actual CLI passed",
-      "19:49 deployed runtime report inspected, product passes and checked_no_change; prior execution not refreshed by heartbeat"
+      "19:49 prior product report inspected; stale actual runtime execution pending refresh"
     ],
     "source_freshness": "No upstream fetch/content/trust validation; source unchanged",
     "publication": "Engineering heartbeat only",
     "unresolved_gaps": [
-      "Candidate inventory only; no certificate validation/trust/SCEP enrollment"
+      "Stale runtime execution pending refresh",
+      "Candidate inventory only; no certificate validation/trust/SCEP"
     ],
-    "next_task": "Recover fresh inventory head/instructions/issues/CI/runtime and inspect candidate-link subset before selecting a demonstrated bounded improvement; no fetching/content/trust/SCEP claims.",
+    "next_task": "Rotate to Scepscrap: add an opt-in reject-query candidate URL policy while preserving default allow behavior. Count query_disallowed rejections, treat an explicit empty query delimiter consistently before normalization, and cover relative/absolute URLs, fragments, duplicates, synthetic fixtures and actual CLI. No fetching, certificate content/trust or URL-secrecy guarantee.",
     "blockers": [
-      "Connector403; authorized signed-in browser works"
+      "Connector403; authorized browser works"
     ]
   }
 }
