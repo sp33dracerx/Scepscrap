@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T16:14:00Z",
-  "status": "changed_verified",
-  "inspected_revision": "3ef8e37c8654b810a5f4ee81d61c4fa394004063",
+  "checked_at": "2026-12-17T17:12:29Z",
+  "status": "checked_no_change",
+  "inspected_revision": "b93dbf4dcd6071666b2e24d8497ca9be41bf04ec",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -177,7 +177,7 @@
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Inspect toolkit Modbus PDU contracts and official TCP guide; demonstrate the gap then implement a bounded offline single-response MBAP envelope inspector with explicit request transaction/unit/function/quantity checks. No polling or authenticated-association claim.",
+  "next_task": "Rotate to mining telemetry: inspect existing cgminer/fleet contracts, demonstrate the efficiency gap, then implement a separate offline per-snapshot hash/power efficiency summary with explicit co-timed measured electrical watts and hashrate assumptions. Preserve missing/zero-power/hash distinctions; no polling, hardware-health or savings claim.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts."
@@ -233,5 +233,17 @@
       "engineering_fresh": true,
       "publication_receipt": "Observed VERIFIED_PUBLICATION in actual job log"
     }
+  },
+  "current_run_health": {
+    "checks": [
+      "22 local inventory tests passed including actualCLI",
+      "Latest hostedCI succeeded;16:13 runtime22/17 passed, fresh engineering checkpoint and checked_no_change report inspected"
+    ],
+    "source_freshness": "No upstream fetch, certificate/trust validation or source changes",
+    "publication": "Heartbeat only",
+    "blockers": [
+      "Connector403; browser publishing works"
+    ],
+    "next_task": "Rotate to mining telemetry: inspect existing cgminer/fleet contracts, demonstrate the efficiency gap, then implement a separate offline per-snapshot hash/power efficiency summary with explicit co-timed measured electrical watts and hashrate assumptions. Preserve missing/zero-power/hash distinctions; no polling, hardware-health or savings claim."
   }
 }
