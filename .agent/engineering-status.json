@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T19:17:21.975Z",
+  "checked_at": "2026-12-17T20:12:41.216Z",
   "status": "checked_no_change",
-  "inspected_revision": "0841ce15c58f54f09703b1b1fbc45e5d2300e2d7",
+  "inspected_revision": "61393493be6b7c90f137d88fb9afdc6044077b1b",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -236,29 +236,18 @@
   },
   "current_run_health": {
     "checks": [
-      "22 inventory tests including actual CLI passed",
       "Fresh owned head/instructions/issues/latestCI inspected; no open issue returned",
-      "18:19 deployed22/17 published runtime inspected, checked_no_change; prior actual execution retained"
+      "22 inventory tests including actual CLI passed locally",
+      "19:49 deployed report inspected; checks passed, fresh engineering and checked_no_change"
     ],
     "source_freshness": "No upstream fetch/content/trust validation; source unchanged",
     "publication": "Engineering heartbeat only",
     "unresolved_gaps": [
-      "Offline candidate inventory only; no certificate trust/content verification"
-    ],
-    "blockers": [
-      "Connector403; authorized signed-in browser works"
+      "Candidate inventory only; no certificate validation/trust/SCEP enrollment"
     ],
     "next_task": "Recover fresh inventory head/instructions/issues/CI/runtime and inspect candidate-link subset before selecting a demonstrated bounded improvement; no fetching/content/trust/SCEP claims.",
-    "deployed": {
-      "run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50124586948",
-      "publication_commit": "9c19276672bcab3cd2917f7c1c04457f56471e94",
-      "runtime_blob": "3275d96e0ff67a6cb93914a2d2171ba8b2c5acfc",
-      "checked_at": "2026-12-17T18:19:46.867054+00:00",
-      "product_tests": 22,
-      "harness_tests": 17,
-      "status": "checked_no_change",
-      "engineering_fresh": true,
-      "receipt": "Observed actual job VERIFIED_PUBLICATION and fresh public report"
-    }
+    "blockers": [
+      "Connector403; authorized signed-in browser publishing works"
+    ]
   }
 }
