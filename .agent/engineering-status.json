@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T07:18:26.052Z",
+  "checked_at": "2026-12-17T07:21:30.217Z",
   "status": "checked_no_change",
-  "inspected_revision": "3f6e5250465e435f7a05e4e7f593c3e92897ab79",
+  "inspected_revision": "63cea0ca69d55d21638741c0510e836e860aa592",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -11,9 +11,9 @@
       "scope": "Fresh owned head/AGENTS/domain/runtime/issues/latest CI inspected; no assigned issue/CI failure or product changes."
     },
     {
-      "name": "prior_deployed_behavior",
+      "name": "current_deployed_behavior",
       "result": "passed",
-      "scope": "Prior05:12UTC runtime passed18 inventory/17 harness. That execution is now older than2h, not refreshed by this checkpoint; fresh manual execution pending. No local inventory suite run in this engineering session."
+      "scope": "Manual49999699033 passed18 inventory/17 harness; VERIFIED_PUBLICATION and exact-commit report verified. Engineering fresh age91.134098s checked_no_change; overall checked_no_change. No local inventory suite claimed, no upstream data refresh or certificate content validation. Manual dispatch does not prove scheduled continuity."
     }
   ],
   "source_freshness": {
@@ -42,14 +42,14 @@
     },
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
     "runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49981767790",
-      "publication_commit": "e8bd90d632d24468a63d37737b92e27a839c9402",
-      "runtime_blob": "6bc6a182daef61d9f4dc12e55c08a38e8eb6a358",
-      "checked_at": "2026-12-17T05:12:39.375039+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49999699033",
+      "publication_commit": "63cea0ca69d55d21638741c0510e836e860aa592",
+      "runtime_blob": "42f427061a56324f9fd0f1908cf5926343f790ea",
+      "checked_at": "2026-12-17T07:19:57.186098+00:00",
       "status": "checked_no_change",
       "product_tests": 18,
       "harness_tests": 17,
-      "publication_receipt": "Actual VERIFIED_PUBLICATION and exact-commit runtime bytes verified; manual dispatch."
+      "publication_receipt": "Actual VERIFIED_PUBLICATION and exact-commit report inspected; manual dispatch."
     },
     "url_validation": {
       "commit": "22944748344a0216fdba35aa2fa2f587d6edd96f",
@@ -171,24 +171,25 @@
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Existing inventory capability public, no product change. Fresh deployed18 follow-up pending; heartbeat does not refresh prior execution."
+    "scope": "Fresh engineering health and deployed18/17 runtime49999699033 verified public. No product/dependency/license changes or release."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Verify fresh assigned hourly runtime and exact-commit report for18 inventory tests/17 harness. Preserve link-only/no-fetch limitations and continue relevant inventory backlog after toolkit motor calculation rotation.",
+  "next_task": "On the next run, inspect fresh inventory head/instructions/issues/CI/runtime and its documented URL subset before selecting a bounded link-inventory improvement. Preserve offline/no-fetch/content-trust limitations.",
   "lessons": [
     "A fresh engineering checkpoint cannot refresh an older product execution."
   ],
   "task_graph": {
     "completed": [
-      "fresh_head_instructions_issues_CI_prior_runtime"
+      "fresh_head_instructions_issues_CI_prior_runtime",
+      "fresh18_17_runtime_receipt"
     ],
-    "next": "fresh_inventory_runtime_receipt"
+    "next": "recover_fresh_inventory_health"
   },
   "attempts": {
     "publication": "Narrow authorized signed-in status edit; no product/dependency/license/other-owner changes.",
-    "checks": "Fresh deployed follow-up pending; no local inventory tests claimed."
+    "checks": "Fresh deployed18/17 passed; no local inventory suite claimed."
   }
 }
