@@ -42,6 +42,12 @@ def inventory(html, base_url):
             self.urls = set()
             self.anchors = 0
             self.rejected = 0
+            self.reasons = dict.fromkeys(('missing_href', 'duplicate_href', 'invalid_url',
+                                         'outside_origin', 'non_pem_suffix'), 0)
+
+        def reject(self, reason):
+            self.rejected += 1
+            self.reasons[reason] += 1
 
         def handle_starttag(self, tag, attrs):
             if tag != 'a':
@@ -50,9 +56,13 @@ def inventory(html, base_url):
             if self.anchors > MAX_ANCHORS:
                 raise ValueError('more than 10000 anchors')
             hrefs = [value for key, value in attrs if key == 'href']
+            if not hrefs:
+                self.reject('missing_href')
+                return
+            if len(hrefs) > 1:
+                self.reject('duplicate_href')
+                return
             try:
-                if len(hrefs) != 1:
-                    raise ValueError('one href required')
                 href = hrefs[0]
                 if not isinstance(href, str) or not href or any(ord(c) <= 32 or ord(c) >= 127 for c in href) or '\\' in href:
                     raise ValueError('invalid href text')
@@ -61,19 +71,24 @@ def inventory(html, base_url):
                     # Joining can conceal a missing authority or an empty port.
                     parts(href if reference.scheme else base.scheme + ':' + href)
                 p, target = parts(urljoin(base_url, href))
-                if target != origin or not p.path.lower().endswith('.pem'):
-                    raise ValueError('outside origin or PEM suffix')
-                scheme, host, port = target
-                authority = host if port == (443 if scheme == 'https' else 80) else host + ':' + str(port)
-                self.urls.add(urlunsplit((scheme, authority, p.path, p.query, '')))
             except ValueError:
-                self.rejected += 1
+                self.reject('invalid_url')
+                return
+            if target != origin:
+                self.reject('outside_origin')
+                return
+            if not p.path.lower().endswith('.pem'):
+                self.reject('non_pem_suffix')
+                return
+            scheme, host, port = target
+            authority = host if port == (443 if scheme == 'https' else 80) else host + ':' + str(port)
+            self.urls.add(urlunsplit((scheme, authority, p.path, p.query, '')))
 
     parser = Parser()
     parser.feed(html)
     parser.close()
     return {'base_url': base_url, 'urls': sorted(parser.urls), 'anchors_seen': parser.anchors,
-            'rejected_anchors': parser.rejected, 'network_requests': 0,
+            'rejected_anchors': parser.rejected, 'rejection_reasons': parser.reasons, 'network_requests': 0,
             'certificate_contents_verified': False}
 
 
