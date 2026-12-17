@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T00:07:49.642Z",
+  "checked_at": "2026-12-17T01:11:11.720Z",
   "status": "checked_no_change",
-  "inspected_revision": "b107f922adfef6fe4b3cd2ff23eb587c1f9ce101",
+  "inspected_revision": "cdb0a6d6be1fc4e02b05cd8bb6102b0f17a75850",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "health_and_runtime_inspection",
+      "name": "owned_health_runtime_inspection",
       "result": "passed",
-      "scope": "Fresh owned head/AGENTS/status/issues/latest CI inspected; no assigned issues/failures. Deployed23:08UTC run49928320316 passed13 product/17 harness; actual earlier report inspected, no new local inventory test or certificate/content/source refresh."
+      "scope": "Fresh head/AGENTS/checkpoints/issues/latest CI inspected; no issues/failures. Actual deployed00:58:51UTC report49946359823 product exit0 and fresh engineering inspected. Earlier execution, not a new local inventory test or certificate/content/source refresh."
     }
   ],
   "source_freshness": {
@@ -62,13 +62,13 @@
   },
   "publication": {
     "scope": "Engineering operational checkpoint only",
-    "verification": "Fresh engineering health checkpoint; prior verified deployed13/17 receipt retained at actual execution time. No inventory product edit this run."
+    "verification": "Fresh assigned engineering checkpoint; exact-head read pending. No inventory product changes. Earlier runtime evidence retained separately."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Implement an offline commissioning evidence-reference coverage validator joining declared evidence IDs to manifest paths and digests. Reject ambiguous bindings and report missing references explicitly; keep byte consistency separate from evidence acceptance, authenticity and readiness. Add synthetic and actual CLI tests, with no equipment access.",
+  "next_task": "Implement an offline pump hydraulic and electrical power balance from explicit SI flow, head, density and pump/motor/VFD efficiencies. Add unit, zero-flow, finite-value and analytical/actual CLI tests. Do not infer system operating points, equipment suitability or guaranteed savings.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract.",
