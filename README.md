@@ -1,5 +1,22 @@
 # Offline certificate-link inventory
 
+## 0.1.3: original-reference percent-escape validation
+
+Malformed percent escapes are rejected in the HTMLParser-decoded href BEFORE URL resolution, including path segments that joining would discard. Previously bad%zz/../a.pem could resolve to an accepted a.pem despite the documented lexical restriction. It now contributes one invalid_url rejection. Percent signs must be followed by two ASCII hexadecimal digits anywhere in the reference. Cardinality still precedes URL validation, so duplicate href remains duplicate_href. Valid escapes are not decoded or normalized; ordinary path joining, origin checks, query retention, fragment removal, sorting and deduplication remain unchanged. This narrows previously accepted malformed references; no JSON fields or dependencies change.
+
+Runnable synthetic check, Python3.10+ from the repository, existing MIT/std lib:
+
+```sh
+printf '<a href="bad%%zz/../a.pem"><a href="good%%20/../a.pem">' > escapes.html
+python3 cert_links.py escapes.html --base-url https://example.test/certs/index.html
+python3 -m unittest discover -s tests -v
+```
+
+The shell printf %% emits a literal percent. Result: anchors_seen2, rejected_anchors1, invalid_url1 and sole candidate https://example.test/certs/a.pem. CLI0 can contain rejected anchors; CLI2 still indicates invalid input/base and emits no partial JSON. Source bytes are unchanged. Four new synthetic/actual CLI0/2 methods produced nine failing baseline assertions; all22 inventory tests pass after the correction, including existing18 tests. No live fetching, certificate content/trust, enrollment, browser-DOM/RFC conformance or safe-fetch authorization claim. Counts concern parsed anchors only.
+
+Primary Python3.12 urllib.parse documentation re-read2026-12-17UTC: https://docs.python.org/3.12/library/urllib.parse.html#urllib.parse.urljoin and its URL parsing security section. Parsing/joining is distinct from application validation; the original prejoin percent policy is this tool's contract. No upstream prose/code/figures/private HTML copied; technical references only, source rights retained. Existing original MIT license, stdlib, pinned CI/harness unchanged. No credentials, API rate limits, measurements or upstream-data freshness apply.
+
+
 Original Python 3.10+ standard-library CLI/API for extracting candidate PEM links from local HTML. No install step or third-party package is required. This replaces the README-only example with runnable code and synthetic behavior checks. It is not a SCEP client: it does not enroll, fetch, parse, trust or validate certificates, or operate equipment.
 
 ```sh
