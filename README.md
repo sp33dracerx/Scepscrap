@@ -1,5 +1,24 @@
 # Offline certificate-link inventory
 
+## Optional query rejection
+
+Default inventory behavior and result structure are unchanged. To reject candidate hrefs containing a query delimiter, including an explicit empty query, use:
+
+```sh
+python3 cert_links.py input.html --base-url https://example.test/certs/index.html --reject-query
+python3 -m unittest discover -s tests
+```
+
+API: `inventory(html, base_url, reject_query=True)`; the keyword-only argument must be a literal boolean and defaults to False. With True, rejection_reasons adds query_disallowed, including a zero count when no query is rejected. False omits that counter as before. CLI0 means inventory completed, even if every anchor was rejected; inspect counts and URLs. Invalid CLI usage returns2. No source-file mutation.
+
+Policy operates on HTML-decoded href text: a literal ? before the first # is a query delimiter. a.pem? and a.pem?x=1 reject, including relative/absolute/network-path forms; a.pem#?note=1 stays eligible because the question mark is in a fragment. a%3Fb.pem is an encoded path delimiter and is not treated as a query. HTML entity &#63; becomes a delimiter after decoding. Query detection precedes lossy URL reconstruction so an empty query cannot disappear before the policy sees it. Existing malformed/missing/duplicate href rejection takes priority, then URL validity and origin, then query policy, then PEM suffix. Thus an outside-origin query is counted outside_origin and a same-origin non-PEM query is query_disallowed. Sorted deduplication and fragment omission are unchanged.
+
+Synthetic smoke input `<a href="a.pem?"><a href="b.pem#?note=1">` with base https://example.test/ produces only https://example.test/b.pem and query_disallowed=1. Source remains offline; candidates are not fetched or validated as certificates. This filter does not sanitize all sensitive information: path, host, input HTML and base URL may still contain identifying data; no URL-secrecy, safe-fetch, browser-DOM conformance, trust or SCEP enrollment guarantee.
+
+Changelog: add original optional query policy, strict boolean API and five synthetic/actual CLI regression methods;27 inventory tests pass. MIT/std lib, existing dependencies/license/actions/shared pin unchanged.
+
+Primary reference read2026-12-17: [Python3.12 urllib.parse documentation](https://docs.python.org/3.12/library/urllib.parse.html), urlsplit component boundaries, urljoin and urlunsplit empty-query reconstruction. This repository supports its existing Python versions and uses no newer keep_empty/missing_as_none APIs. Rejection is original policy, not a standard security guarantee. Technical facts only; no upstream code/prose/private HTML copied or redistributed. Original synthetic fixtures/code under existing MIT. No live data refresh, credentials or API rate requirements.
+
 ## 0.1.3: original-reference percent-escape validation
 
 Malformed percent escapes are rejected in the HTMLParser-decoded href BEFORE URL resolution, including path segments that joining would discard. Previously bad%zz/../a.pem could resolve to an accepted a.pem despite the documented lexical restriction. It now contributes one invalid_url rejection. Percent signs must be followed by two ASCII hexadecimal digits anywhere in the reference. Cardinality still precedes URL validation, so duplicate href remains duplicate_href. Valid escapes are not decoded or normalized; ordinary path joining, origin checks, query retention, fragment removal, sorting and deduplication remain unchanged. This narrows previously accepted malformed references; no JSON fields or dependencies change.
