@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T01:19:53.761Z",
+  "checked_at": "2026-12-17T02:13:06.430Z",
   "status": "checked_no_change",
-  "inspected_revision": "05b420ed33fe0b98536aab2d312dcc29265e891b",
+  "inspected_revision": "a90af374761c64bdeee1d58c7f210545bd381471",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health_runtime_inspection",
       "result": "passed",
-      "scope": "Fresh owned head/AGENTS/state/issues/latest CI inspected, no issues/failures. Earlier actual00:58UTC13 product/17 harness passed; report inspected, no new local inventory checks or certificate/content/source refresh."
+      "scope": "Fresh owned head/AGENTS/checkpoints/issues/latest CI inspected, no issues/failures. Actual current cert_links source inspected: aggregate rejection count lacks per-reason diagnostics, next task defined. Earlier00:58UTC deployed13 product/17 harness passed, report inspected. No new local inventory tests or certificate/source refresh."
     }
   ],
   "source_freshness": {
@@ -62,13 +62,13 @@
   },
   "publication": {
     "scope": "Engineering operational checkpoint only",
-    "verification": "Assigned engineering checkpoint published and exact-head inspected; earlier verified runtime receipts retained at actual execution times. No inventory product edit or certificate/source freshness."
+    "verification": "Assigned health checkpoint published; earlier verified runtime evidence retained at actual execution times. No inventory product edit."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Implement an offline tank and irrigation water-balance simulator with explicit litres, timestep duration, inflow and withdrawal requests, pump-flow limits, initial/capacity bounds, overflow and unmet demand. Use deterministic conservation and synthetic/actual CLI tests. No sensor/network reads or actuation.",
+  "next_task": "Extend Scepscrap offline HTML inventory with deterministic per-reason rejection counts while preserving existing aggregate rejection and successful URL semantics. Distinguish missing/duplicate href, invalid URL, outside-origin and non-PEM suffix cases using synthetic/actual CLI tests. No fetching or certificate trust claims.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract.",
