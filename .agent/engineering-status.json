@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T22:16:20.365Z",
-  "status": "checked_no_change",
-  "inspected_revision": "2aafd0c6da31754df5a90dbcceef6b77bf18f776",
+  "checked_at": "2026-12-17T23:14:58.871Z",
+  "status": "changed_verified",
+  "inspected_revision": "5e0cd79cabdd042e77b7cfb0ec80b525d845cc2e",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -177,16 +177,23 @@
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Rotate to Scepscrap: add an opt-in reject-query candidate URL policy while preserving default allow behavior. Count query_disallowed rejections, treat an explicit empty query delimiter consistently before normalization, and cover relative/absolute URLs, fragments, duplicates, synthetic fixtures and actual CLI. No fetching, certificate content/trust or URL-secrecy guarantee.",
+  "next_task": "Rotate to excel-copy: audit Boolean literal cells under the opt-in worksheet policy using minimal synthetic fixtures. Demonstrate any ambiguous or coerced t=b values before implementing a bounded explicit 0/1 literal check from the captured snapshot. Preserve default behavior/source immutability/no-clobber, test unselected sheets and actual CLI; no formula evaluation or full OOXML claim.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts."
   ],
   "task_graph": {
     "completed": [
-      "fresh_owned_health_runtime_inspection"
+      "fresh_owned_health",
+      "primary_versioned_reference",
+      "bounded_default_preserving_policy",
+      "baseline_regressions",
+      "27_324_17_69_CLI",
+      "privacy_license_review",
+      "public_hashes_hosted27",
+      "docs_handoff"
     ],
-    "next": "recover_next_fresh_inventory_health_and_subset"
+    "next": "deployed27_receipt_then_workbook_boolean_audit"
   },
   "attempts": {
     "health_inspection": 1,
@@ -194,71 +201,52 @@
   },
   "current_run": {
     "checks": [
-      "22 inventory tests and actual CLI0/2 passed; four new methods produced9 baseline failures",
-      "293 toolkit,17 harness and64 isolated workbook tests passed",
-      "Original MIT/std lib, whitespace, credential-pattern, licensing/privacy and narrow diff reviewed",
-      "Fresh deployed22 behavior and17 harness passed; published runtime bytes/status inspected"
+      "Fresh five owned heads/instructions/state/latestCI/runtime inspected; no open issues returned",
+      "27 inventory tests including5 new synthetic/actualCLI methods passed; baseline1 failure10 errors",
+      "324 toolkit/17 harness/69 isolated workbook tests passed",
+      "Actual CLI empty-query rejection/fragment retention count1/network0 passed",
+      "Public source/test hashes match checked bytes; hosted27 CI50180803745 passed",
+      "Original MIT/std lib, unchanged dependencies and whitespace/privacy/credential-pattern/license review passed"
     ],
     "source_freshness": {
-      "source": "https://docs.python.org/3.12/library/urllib.parse.html#urllib.parse.urljoin",
+      "source": "https://docs.python.org/3.12/library/urllib.parse.html",
       "read_date_utc": "2026-12-17",
       "upstream_measurements": null,
-      "scope": "primary reference only; no live fetch/certificate validation"
+      "scope": "Versioned primary parsing behavior; original policy, no live data refresh"
     },
     "publication": {
       "status": "verified_public",
-      "commit": "96d13c21751603180eb803ca3df49ee37e535427",
-      "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50097239445",
-      "source_blob": "2f3f9a8a8d03433b913080a63b43936cd4e8d9c5",
-      "test_blob": "b2f83b064d83fac3bea9530890ef356555645233",
-      "README_blob": "4008ff3b3f07b59458f8b7d788d33d01c5c37b84"
+      "commit": "e7d9e897c8228b9d2f89cbfab961ab44bbebc805",
+      "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50180803745",
+      "source_blob": "f16bc9dc00c92d92580e525e968da20289d194d0",
+      "test_blob": "b8ceac225e39c51ab7dfb6a9d8d9b128859c2cc6",
+      "README_blob": "7cd8218c959fdbec701a82c86aa71a3402d10d41"
     },
     "attempts": {
       "implementation": 1,
+      "repair": 0,
       "connector": "403 once/no retry",
       "browser": "published"
     },
     "unresolved_gaps": [
-      "Candidate inventory only; no safe-fetch/content/trust/DOM conformance"
+      "Candidate filter only; no content/trust/fetch/privacy guarantee",
+      "Fresh27 deployed verification pending; prior22:15 ran22"
     ],
-    "next_task": "Inspect toolkit Modbus PDU contracts and official TCP guide; demonstrate the gap then implement a bounded offline single-response MBAP envelope inspector with explicit request transaction/unit/function/quantity checks. No polling or authenticated-association claim.",
-    "deployed": {
-      "run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50098002045",
-      "publication_commit": "139d69b9ef1f3caf60fee65de5e5dff8de1633b9",
-      "runtime_blob": "9d4ecf978d6905b6036f1fdb2dceed543752187a",
-      "checked_at": "2026-12-17T16:13:55.079705+00:00",
-      "product_tests": 22,
-      "harness_tests": 17,
-      "status": "checked_no_change",
-      "engineering_fresh": true,
-      "publication_receipt": "Observed VERIFIED_PUBLICATION in actual job log"
-    }
+    "next_task": "Rotate to excel-copy: audit Boolean literal cells under the opt-in worksheet policy using minimal synthetic fixtures. Demonstrate any ambiguous or coerced t=b values before implementing a bounded explicit 0/1 literal check from the captured snapshot. Preserve default behavior/source immutability/no-clobber, test unselected sheets and actual CLI; no formula evaluation or full OOXML claim."
   },
   "current_run_health": {
     "checks": [
-      "Fresh head/instructions/state/latestCI inspected; no open issue returned",
-      "22 inventory tests including actual CLI passed",
-      "Fresh deployed22 product/17 harness passed; actual publication receipt and public report at exact commit verified; stale runtime gap resolved"
+      "Fresh five owned heads/instructions/state/latestCI/runtime inspected; no open issues returned",
+      "27 inventory tests including5 new synthetic/actualCLI methods passed; baseline1 failure10 errors",
+      "324 toolkit/17 harness/69 isolated workbook tests passed",
+      "Actual CLI empty-query rejection/fragment retention count1/network0 passed",
+      "Public source/test hashes match checked bytes; hosted27 CI50180803745 passed",
+      "Original MIT/std lib, unchanged dependencies and whitespace/privacy/credential-pattern/license review passed"
     ],
-    "source_freshness": "No upstream fetch/content/trust validation; source unchanged",
-    "publication": "Engineering heartbeat only",
-    "unresolved_gaps": [
-      "Candidate inventory only; no certificate validation/trust/SCEP"
-    ],
-    "next_task": "Rotate to Scepscrap: add an opt-in reject-query candidate URL policy while preserving default allow behavior. Count query_disallowed rejections, treat an explicit empty query delimiter consistently before normalization, and cover relative/absolute URLs, fragments, duplicates, synthetic fixtures and actual CLI. No fetching, certificate content/trust or URL-secrecy guarantee.",
+    "source_freshness": "Offline synthetic tests only, no live data refresh",
+    "next_task": "Rotate to excel-copy: audit Boolean literal cells under the opt-in worksheet policy using minimal synthetic fixtures. Demonstrate any ambiguous or coerced t=b values before implementing a bounded explicit 0/1 literal check from the captured snapshot. Preserve default behavior/source immutability/no-clobber, test unselected sheets and actual CLI; no formula evaluation or full OOXML claim.",
     "blockers": [
-      "Connector403; authorized browser works"
-    ],
-    "deployed": {
-      "run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50170662550",
-      "publication_commit": "0d18390eb08d13433673c349b623d94b95fa9b70",
-      "runtime_blob": "8ee503a3f9c7d68cc7c3518bb325b61dde7775fa",
-      "checked_at": "2026-12-17T22:15:15.413307+00:00",
-      "product_tests": 22,
-      "harness_tests": 17,
-      "engineering_fresh": true,
-      "status": "checked_no_change",
-      "receipt": "Observed actual repository VERIFIED_PUBLICATION and report blob at exact commit"
-    }
+      "Connector403; authorized signed-in browser works"
+    ]
   }
 }
