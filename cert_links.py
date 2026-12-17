@@ -29,7 +29,9 @@ def parts(value):
     return p, (p.scheme, host, port or (443 if p.scheme == 'https' else 80))
 
 
-def inventory(html, base_url):
+def inventory(html, base_url, *, reject_query=False):
+    if type(reject_query) is not bool:
+        raise ValueError('reject_query must be boolean')
     if not isinstance(html, str) or len(html.encode('utf-8')) > MAX_BYTES:
         raise ValueError('HTML must be text at most 1 MiB UTF-8')
     base, origin = parts(base_url)
@@ -44,6 +46,8 @@ def inventory(html, base_url):
             self.rejected = 0
             self.reasons = dict.fromkeys(('missing_href', 'duplicate_href', 'invalid_url',
                                          'outside_origin', 'non_pem_suffix'), 0)
+            if reject_query:
+                self.reasons['query_disallowed'] = 0
 
         def reject(self, reason):
             self.rejected += 1
@@ -80,6 +84,10 @@ def inventory(html, base_url):
             if target != origin:
                 self.reject('outside_origin')
                 return
+            # Joining/reconstruction can erase an explicit empty query delimiter.
+            if reject_query and '?' in href.split('#', 1)[0]:
+                self.reject('query_disallowed')
+                return
             if not p.path.lower().endswith('.pem'):
                 self.reject('non_pem_suffix')
                 return
@@ -99,13 +107,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('html_file', help='local UTF-8 HTML, maximum 1 MiB')
     parser.add_argument('--base-url', required=True)
+    parser.add_argument('--reject-query', action='store_true', help='reject href query delimiters, including empty queries')
     args = parser.parse_args()
     try:
         with open(args.html_file, 'rb') as stream:
             data = stream.read(MAX_BYTES + 1)
         if len(data) > MAX_BYTES:
             raise ValueError('HTML exceeds 1 MiB')
-        result = inventory(data.decode('utf-8'), args.base_url)
+        result = inventory(data.decode('utf-8'), args.base_url, reject_query=args.reject_query)
     except (OSError, ValueError) as exc:
         parser.error(str(exc))
     print(json.dumps(result, indent=2))
