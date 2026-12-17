@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T22:13:27.692Z",
+  "checked_at": "2026-12-17T22:16:20.365Z",
   "status": "checked_no_change",
   "inspected_revision": "2aafd0c6da31754df5a90dbcceef6b77bf18f776",
   "execution": "scheduled_engineering",
@@ -238,17 +238,27 @@
     "checks": [
       "Fresh head/instructions/state/latestCI inspected; no open issue returned",
       "22 inventory tests including actual CLI passed",
-      "19:49 prior product report inspected; stale actual runtime execution pending refresh"
+      "Fresh deployed22 product/17 harness passed; actual publication receipt and public report at exact commit verified; stale runtime gap resolved"
     ],
     "source_freshness": "No upstream fetch/content/trust validation; source unchanged",
     "publication": "Engineering heartbeat only",
     "unresolved_gaps": [
-      "Stale runtime execution pending refresh",
       "Candidate inventory only; no certificate validation/trust/SCEP"
     ],
     "next_task": "Rotate to Scepscrap: add an opt-in reject-query candidate URL policy while preserving default allow behavior. Count query_disallowed rejections, treat an explicit empty query delimiter consistently before normalization, and cover relative/absolute URLs, fragments, duplicates, synthetic fixtures and actual CLI. No fetching, certificate content/trust or URL-secrecy guarantee.",
     "blockers": [
       "Connector403; authorized browser works"
-    ]
+    ],
+    "deployed": {
+      "run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50170662550",
+      "publication_commit": "0d18390eb08d13433673c349b623d94b95fa9b70",
+      "runtime_blob": "8ee503a3f9c7d68cc7c3518bb325b61dde7775fa",
+      "checked_at": "2026-12-17T22:15:15.413307+00:00",
+      "product_tests": 22,
+      "harness_tests": 17,
+      "engineering_fresh": true,
+      "status": "checked_no_change",
+      "receipt": "Observed actual repository VERIFIED_PUBLICATION and report blob at exact commit"
+    }
   }
 }
