@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T17:12:29Z",
+  "checked_at": "2026-12-17T18:14:40Z",
   "status": "checked_no_change",
-  "inspected_revision": "b93dbf4dcd6071666b2e24d8497ca9be41bf04ec",
+  "inspected_revision": "686a664a99f36f2004fb28b1b249ea5801ecc20b",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -177,7 +177,7 @@
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Rotate to mining telemetry: inspect existing cgminer/fleet contracts, demonstrate the efficiency gap, then implement a separate offline per-snapshot hash/power efficiency summary with explicit co-timed measured electrical watts and hashrate assumptions. Preserve missing/zero-power/hash distinctions; no polling, hardware-health or savings claim.",
+  "next_task": "Rotate to cooling: inspect current heat/flow/uncertainty contracts and primary heat-exchanger guidance, then implement a bounded offline parallel/counterflow terminal-temperature LMTD and UA calculator if absent. Include equal-difference limit, pinch/crossing policy, explicit units and synthetic/actual CLI tests; no physical sizing or operating approval.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts."
@@ -236,14 +236,17 @@
   },
   "current_run_health": {
     "checks": [
-      "22 local inventory tests passed including actualCLI",
-      "Latest hostedCI succeeded;16:13 runtime22/17 passed, fresh engineering checkpoint and checked_no_change report inspected"
+      "22 local inventory tests passed including actual CLI",
+      "Latest hostedCI succeeded;16:13 runtime22/17 report inspected"
     ],
-    "source_freshness": "No upstream fetch, certificate/trust validation or source changes",
+    "source_freshness": "No upstream fetch/content/trust validation; source unchanged",
     "publication": "Heartbeat only",
-    "blockers": [
-      "Connector403; browser publishing works"
+    "unresolved_gaps": [
+      "Runtime execution now older than2hours; fresh dispatch/report pending"
     ],
-    "next_task": "Rotate to mining telemetry: inspect existing cgminer/fleet contracts, demonstrate the efficiency gap, then implement a separate offline per-snapshot hash/power efficiency summary with explicit co-timed measured electrical watts and hashrate assumptions. Preserve missing/zero-power/hash distinctions; no polling, hardware-health or savings claim."
+    "next_task": "Rotate to cooling: inspect current heat/flow/uncertainty contracts and primary heat-exchanger guidance, then implement a bounded offline parallel/counterflow terminal-temperature LMTD and UA calculator if absent. Include equal-difference limit, pinch/crossing policy, explicit units and synthetic/actual CLI tests; no physical sizing or operating approval.",
+    "blockers": [
+      "Connector403; signed-in browser works"
+    ]
   }
 }
