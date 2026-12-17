@@ -20,7 +20,7 @@ HTML is limited to 1 MiB of UTF-8 and 10000 anchors; resolved URLs are limited t
 
 ## Verification, sources and rights
 
-Thirteen synthetic test methods cover resolution, origin/default ports, credentials/schemes, fragments/entities/deduplication, ignored HTML base/scripts, invalid hrefs/base URLs, limits and actual CLI behavior. Read-only CI runs the tests using a pinned checkout action. The separate hourly shared runtime also executes this product suite using a checked pinned harness revision. Empty suites fail instead of passing from a test-looking filename. Actual deployed behavior evidence is recorded in .agent/engineering-status.json. A successful workflow is not certificate-validation evidence.
+Eighteen synthetic test methods cover resolution, origin/default ports, credentials/schemes, fragments/entities/deduplication, ignored HTML base/scripts, invalid hrefs/base URLs, limits and actual CLI behavior. Read-only CI runs the tests using a pinned checkout action. The separate hourly shared runtime also executes this product suite using a checked pinned harness revision. Empty suites fail instead of passing from a test-looking filename. Actual deployed behavior evidence is recorded in .agent/engineering-status.json. A successful workflow is not certificate-validation evidence.
 
 Primary Python 3.12 documentation read 2026-12-15:
 
@@ -35,7 +35,7 @@ Original implementation, tests and documentation are MIT licensed; see LICENSE. 
 
 ## URL authority validation correction
 
-The command and JSON schema above remain unchanged. Explicit URL ports must contain digits and be in1..65535; a trailing colon is not treated as an omitted/default port. Bases must omit the literal query/fragment delimiters entirely, including empty ? or # suffixes. Percent-encoded %3F and %23 in base paths remain encoded path data.
+The command and existing JSON fields retain their behavior; the additive rejection_reasons field is documented below. Explicit URL ports must contain digits and be in1..65535; a trailing colon is not treated as an omitted/default port. Bases must omit the literal query/fragment delimiters entirely, including empty ? or # suffixes. Percent-encoded %3F and %23 in base paths remain encoded path data.
 
 An href with a scheme must be a complete supported HTTP(S) URL with a hostname, no credentials and a supported port before joining. A reference starting with // must likewise carry a valid authority when combined with the base scheme. Empty authorities and triple-or-more leading slashes reject. This avoids treating forms such as https:a.pem, https:/a.pem or https:///a.pem as ordinary relative paths. Ordinary a.pem, ../a.pem, /a.pem and //example.test/a.pem references still resolve under the documented same-origin rules. Explicit default ports continue to normalize. Disallowed anchors count as rejected; invalid caller-supplied bases raise ValueError and cause CLI exit2 without JSON. No URL is fetched.
 
@@ -46,3 +46,28 @@ Six new synthetic methods produced eight failed assertions against the prior imp
 Primary references re-read2026-12-16: https://docs.python.org/3.12/library/urllib.parse.html (joining/parsing normalization versus validation, authority and port fields) and https://docs.python.org/3.12/library/html.parser.html (permissive callbacks, attributes and character references). These moving Python3.12 documentation pages describe APIs; the stricter URL policy is original. No upstream code/prose or certificate materials copied. Existing project MIT license and Python standard-library runtime only; no API credentials, rate limits, measurements or upstream dataset refresh.
 
 Changelog, URL validation correction: validate explicit authorities before joining, reject empty ports and empty base query/fragment delimiters; expand base/credential/port/fragment fixtures and real CLI checks to13 methods.
+
+## Rejection reason counts
+
+The API and CLI add a `rejection_reasons` object with five fixed integer keys, including zero counts. Each rejected anchor receives exactly one reason, in the following precedence order. The values always sum to `rejected_anchors`. Counts describe this parser and URL policy, not certificate validity or a complete HTML inventory.
+
+| Key | Condition |
+| --- | --- |
+| `missing_href` | No href attribute in the parsed anchor |
+| `duplicate_href` | More than one parsed href attribute, regardless of their values |
+| `invalid_url` | A single href fails the existing text, authority, scheme, port, escape or resolved-URL checks; a bare or empty href also belongs here |
+| `outside_origin` | A valid resolved HTTP(S) URL has a different scheme, hostname or effective port |
+| `non_pem_suffix` | A valid same-origin URL path does not end in .pem, case-insensitively |
+
+For an external .txt URL, outside_origin wins over non_pem_suffix. A malformed external port is invalid_url. Duplicate href wins before URL validation. These are mutually exclusive first-failure labels, not a list of every defect. Accepted duplicate URLs remain accepted anchors and do not increase rejection counts. Attribute names follow the existing HTMLParser behavior; HTML base elements remain ignored.
+
+```sh
+printf '<a><a href="//other.test/a.txt"><a href="good.pem">' > reasons.html
+python3 cert_links.py reasons.html --base-url https://example.test/certs/index.html
+```
+
+This reports anchors_seen 3, rejected_anchors 2, missing_href 1, outside_origin 1, all other reasons 0, and the single candidate https://example.test/certs/good.pem. Invalid caller bases and input limits still fail with CLI exit2 and no partial JSON. Success0 may include rejected anchors or an empty inventory. Existing successful URL resolution, query retention, fragment removal, sorting and aggregate counts are preserved. Consumers enforcing exact object keys must allow the additive field.
+
+Five new synthetic/actual CLI0/2 methods cover mixed partitions, compound-failure precedence, fixed zero keys, isolated calls, anchor permutations and immutable input bytes. All18 product methods pass. An additional500 seeded mixed-HTML comparisons against the prior source preserved every preexisting output field. This is bounded regression evidence, not proof for all malformed HTML. No network fetch, certificate inspection/trust, enrollment, dependency, license or workflow/shared-harness pin changes. Original MIT implementation and fixtures. This local counting change uses the existing parser contract and source ledger above; no new upstream source-data refresh is claimed.
+
+Changelog0.2.0: add deterministic rejection_reasons with fixed precedence and aggregate-count preservation.
