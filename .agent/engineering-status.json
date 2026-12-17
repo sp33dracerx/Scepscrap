@@ -1,41 +1,36 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T04:14:19.620Z",
+  "checked_at": "2026-12-17T05:11:42.926Z",
   "status": "checked_no_change",
-  "inspected_revision": "4fddd9b8cc00631abec2da60882b8fe4531054bc",
+  "inspected_revision": "3cf66f200d700bfb8247738b6a7276ce1c1dbf41",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Five owned heads/AGENTS/state/latest CI/issues inspected; assigned issues/latest failures clear. ERCOT issue1/stale queue and separate missing threat-intel checkpoint remain owner scope."
+      "scope": "Five owned public nonarchived heads/AGENTS/state/issues/latest CI inspected; assigned issues/latest failures clear. ERCOT issue1/stale queue remain owner scope."
     },
     {
       "name": "local_behavior",
       "result": "passed",
-      "scope": "18 inventory product tests passed; no product changes."
+      "scope": "18 inventory product tests passed; no domain product changes."
     },
     {
       "name": "publication",
       "result": "passed",
-      "scope": "Toolkit inverse-flow source/test hashes match checked bytes; hosted236 CI49973509707 passed. README/CHANGELOG0.28.0 and authoritative HANDOFF public."
+      "scope": "Workbook source07955120a6f8492854e5fca62e8f7251b0f13e4c/test520c35d26a4a42b1409c777bb8b9bf5c3269043b match checked bytes. Hosted53 CI49981308043 passed; README/HANDOFF/changelog public."
     },
     {
-      "name": "runtime_inspection",
+      "name": "prior_runtime_inspection",
       "result": "passed",
-      "scope": "Earlier03:15-03:16UTC assigned reports passed229 toolkit/47 workbook/18 inventory and17 harness; workbook isolated install0. They predate236 toolkit. Current toolkit follow-up will be recorded separately. No schedule-continuity claim."
-    },
-    {
-      "name": "current_toolkit_deployed_runtime",
-      "result": "passed",
-      "scope": "Manual49973881293 passed236 product/17 harness, actual VERIFIED_PUBLICATION and exact-commit report bytes verified. Engineering fresh changed_verified; overall partial solely missing separate threat-intel checkpoint. Prior workbook/inventory receipts retain03:15UTC execution times; no new execution or source freshness implied. Shared pin267e7a486c53603aa1c9cbd7271f7582d213281e unchanged. Manual execution does not establish scheduled continuity."
+      "scope": "Earlier toolkit04:13UTC236/17 and workbook/inventory03:15UTC47/18 plus17 harness passed. Workbook/inventory near2h age; new actual runtime receipts recorded separately after execution. Heartbeats do not refresh execution/source data."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No new upstream data fetch or freshness claim."
+    "scope": "No new upstream data/source freshness claim."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -149,36 +144,50 @@
       "runtime_publication_commit": "ceaaf6dfe668fce16038966da914dcb35bcb2884",
       "runtime_blob": "8903385096ce3bc2e98b680e7b952d2b625d4fb3",
       "runtime_checked_at": "2026-12-17T04:13:19.221425+00:00"
+    },
+    "worksheet_roots": {
+      "commit": "1d3486b6ee6f4f982bbc703af52c2a478be7e897",
+      "ci": "https://github.com/sp33dracerx/excel-copy/actions/runs/49981308043",
+      "blobs": {
+        "excel_copy.py": "07955120a6f8492854e5fca62e8f7251b0f13e4c",
+        "tests/test_worksheet_roots.py": "520c35d26a4a42b1409c777bb8b9bf5c3269043b"
+      },
+      "product_tests": 53,
+      "new_methods": 6,
+      "source": "https://learn.microsoft.com/en-us/office/open-xml/spreadsheet/structure-of-a-spreadsheetml-document",
+      "source_update": "2025-01-14",
+      "review_date": "2026-12-17",
+      "live_validation": false
     }
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Capability source/test hashes, hosted236 CI49973509707, docs/handoff and deployed236 runtime49973881293 verified. No release object created."
+    "scope": "Workbook capability source/test hashes, hosted53 and docs verified; fresh runtime receipts pending separately."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Extend excel-copy strict sheet-reference validation to require each referenced worksheet XML root and namespace to match the supported worksheet contract before openpyxl export. Add synthetic foreign-root/namespace and mislabeled-target fixtures, actual CLI rejection, and preserve source immutability/no-clobber output.",
+  "next_task": "Implement an offline cgminer POOLS response normalizer in infrastructure-toolkit using documented public API fields and synthetic/actual CLI tests. Retain response-scoped pool indices, reported status and share counters with explicit absent values; omit credentials/worker identifiers and make no polling, hardware identity, freshness or health claims.",
   "lessons": [
-    "Inverse denominators require opposite interval corners and a strictly positive domain.",
-    "Standard propagation is a local approximation; shared sensor/property errors can invalidate asserted independence."
+    "Relationship Type and filename do not establish worksheet content; inspect referenced root before loader.",
+    "A matching XML root still does not establish schema correctness or authenticity."
   ],
   "task_graph": {
     "completed": [
       "recover_heads_instructions_health",
-      "primary_metrology_review",
-      "inverse_positive_domain_implementation",
-      "236_product_17_harness_47_workbook_18_inventory",
+      "primary_root_guidance",
+      "failing_regressions",
+      "root_namespace_stream_checks",
+      "53_workbook_236_toolkit_18_inventory_17_harness",
       "privacy_license_review",
-      "remote_hashes_hosted236",
-      "deployed236_actual_receipt_verified"
+      "public_hashes_hosted53"
     ],
-    "next": "worksheet_target_root_validation"
+    "next": "offline_cgminer_pools_normalizer"
   },
   "attempts": {
-    "connector": "Expected-SHA toolkit same-content probe403 once; no identical retry.",
-    "implementation": "First invocation wrong cwd/import failure; corrected cwd236 product/17 harness passed. No code repair.",
-    "browser": "Authorized signed-in publication; no access/identity/history changes."
+    "connector": "Expected-SHA workbook same-content probe403 once, no identical retry.",
+    "implementation": "Initial wrong-directory setup created no files/zero tests; corrected regression failed before fix, then52 passed; extended non-XML/depth/error checks53 passed.",
+    "browser": "Authorized signed-in narrow publication succeeded; no credential/access/identity/history changes."
   }
 }
