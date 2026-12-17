@@ -1,19 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T23:10:11.199Z",
+  "checked_at": "2026-12-17T00:07:49.642Z",
   "status": "checked_no_change",
-  "inspected_revision": "dade02945526e5de85aa15320e0a825d7de7ba58",
+  "inspected_revision": "b107f922adfef6fe4b3cd2ff23eb587c1f9ce101",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "repository_health",
+      "name": "health_and_runtime_inspection",
       "result": "passed",
-      "scope": "Current owned nonarchived head, AGENTS/status/runtime/issues/latest CI inspected; no open issues or failed CI. Earlier21:13 runtime13 product/17 harness passed; fresh deployed verification pending, no local inventory product run this execution."
-    },
-    {
-      "name": "current_deployed_runtime",
-      "result": "passed",
-      "scope": "Manual49928320316 passed13 product/17 harness; actual VERIFIED_PUBLICATION and exact-commit runtime bytes verified. Fresh engineering, overall checked_no_change. No certificate-content/trust, upstream refresh or scheduled continuity claim."
+      "scope": "Fresh owned head/AGENTS/status/issues/latest CI inspected; no assigned issues/failures. Deployed23:08UTC run49928320316 passed13 product/17 harness; actual earlier report inspected, no new local inventory test or certificate/content/source refresh."
     }
   ],
   "source_freshness": {
@@ -67,13 +62,13 @@
   },
   "publication": {
     "scope": "Engineering operational checkpoint only",
-    "verification": "Fresh deployed13/17 and exact publication receipt/report verified; engineering checkpoint published and read at exact head."
+    "verification": "Fresh engineering health checkpoint; prior verified deployed13/17 receipt retained at actual execution time. No inventory product edit this run."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Implement an offline service maintenance due-date tracker with explicit UTC as-of and last-completed dates, positive day intervals, due/overdue/unknown states and synthetic/actual CLI tests. Missing completion evidence must remain unknown; no work-order dispatch or equipment operation.",
+  "next_task": "Implement an offline commissioning evidence-reference coverage validator joining declared evidence IDs to manifest paths and digests. Reject ambiguous bindings and report missing references explicitly; keep byte consistency separate from evidence acceptance, authenticity and readiness. Add synthetic and actual CLI tests, with no equipment access.",
   "lessons": [
     "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
     "Passing standalone CI does not upgrade a separately pinned runtime behavior contract.",
