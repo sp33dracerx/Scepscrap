@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T14:16:40.290Z",
+  "checked_at": "2026-12-17T14:34:29.810Z",
   "status": "checked_no_change",
-  "inspected_revision": "0a2b59eaeb630dbd839917537e000f56bf4b8863",
+  "inspected_revision": "424781f3d682ee81f283e3c32de39386394cd5ed",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh head/AGENTS/domain/runtime/issues/latest CI inspected; no issue/latest failure/product change."
+      "scope": "Fresh owned head/AGENTS/domain/runtime/issues/latest2CI inspected; latest CI50073573596 success, no open issue/product change."
     },
     {
       "name": "runtime_inspection",
       "result": "passed",
-      "scope": "Existing13:17:47UTC run50061883688 passed18 product/17 harness, product0; exact published report inspected, checked_no_change. Earlier execution remains under2h; no new local inventory suite/content/trust/live data refresh."
+      "scope": "Existing13:17:47.020702UTC50061883688 passed18 product/17 harness, product0 and checked_no_change. Exact publication receipt retained; runtime under2h, earlier execution. No new local inventory suite, candidate-content/trust validation, upstream data or source freshness claim."
     }
   ],
   "source_freshness": {
@@ -171,7 +171,7 @@
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Existing inventory/runtime healthy; engineering checkpoint only."
+    "scope": "Inventory product unchanged; existing deployed18 evidence retained, engineering checkpoint only."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -189,6 +189,7 @@
     "next": "recover_next_fresh_inventory_health_and_subset"
   },
   "attempts": {
-    "checks": "Read-only inventory health; no product edit/new local execution."
+    "health_inspection": 1,
+    "write_method": "current_editor_blob"
   }
 }
