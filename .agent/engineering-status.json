@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T04:12:40.332Z",
+  "checked_at": "2026-12-17T04:14:19.620Z",
   "status": "checked_no_change",
   "inspected_revision": "4fddd9b8cc00631abec2da60882b8fe4531054bc",
   "execution": "scheduled_engineering",
@@ -24,6 +24,11 @@
       "name": "runtime_inspection",
       "result": "passed",
       "scope": "Earlier03:15-03:16UTC assigned reports passed229 toolkit/47 workbook/18 inventory and17 harness; workbook isolated install0. They predate236 toolkit. Current toolkit follow-up will be recorded separately. No schedule-continuity claim."
+    },
+    {
+      "name": "current_toolkit_deployed_runtime",
+      "result": "passed",
+      "scope": "Manual49973881293 passed236 product/17 harness, actual VERIFIED_PUBLICATION and exact-commit report bytes verified. Engineering fresh changed_verified; overall partial solely missing separate threat-intel checkpoint. Prior workbook/inventory receipts retain03:15UTC execution times; no new execution or source freshness implied. Shared pin267e7a486c53603aa1c9cbd7271f7582d213281e unchanged. Manual execution does not establish scheduled continuity."
     }
   ],
   "source_freshness": {
@@ -139,12 +144,16 @@
         "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty"
       ],
       "review_date": "2026-12-17",
-      "live_validation": false
+      "live_validation": false,
+      "runtime_run": "https://github.com/sp33dracerx/infrastructure-toolkit/actions/runs/49973881293",
+      "runtime_publication_commit": "ceaaf6dfe668fce16038966da914dcb35bcb2884",
+      "runtime_blob": "8903385096ce3bc2e98b680e7b952d2b625d4fb3",
+      "runtime_checked_at": "2026-12-17T04:13:19.221425+00:00"
     }
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Capability bytes and hosted236 verified; new236 deployed follow-up pending separate receipt."
+    "scope": "Capability source/test hashes, hosted236 CI49973509707, docs/handoff and deployed236 runtime49973881293 verified. No release object created."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -162,7 +171,8 @@
       "inverse_positive_domain_implementation",
       "236_product_17_harness_47_workbook_18_inventory",
       "privacy_license_review",
-      "remote_hashes_hosted236"
+      "remote_hashes_hosted236",
+      "deployed236_actual_receipt_verified"
     ],
     "next": "worksheet_target_root_validation"
   },
