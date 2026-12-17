@@ -1,21 +1,36 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T02:13:06.430Z",
-  "status": "checked_no_change",
-  "inspected_revision": "a90af374761c64bdeee1d58c7f210545bd381471",
+  "checked_at": "2026-12-17T03:14:01.383Z",
+  "status": "changed_verified",
+  "inspected_revision": "67257515241e1533fe1a8242503cbb5ad38771f8",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "owned_health_runtime_inspection",
+      "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh owned head/AGENTS/checkpoints/issues/latest CI inspected, no issues/failures. Actual current cert_links source inspected: aggregate rejection count lacks per-reason diagnostics, next task defined. Earlier00:58UTC deployed13 product/17 harness passed, report inspected. No new local inventory tests or certificate/source refresh."
+      "scope": "Five owned nonarchived heads/instructions/state/issues/latest CI inspected. Assigned issues/latest failures clear; ERCOT issue1/stale queue remain owner scope."
+    },
+    {
+      "name": "local_behavior",
+      "result": "passed",
+      "scope": "18 product methods,5 new synthetic/actual CLI0/2 failed before and passed after;500 seeded prior-output comparisons and README CLI verified."
+    },
+    {
+      "name": "publication",
+      "result": "passed",
+      "scope": "Public source048fa5d0895391f6512613b2e5a61ca835536768/testab361b2928c928014cf4554a60e9587c069c52af match checked bytes; hosted18 CI49965439634 passed. README runnable diagnostic contract public."
+    },
+    {
+      "name": "runtime_inspection",
+      "result": "pending",
+      "scope": "Earlier toolkit02:13UTC229/17 and workbook/inventory00:58UTC47/13 plus17 harness passed. Workbook/inventory older than2h; fresh manual execution pending separate receipt. Heartbeat is not execution evidence."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "Health/state inspection only; no upstream-data refresh."
+    "scope": "Local counting extension uses existing source ledger. No new upstream/source-data freshness claim."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -58,22 +73,37 @@
       ],
       "source_review_date": "2026-12-16",
       "live_integration": false
+    },
+    "rejection_diagnostics": {
+      "commit": "475ace3da37978cd508a8b8ce3df96ec0efed939",
+      "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49965439634",
+      "blobs": {
+        "cert_links.py": "048fa5d0895391f6512613b2e5a61ca835536768",
+        "tests/test_rejection_reasons.py": "ab361b2928c928014cf4554a60e9587c069c52af"
+      },
+      "product_tests": 18,
+      "new_methods": 5,
+      "baseline_comparisons": 500,
+      "live_integration": false
+    },
+    "coordination": {
+      "ercot_mcp_checked_at": "2026-12-17T02:30:27.911467+00:00",
+      "ercot_queue_checked_at": "2026-12-16T07:31:43.925527+00:00",
+      "scope": "Owner states partial; queue stale. No other-owner edits."
     }
   },
   "publication": {
-    "scope": "Engineering operational checkpoint only",
-    "verification": "Assigned health checkpoint published; earlier verified runtime evidence retained at actual execution times. No inventory product edit."
+    "status": "verified_public",
+    "scope": "Inventory capability hashes/hosted CI verified. Fresh runtime pending separate report. Connector403 once; signed-in browser succeeded."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Extend Scepscrap offline HTML inventory with deterministic per-reason rejection counts while preserving existing aggregate rejection and successful URL semantics. Distinguish missing/duplicate href, invalid URL, outside-origin and non-PEM suffix cases using synthetic/actual CLI tests. No fetching or certificate trust claims.",
+  "next_task": "Extend toolkit cooling uncertainty to inverse-flow estimates with explicit heat/density/heat-capacity/delta-T uncertainties, positive denominator interval bounds and independent first-order standard propagation. Preserve existing forward API; add analytical and actual CLI tests, with no coverage-probability or physical-validation claim.",
   "lessons": [
-    "URL joining alone permits an external origin; validate resolved origin and reject ambiguous hrefs.",
-    "Passing standalone CI does not upgrade a separately pinned runtime behavior contract.",
-    "Validate explicit authorities before joining; normalized results can conceal a missing host or empty port.",
-    "Manual workflow success proves execution/publication, not scheduled-event continuity."
+    "Partition rejection labels with first-failure precedence; retain aggregate and accepted URL semantics.",
+    "Compare old output fields against baseline; keep runtime execution receipts separate from engineering heartbeats."
   ],
   "task_graph": "recover -> primary URL/parser API -> failing fixtures -> prejoin authority checks ->13 tests/CLI -> public hashes/CI -> runtime follow-up -> handoff",
   "attempts": {
