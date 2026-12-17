@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T10:14:34.875Z",
+  "checked_at": "2026-12-17T11:16:28.359Z",
   "status": "checked_no_change",
-  "inspected_revision": "5d07d8c1c570dbaf46756474a220573ab59b63dc",
+  "inspected_revision": "ce5c4c1adde5cea15237776e37d129c48c8bb884",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh owned head/AGENTS/domain/runtime/issues/latest CI inspected; no issue/CI failure or product change."
+      "scope": "Fresh owned head/AGENTS/domain/runtime/issues/latest CI inspected; no assigned issue/latest CI failure or inventory code change."
     },
     {
       "name": "runtime_inspection",
-      "result": "passed",
-      "scope": "Existing09:11:47UTC runtime50017786510 passed18 product/17 harness, product exit0. Earlier execution time retained; no new local suite/source-data freshness/content validation claimed."
+      "result": "pending",
+      "scope": "Prior09:11:47UTC runtime18/17 is older than2h; new deployed follow-up will verify actual product checks. No new local inventory suite or upstream data claimed."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No product/source-data refresh; health and prior execution inspection only."
+    "scope": "Inventory health only; no HTML/certificate fetching, content validation or source-data refresh."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -171,7 +171,7 @@
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Existing offline inventory/runtime inspected; health checkpoint only. No product/dependency/license change."
+    "scope": "Existing offline inventory healthy at inspected head; engineering checkpoint only. New deployed execution follow-up pending."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -179,15 +179,16 @@
   ],
   "next_task": "On the next run, inspect fresh inventory head/instructions/issues/CI/runtime and its documented URL subset before selecting a bounded link-inventory improvement. Preserve offline/no-fetch/content-trust limitations.",
   "lessons": [
-    "A fresh engineering checkpoint cannot refresh an older product execution."
+    "Engineering freshness cannot substitute for actual runtime execution or source-data freshness."
   ],
   "task_graph": {
     "completed": [
-      "fresh_head_instructions_health_runtime"
+      "fresh_owned_health_instructions_issues_CI_runtime"
     ],
-    "next": "recover_next_fresh_inventory_health_and_subset"
+    "next": "verify_fresh_deployed_inventory_execution"
   },
   "attempts": {
-    "checks": "Read-only health/runtime inspection; no product edit or new local execution."
+    "checks": "Read-only inventory health; no code edit/new local suite. Prior execution retained as historical.",
+    "publication": "Authorized signed-in browser checkpoint publication; no access/identity/history changes."
   }
 }
