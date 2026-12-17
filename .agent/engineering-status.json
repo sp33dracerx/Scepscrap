@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T06:13:05.497Z",
+  "checked_at": "2026-12-17T06:15:03.633Z",
   "status": "checked_no_change",
   "inspected_revision": "c661bc553b1d76126f2cf549300ba3f4b9b209a7",
   "execution": "scheduled_engineering",
@@ -24,6 +24,11 @@
       "name": "prior_runtime_inspection",
       "result": "passed",
       "scope": "Earlier05:12-05:13UTC reports passed236 toolkit/53 workbook/18 inventory and17 harness, workbook isolated install0. These predate242 toolkit; fresh toolkit follow-up recorded separately. No execution/source freshness from heartbeat."
+    },
+    {
+      "name": "current_toolkit_deployed_runtime",
+      "result": "passed",
+      "scope": "Manual49990117380 passed242 product/17 harness. Actual VERIFIED_PUBLICATION and exact-commit runtime bytes verified; engineering fresh changed_verified. Overall partial solely missing separate threat-intel checkpoint. Prior workbook/inventory05:12UTC53/18 plus17 harness and isolated install passed; those retain earlier execution times. Shared pin267e7a486c53603aa1c9cbd7271f7582d213281e unchanged. Manual run does not establish scheduled continuity."
     }
   ],
   "source_freshness": {
@@ -172,12 +177,16 @@
       "product_tests": 242,
       "new_methods": 6,
       "harness_tests": 17,
-      "live_integration": false
+      "live_integration": false,
+      "runtime_run": "https://github.com/sp33dracerx/infrastructure-toolkit/actions/runs/49990117380",
+      "runtime_publication_commit": "06964827fa424d3aa77639814d4278c9f931bee5",
+      "runtime_blob": "2bfdbf6223e12f47be31a946d9e48f455c55782d",
+      "runtime_checked_at": "2026-12-17T06:13:47.598966+00:00"
     }
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Source/test hashes, hosted242 and capability docs verified; new242 runtime follow-up pending separately."
+    "scope": "POOLS source/test bytes, hosted242 CI49989639186, docs/handoff and deployed242 runtime49990117380 verified. No release object created."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -195,7 +204,8 @@
       "original_pools_allowlist",
       "242_product_17_harness_53_workbook_18_inventory",
       "privacy_license_review",
-      "public_hashes_hosted242"
+      "public_hashes_hosted242",
+      "deployed242_receipt_verified"
     ],
     "next": "commissioning_deficiency_closure_validator"
   },
