@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T09:10:48.751Z",
+  "checked_at": "2026-12-17T09:13:04.686Z",
   "status": "checked_no_change",
-  "inspected_revision": "411d12b934c28ec9b23381a5805399a98e19a519",
+  "inspected_revision": "717bcf596c0c6c8628d6b1e98268b4232a5a074a",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -11,9 +11,9 @@
       "scope": "Fresh owned head/AGENTS/domain/runtime/issues/latest CI inspected; no issue/CI failure or product change."
     },
     {
-      "name": "prior_runtime_inspection",
+      "name": "fresh_deployed_behavior",
       "result": "passed",
-      "scope": "Existing07:26UTC runtime reports passing product checks. Earlier execution time retained; approaching2h age. Fresh manual follow-up pending; no local suite/source refresh or content validation claimed."
+      "scope": "Manual50017786510 passed18 inventory/17 harness. VERIFIED_PUBLICATION and exact-commit report inspected. Engineering fresh age58.644962seconds; overall checked_no_change. No local suite, product/source-data change, certificate-content validation or scheduled-continuity claim."
     }
   ],
   "source_freshness": {
@@ -42,10 +42,10 @@
     },
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
     "runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49999699033",
-      "publication_commit": "63cea0ca69d55d21638741c0510e836e860aa592",
-      "runtime_blob": "42f427061a56324f9fd0f1908cf5926343f790ea",
-      "checked_at": "2026-12-17T07:19:57.186098+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50017786510",
+      "publication_commit": "717bcf596c0c6c8628d6b1e98268b4232a5a074a",
+      "runtime_blob": "38af7570e6796eb2343496bf76c9b8013a5a571f",
+      "checked_at": "2026-12-17T09:11:47.395962+00:00",
       "status": "checked_no_change",
       "product_tests": 18,
       "harness_tests": 17,
@@ -171,7 +171,7 @@
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Health checkpoint only; existing offline inventory unchanged. Fresh runtime follow-up pending."
+    "scope": "Fresh health and deployed18/17 runtime receipt verified. No product/dependency/license changes."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -183,9 +183,10 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh_head_instructions_health_prior_runtime"
+      "fresh_head_instructions_health_prior_runtime",
+      "fresh18_17_runtime_receipt"
     ],
-    "next": "fresh_inventory_runtime_receipt"
+    "next": "recover_fresh_inventory_health_and_subset"
   },
   "attempts": {
     "checks": "Read-only health/runtime inspection; no product edit or new local execution."
