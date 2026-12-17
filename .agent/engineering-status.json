@@ -1,41 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T06:15:03.633Z",
+  "checked_at": "2026-12-17T07:18:26.052Z",
   "status": "checked_no_change",
-  "inspected_revision": "c661bc553b1d76126f2cf549300ba3f4b9b209a7",
+  "inspected_revision": "3f6e5250465e435f7a05e4e7f593c3e92897ab79",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Five owned nonarchived fresh heads/AGENTS/state/issues/latest CI inspected. Assigned issues/latest failures clear; ERCOT issue1/stale queue and separate missing threat-intel checkpoint remain owner scope."
+      "scope": "Fresh owned head/AGENTS/domain/runtime/issues/latest CI inspected; no assigned issue/CI failure or product changes."
     },
     {
-      "name": "local_behavior",
+      "name": "prior_deployed_behavior",
       "result": "passed",
-      "scope": "18 inventory product tests passed; no product changes."
-    },
-    {
-      "name": "publication",
-      "result": "passed",
-      "scope": "Toolkit POOLS source0e38f9b000ba0f9c0f75aafe05d3ab568e192a0d/test23a111f257b23783dfe40938df428c29237f1836 match checked bytes. Hosted242 CI49989639186 passed. README/HANDOFF/CHANGELOG0.29.0 public."
-    },
-    {
-      "name": "prior_runtime_inspection",
-      "result": "passed",
-      "scope": "Earlier05:12-05:13UTC reports passed236 toolkit/53 workbook/18 inventory and17 harness, workbook isolated install0. These predate242 toolkit; fresh toolkit follow-up recorded separately. No execution/source freshness from heartbeat."
-    },
-    {
-      "name": "current_toolkit_deployed_runtime",
-      "result": "passed",
-      "scope": "Manual49990117380 passed242 product/17 harness. Actual VERIFIED_PUBLICATION and exact-commit runtime bytes verified; engineering fresh changed_verified. Overall partial solely missing separate threat-intel checkpoint. Prior workbook/inventory05:12UTC53/18 plus17 harness and isolated install passed; those retain earlier execution times. Shared pin267e7a486c53603aa1c9cbd7271f7582d213281e unchanged. Manual run does not establish scheduled continuity."
+      "scope": "Prior05:12UTC runtime passed18 inventory/17 harness. That execution is now older than2h, not refreshed by this checkpoint; fresh manual execution pending. No local inventory suite run in this engineering session."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No new upstream data or source freshness claim."
+    "scope": "No product/source-data refresh; health and prior execution inspection only."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -186,32 +171,24 @@
   },
   "publication": {
     "status": "verified_public",
-    "scope": "POOLS source/test bytes, hosted242 CI49989639186, docs/handoff and deployed242 runtime49990117380 verified. No release object created."
+    "scope": "Existing inventory capability public, no product change. Fresh deployed18 follow-up pending; heartbeat does not refresh prior execution."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Implement an offline commissioning deficiency/punch-list validator with unique deficiency IDs, open/closed states, closure evidence references and links to current retest revisions. Preserve open deficiencies and reject missing/stale closure references using synthetic histories and actual CLI tests; no evidence authentication, certification or energization approval.",
+  "next_task": "Verify fresh assigned hourly runtime and exact-commit report for18 inventory tests/17 harness. Preserve link-only/no-fetch limitations and continue relevant inventory backlog after toolkit motor calculation rotation.",
   "lessons": [
-    "Absent counters are unknown, not zero; response-local indices do not establish identity across reconfiguration.",
-    "Allowlist output and fixed CLI errors avoid echoing connection/worker/free-text fields, including duplicate JSON keys."
+    "A fresh engineering checkpoint cannot refresh an older product execution."
   ],
   "task_graph": {
     "completed": [
-      "recover_heads_instructions_health",
-      "primary_api_contract_license_review",
-      "original_pools_allowlist",
-      "242_product_17_harness_53_workbook_18_inventory",
-      "privacy_license_review",
-      "public_hashes_hosted242",
-      "deployed242_receipt_verified"
+      "fresh_head_instructions_issues_CI_prior_runtime"
     ],
-    "next": "commissioning_deficiency_closure_validator"
+    "next": "fresh_inventory_runtime_receipt"
   },
   "attempts": {
-    "connector": "Toolkit expected-SHA same-content probe403 once, no identical retry.",
-    "implementation": "First functional242 and17 harness passed, no code repair.",
-    "browser": "Authorized signed-in publication succeeded; no credential/access/identity/history changes."
+    "publication": "Narrow authorized signed-in status edit; no product/dependency/license/other-owner changes.",
+    "checks": "Fresh deployed follow-up pending; no local inventory tests claimed."
   }
 }
