@@ -1,41 +1,36 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T05:14:25.084Z",
+  "checked_at": "2026-12-17T06:13:05.497Z",
   "status": "checked_no_change",
-  "inspected_revision": "e8bd90d632d24468a63d37737b92e27a839c9402",
+  "inspected_revision": "c661bc553b1d76126f2cf549300ba3f4b9b209a7",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Five owned public nonarchived heads/AGENTS/state/issues/latest CI inspected; assigned issues/latest failures clear. ERCOT issue1/stale queue remain owner scope."
+      "scope": "Five owned nonarchived fresh heads/AGENTS/state/issues/latest CI inspected. Assigned issues/latest failures clear; ERCOT issue1/stale queue and separate missing threat-intel checkpoint remain owner scope."
     },
     {
       "name": "local_behavior",
       "result": "passed",
-      "scope": "18 inventory product tests passed; no domain product changes."
+      "scope": "18 inventory product tests passed; no product changes."
     },
     {
       "name": "publication",
       "result": "passed",
-      "scope": "Workbook source07955120a6f8492854e5fca62e8f7251b0f13e4c/test520c35d26a4a42b1409c777bb8b9bf5c3269043b match checked bytes. Hosted53 CI49981308043 passed; README/HANDOFF/changelog public."
+      "scope": "Toolkit POOLS source0e38f9b000ba0f9c0f75aafe05d3ab568e192a0d/test23a111f257b23783dfe40938df428c29237f1836 match checked bytes. Hosted242 CI49989639186 passed. README/HANDOFF/CHANGELOG0.29.0 public."
     },
     {
       "name": "prior_runtime_inspection",
       "result": "passed",
-      "scope": "Earlier toolkit04:13UTC236/17 and workbook/inventory03:15UTC47/18 plus17 harness passed. Workbook/inventory near2h age; new actual runtime receipts recorded separately after execution. Heartbeats do not refresh execution/source data."
-    },
-    {
-      "name": "current_deployed_runtime",
-      "result": "passed",
-      "scope": "Manual49981767790 passed18 product/17 harness. Actual VERIFIED_PUBLICATION and exact-commit report bytes verified; workbook isolated venv/install/product exit0. Engineering fresh; workbook/inventory healthy, toolkit partial solely missing separate threat-intel checkpoint. Shared pin unchanged. Manual runs do not establish scheduled continuity."
+      "scope": "Earlier05:12-05:13UTC reports passed236 toolkit/53 workbook/18 inventory and17 harness, workbook isolated install0. These predate242 toolkit; fresh toolkit follow-up recorded separately. No execution/source freshness from heartbeat."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "No new upstream data/source freshness claim."
+    "scope": "No new upstream data or source freshness claim."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -163,37 +158,50 @@
       "source_update": "2025-01-14",
       "review_date": "2026-12-17",
       "live_validation": false
+    },
+    "cgminer_pools": {
+      "commit": "50d4aca7f858940dcf5c9aa5795da0e6af898bd5",
+      "ci": "https://github.com/sp33dracerx/infrastructure-toolkit/actions/runs/49989639186",
+      "blobs": {
+        "cgminer_pools.py": "0e38f9b000ba0f9c0f75aafe05d3ab568e192a0d",
+        "tests/test_cgminer_pools.py": "23a111f257b23783dfe40938df428c29237f1836"
+      },
+      "source_revision": "b8491c66e7e22f23a9edf095dd1337ee581e88bd",
+      "source": "https://github.com/ckolivas/cgminer/blob/b8491c66e7e22f23a9edf095dd1337ee581e88bd/api.c",
+      "review_date": "2026-12-17",
+      "product_tests": 242,
+      "new_methods": 6,
+      "harness_tests": 17,
+      "live_integration": false
     }
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Workbook capability hashes/hosted53/docs verified. Fresh assigned manual runtime receipts verified at exact returned commits. No release object created."
+    "scope": "Source/test hashes, hosted242 and capability docs verified; new242 runtime follow-up pending separately."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Implement an offline cgminer POOLS response normalizer in infrastructure-toolkit using documented public API fields and synthetic/actual CLI tests. Retain response-scoped pool indices, reported status and share counters with explicit absent values; omit credentials/worker identifiers and make no polling, hardware identity, freshness or health claims.",
+  "next_task": "Implement an offline commissioning deficiency/punch-list validator with unique deficiency IDs, open/closed states, closure evidence references and links to current retest revisions. Preserve open deficiencies and reject missing/stale closure references using synthetic histories and actual CLI tests; no evidence authentication, certification or energization approval.",
   "lessons": [
-    "Relationship Type and filename do not establish worksheet content; inspect referenced root before loader.",
-    "A matching XML root still does not establish schema correctness or authenticity."
+    "Absent counters are unknown, not zero; response-local indices do not establish identity across reconfiguration.",
+    "Allowlist output and fixed CLI errors avoid echoing connection/worker/free-text fields, including duplicate JSON keys."
   ],
   "task_graph": {
     "completed": [
       "recover_heads_instructions_health",
-      "primary_root_guidance",
-      "failing_regressions",
-      "root_namespace_stream_checks",
-      "53_workbook_236_toolkit_18_inventory_17_harness",
+      "primary_api_contract_license_review",
+      "original_pools_allowlist",
+      "242_product_17_harness_53_workbook_18_inventory",
       "privacy_license_review",
-      "public_hashes_hosted53",
-      "three_fresh_deployed_runtime_receipts_verified"
+      "public_hashes_hosted242"
     ],
-    "next": "offline_cgminer_pools_normalizer"
+    "next": "commissioning_deficiency_closure_validator"
   },
   "attempts": {
-    "connector": "Expected-SHA workbook same-content probe403 once, no identical retry.",
-    "implementation": "Initial wrong-directory setup created no files/zero tests; corrected regression failed before fix, then52 passed; extended non-XML/depth/error checks53 passed.",
-    "browser": "Authorized signed-in narrow publication succeeded; no credential/access/identity/history changes."
+    "connector": "Toolkit expected-SHA same-content probe403 once, no identical retry.",
+    "implementation": "First functional242 and17 harness passed, no code repair.",
+    "browser": "Authorized signed-in publication succeeded; no credential/access/identity/history changes."
   }
 }
