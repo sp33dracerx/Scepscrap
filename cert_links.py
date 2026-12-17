@@ -66,6 +66,9 @@ def inventory(html, base_url):
                 href = hrefs[0]
                 if not isinstance(href, str) or not href or any(ord(c) <= 32 or ord(c) >= 127 for c in href) or '\\' in href:
                     raise ValueError('invalid href text')
+                # Validate before joining can discard malformed path segments.
+                if re.search(r'%(?![0-9A-Fa-f]{2})', href):
+                    raise ValueError('invalid href percent escape')
                 reference = urlsplit(href)
                 if reference.scheme or href.startswith('//'):
                     # Joining can conceal a missing authority or an empty port.
