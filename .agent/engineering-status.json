@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T03:14:01.383Z",
+  "checked_at": "2026-12-17T03:17:18.095Z",
   "status": "changed_verified",
-  "inspected_revision": "67257515241e1533fe1a8242503cbb5ad38771f8",
+  "inspected_revision": "e7817ea66259b73c14ade2d65b193e75d39cc3de",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -21,9 +21,9 @@
       "scope": "Public source048fa5d0895391f6512613b2e5a61ca835536768/testab361b2928c928014cf4554a60e9587c069c52af match checked bytes; hosted18 CI49965439634 passed. README runnable diagnostic contract public."
     },
     {
-      "name": "runtime_inspection",
-      "result": "pending",
-      "scope": "Earlier toolkit02:13UTC229/17 and workbook/inventory00:58UTC47/13 plus17 harness passed. Workbook/inventory older than2h; fresh manual execution pending separate receipt. Heartbeat is not execution evidence."
+      "name": "current_deployed_runtime",
+      "result": "passed",
+      "scope": "Manual runtime 49966046758 passed 18 product/17 harness; actual VERIFIED_PUBLICATION and exact-commit runtime bytes verified. Engineering checkpoint fresh. Workbook isolated venv/install/product exit0. Inventory/workbook healthy; toolkit partial solely separate missing threat-intel checkpoint. Shared pin unchanged. Manual runs do not establish schedule continuity."
     }
   ],
   "source_freshness": {
@@ -52,13 +52,14 @@
     },
     "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
     "runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49946359823",
-      "publication_commit": "cdb0a6d6be1fc4e02b05cd8bb6102b0f17a75850",
-      "runtime_blob": "f642f28cf92695f102278db5239a2903b22e7acb",
-      "checked_at": "2026-12-17T00:58:51.043969+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49966046758",
+      "publication_commit": "e7817ea66259b73c14ade2d65b193e75d39cc3de",
+      "runtime_blob": "f198a8e85b29adf56d1fac8651075f15eec72cc3",
+      "checked_at": "2026-12-17T03:15:30.451029+00:00",
       "status": "checked_no_change",
-      "product_tests": 13,
-      "harness_tests": 17
+      "product_tests": 18,
+      "harness_tests": 17,
+      "publication_receipt": "Actual VERIFIED_PUBLICATION and exact-commit runtime bytes verified; manual dispatch."
     },
     "url_validation": {
       "commit": "22944748344a0216fdba35aa2fa2f587d6edd96f",
@@ -90,11 +91,43 @@
       "ercot_mcp_checked_at": "2026-12-17T02:30:27.911467+00:00",
       "ercot_queue_checked_at": "2026-12-16T07:31:43.925527+00:00",
       "scope": "Owner states partial; queue stale. No other-owner edits."
-    }
+    },
+    "assigned_runtime_runs": [
+      {
+        "repository": "Scepscrap",
+        "run": 49966046758,
+        "publication_commit": "e7817ea66259b73c14ade2d65b193e75d39cc3de",
+        "runtime_blob": "f198a8e85b29adf56d1fac8651075f15eec72cc3",
+        "checked_at": "2026-12-17T03:15:30.451029+00:00",
+        "status": "checked_no_change",
+        "product_tests": 18,
+        "harness_tests": 17
+      },
+      {
+        "repository": "excel-copy",
+        "run": 49966115664,
+        "publication_commit": "d679821cf8baf4dd16618f5673cedd3f7c54d5a3",
+        "runtime_blob": "612ce65aac0cb0640d9f9de09fe7c4c17a32f020",
+        "checked_at": "2026-12-17T03:15:59.242300+00:00",
+        "status": "checked_no_change",
+        "product_tests": 47,
+        "harness_tests": 17
+      },
+      {
+        "repository": "infrastructure-toolkit",
+        "run": 49966163466,
+        "publication_commit": "8b6ab4452f4c87095977b22910cf479bd9cf32a3",
+        "runtime_blob": "d0c97d472e871db5afda29bec2e90981302f53c1",
+        "checked_at": "2026-12-17T03:16:22.985482+00:00",
+        "status": "partial",
+        "product_tests": 229,
+        "harness_tests": 17
+      }
+    ]
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Inventory capability hashes/hosted CI verified. Fresh runtime pending separate report. Connector403 once; signed-in browser succeeded."
+    "scope": "Source/test hashes and hosted18 inventory CI verified; all three assigned fresh manual runtime receipts and exact-commit report bytes inspected. No release object created."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -105,9 +138,27 @@
     "Partition rejection labels with first-failure precedence; retain aggregate and accepted URL semantics.",
     "Compare old output fields against baseline; keep runtime execution receipts separate from engineering heartbeats."
   ],
-  "task_graph": "recover -> primary URL/parser API -> failing fixtures -> prejoin authority checks ->13 tests/CLI -> public hashes/CI -> runtime follow-up -> handoff",
+  "task_graph": {
+    "completed": [
+      "recover_owned_heads_instructions_state_health",
+      "define_rejection_partition_acceptance",
+      "failing_synthetic_cli_regressions",
+      "additive_reason_classification",
+      "18_product_500_baseline_229_toolkit_47_workbook_17_harness",
+      "privacy_license_diff_review",
+      "public_blob_and_hosted_ci_verification",
+      "three_fresh_deployed_runtime_receipts"
+    ],
+    "next": "inverse_flow_cooling_uncertainty",
+    "dependencies": [
+      "positive_denominator_interval_domain",
+      "explicit_independent_standard_propagation",
+      "preserve_forward_api"
+    ]
+  },
   "attempts": {
-    "connector": "Toolkit probe403 once; no identical retry.",
-    "browser": "Authorized signed-in UI checkpoint publication."
+    "connector": "Scepscrap expected-SHA same-content write probe403 once; no identical retry.",
+    "implementation": "Five new test methods failed before; first post-change18 passed;500 prior-output comparisons passed. Workbook base-interpreter dependency failure corrected by existing pinned environment,47 passed.",
+    "browser": "Authorized signed-in UI publication succeeded; no credential/access/identity/history changes."
   }
 }
