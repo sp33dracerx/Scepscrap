@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T12:16:52.733Z",
+  "checked_at": "2026-12-17T13:15:55.028Z",
   "status": "checked_no_change",
-  "inspected_revision": "30c333707dad1e2316c1da13c63ac8ac76162628",
+  "inspected_revision": "40f0e3924136f47d2399b6ff818597f88e4afe0b",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh head/AGENTS/domain/runtime/issues/latest CI inspected; no issue/failure/product change."
+      "scope": "Fresh head/AGENTS/domain/runtime/issues/latest CI inspected; no issue/latest failure/product change."
     },
     {
       "name": "runtime_inspection",
-      "result": "passed",
-      "scope": "Existing11:17:59UTC runtime50040439445 passed18 product/17 harness, product0 and fresh domain; prior actual execution under2h, no new local inventory suite or source-data freshness."
+      "result": "pending",
+      "scope": "Prior11:17:59UTC runtime50040439445 passed18 product/17 harness; approaches2h, fresh deployed follow-up pending. No new local inventory suite/live fetch/content-trust/source-data refresh."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "Health only; no HTML/certificate fetch/content/trust validation."
+    "scope": "Health only; no HTML/certificate data fetch."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -171,7 +171,7 @@
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Existing inventory and prior runtime healthy; engineering heartbeat only."
+    "scope": "Existing inventory healthy; engineering checkpoint only, fresh deployed follow-up pending."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -186,9 +186,9 @@
     "completed": [
       "fresh_owned_health_runtime_inspection"
     ],
-    "next": "recover_next_fresh_inventory_health_and_subset"
+    "next": "verify_fresh_deployed_inventory_execution"
   },
   "attempts": {
-    "checks": "Read-only health; no code edit/new local execution."
+    "checks": "Read-only health; no product edit/new local suite."
   }
 }
