@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T23:14:58.871Z",
+  "checked_at": "2026-12-17T23:17:17.389Z",
   "status": "changed_verified",
   "inspected_revision": "5e0cd79cabdd042e77b7cfb0ec80b525d845cc2e",
   "execution": "scheduled_engineering",
@@ -191,9 +191,10 @@
       "27_324_17_69_CLI",
       "privacy_license_review",
       "public_hashes_hosted27",
-      "docs_handoff"
+      "docs_handoff",
+      "deployed27_logs_and_exact_publication_verified"
     ],
-    "next": "deployed27_receipt_then_workbook_boolean_audit"
+    "next": "workbook_boolean_literal_audit"
   },
   "attempts": {
     "health_inspection": 1,
@@ -206,7 +207,8 @@
       "324 toolkit/17 harness/69 isolated workbook tests passed",
       "Actual CLI empty-query rejection/fragment retention count1/network0 passed",
       "Public source/test hashes match checked bytes; hosted27 CI50180803745 passed",
-      "Original MIT/std lib, unchanged dependencies and whitespace/privacy/credential-pattern/license review passed"
+      "Original MIT/std lib, unchanged dependencies and whitespace/privacy/credential-pattern/license review passed",
+      "Fresh deployed27 product/17 harness passed; actual publication receipt and public report bytes at exact commit verified"
     ],
     "source_freshness": {
       "source": "https://docs.python.org/3.12/library/urllib.parse.html",
@@ -229,10 +231,21 @@
       "browser": "published"
     },
     "unresolved_gaps": [
-      "Candidate filter only; no content/trust/fetch/privacy guarantee",
-      "Fresh27 deployed verification pending; prior22:15 ran22"
+      "Candidate filter only; no content/trust/fetch/privacy guarantee"
     ],
-    "next_task": "Rotate to excel-copy: audit Boolean literal cells under the opt-in worksheet policy using minimal synthetic fixtures. Demonstrate any ambiguous or coerced t=b values before implementing a bounded explicit 0/1 literal check from the captured snapshot. Preserve default behavior/source immutability/no-clobber, test unselected sheets and actual CLI; no formula evaluation or full OOXML claim."
+    "next_task": "Rotate to excel-copy: audit Boolean literal cells under the opt-in worksheet policy using minimal synthetic fixtures. Demonstrate any ambiguous or coerced t=b values before implementing a bounded explicit 0/1 literal check from the captured snapshot. Preserve default behavior/source immutability/no-clobber, test unselected sheets and actual CLI; no formula evaluation or full OOXML claim.",
+    "deployed": {
+      "run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50181332855",
+      "publication_commit": "cd469598e29af0cfcf4eac040a2ee0d30669b7ba",
+      "runtime_blob": "1fce5eea9352c5b321ae8f715cbc5c4e5e8bef6f",
+      "checked_at": "2026-12-17T23:16:26.384778+00:00",
+      "inspected_revision": "a4320e33dac31fe3a7bd35e7bc48ce8f60c1f9fa",
+      "product_tests": 27,
+      "harness_tests": 17,
+      "engineering_fresh": true,
+      "status": "checked_no_change",
+      "receipt": "Observed actual repository VERIFIED_PUBLICATION and matching public report blob at exact publication commit"
+    }
   },
   "current_run_health": {
     "checks": [
@@ -241,7 +254,8 @@
       "324 toolkit/17 harness/69 isolated workbook tests passed",
       "Actual CLI empty-query rejection/fragment retention count1/network0 passed",
       "Public source/test hashes match checked bytes; hosted27 CI50180803745 passed",
-      "Original MIT/std lib, unchanged dependencies and whitespace/privacy/credential-pattern/license review passed"
+      "Original MIT/std lib, unchanged dependencies and whitespace/privacy/credential-pattern/license review passed",
+      "Fresh deployed27 product/17 harness passed; actual publication receipt and public report bytes at exact commit verified"
     ],
     "source_freshness": "Offline synthetic tests only, no live data refresh",
     "next_task": "Rotate to excel-copy: audit Boolean literal cells under the opt-in worksheet policy using minimal synthetic fixtures. Demonstrate any ambiguous or coerced t=b values before implementing a bounded explicit 0/1 literal check from the captured snapshot. Preserve default behavior/source immutability/no-clobber, test unselected sheets and actual CLI; no formula evaluation or full OOXML claim.",
