@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T18:14:40Z",
+  "checked_at": "2026-12-17T18:19:45Z",
   "status": "checked_no_change",
   "inspected_revision": "686a664a99f36f2004fb28b1b249ea5801ecc20b",
   "execution": "scheduled_engineering",
@@ -237,16 +237,26 @@
   "current_run_health": {
     "checks": [
       "22 local inventory tests passed including actual CLI",
-      "Latest hostedCI succeeded;16:13 runtime22/17 report inspected"
+      "Latest hostedCI succeeded;16:13 runtime22/17 report inspected",
+      "Fresh deployed22/17 passed and published report; stale runtime execution gap resolved"
     ],
     "source_freshness": "No upstream fetch/content/trust validation; source unchanged",
     "publication": "Heartbeat only",
-    "unresolved_gaps": [
-      "Runtime execution now older than2hours; fresh dispatch/report pending"
-    ],
+    "unresolved_gaps": [],
     "next_task": "Rotate to cooling: inspect current heat/flow/uncertainty contracts and primary heat-exchanger guidance, then implement a bounded offline parallel/counterflow terminal-temperature LMTD and UA calculator if absent. Include equal-difference limit, pinch/crossing policy, explicit units and synthetic/actual CLI tests; no physical sizing or operating approval.",
     "blockers": [
       "Connector403; signed-in browser works"
-    ]
+    ],
+    "deployed": {
+      "run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50124586948",
+      "publication_commit": "9c19276672bcab3cd2917f7c1c04457f56471e94",
+      "runtime_blob": "3275d96e0ff67a6cb93914a2d2171ba8b2c5acfc",
+      "checked_at": "2026-12-17T18:19:46.867054+00:00",
+      "product_tests": 22,
+      "harness_tests": 17,
+      "status": "checked_no_change",
+      "engineering_fresh": true,
+      "receipt": "Observed actual job VERIFIED_PUBLICATION and fresh public report"
+    }
   }
 }
