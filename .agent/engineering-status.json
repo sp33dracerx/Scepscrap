@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T11:20:44.542Z",
+  "checked_at": "2026-12-17T12:16:52.733Z",
   "status": "checked_no_change",
-  "inspected_revision": "6e003cd6deb63e66fc40faf97a52818a23468795",
+  "inspected_revision": "30c333707dad1e2316c1da13c63ac8ac76162628",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "owned_health",
       "result": "passed",
-      "scope": "Fresh owned head/AGENTS/domain/runtime/issues/latest CI inspected; no assigned issue/latest CI failure or inventory code change."
+      "scope": "Fresh head/AGENTS/domain/runtime/issues/latest CI inspected; no issue/failure/product change."
     },
     {
-      "name": "deployed_runtime",
+      "name": "runtime_inspection",
       "result": "passed",
-      "scope": "Manual50040439445 passed18 product/17 harness, product exit0; actual repository-scoped VERIFIED_PUBLICATION and exact-commit report inspected. checked_no_change with fresh engineering age90.999375seconds. No new local inventory suite, live fetching, content/trust validation or source-data refresh."
+      "scope": "Existing11:17:59UTC runtime50040439445 passed18 product/17 harness, product0 and fresh domain; prior actual execution under2h, no new local inventory suite or source-data freshness."
     }
   ],
   "source_freshness": {
     "measurement": null,
     "publication": null,
     "upstream_fetch": null,
-    "scope": "Inventory health only; no HTML/certificate fetching, content validation or source-data refresh."
+    "scope": "Health only; no HTML/certificate fetch/content/trust validation."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -171,7 +171,7 @@
   },
   "publication": {
     "status": "verified_public",
-    "scope": "Inventory code unchanged; fresh engineering checkpoint and deployed18 runtime verified. Shared pin unchanged."
+    "scope": "Existing inventory and prior runtime healthy; engineering heartbeat only."
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -184,14 +184,11 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh_owned_health_instructions_issues_CI_runtime",
-      "deployed18_report_and_receipt_verified"
+      "fresh_owned_health_runtime_inspection"
     ],
     "next": "recover_next_fresh_inventory_health_and_subset"
   },
   "attempts": {
-    "checks": "Read-only inventory health; no code edit/new local suite. Prior execution retained as historical.",
-    "publication": "Authorized signed-in browser checkpoint publication; no access/identity/history changes.",
-    "receipts": "Initial generic parser selected harness example hash/404; exact repository receipt then verified. No claim from example."
+    "checks": "Read-only health; no code edit/new local execution."
   }
 }
