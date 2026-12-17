@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T14:34:29.810Z",
-  "status": "checked_no_change",
-  "inspected_revision": "424781f3d682ee81f283e3c32de39386394cd5ed",
+  "checked_at": "2026-12-17T15:18:00Z",
+  "status": "partial",
+  "inspected_revision": "79b5e6a69db2ac8959f53a8dc290c975c4343db3",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -191,5 +191,17 @@
   "attempts": {
     "health_inspection": 1,
     "write_method": "current_editor_blob"
+  },
+  "current_run": {
+    "checks": [
+      "Latest3 Actions runs inspected, all success",
+      "Runtime13:17:47UTC inspected: product checks passed, then checked_no_change"
+    ],
+    "source_freshness": "No new local inventory tests or upstream refresh; prior deployed evidence only",
+    "publication": "heartbeat only; source unchanged",
+    "unresolved_gaps": [
+      "Runtime execution is now older than2hours; fresh dispatch/report verification pending"
+    ],
+    "next_task": "Recover fresh candidate URL policy/tests and demonstrate a bounded offline inventory gap before implementation. Preserve no-fetch/no-enrollment/no-content-trust boundaries."
   }
 }
