@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T08:09:47.638Z",
+  "checked_at": "2026-12-18T08:13:28.087Z",
   "status": "checked_no_change",
   "inspected_revision": "5be3cc15961dab2e1bf0884084a2492ea388860d",
   "execution": "scheduled_engineering",
@@ -15,8 +15,9 @@
       "result": "inspected; assigned issues0; latestCI success"
     },
     {
-      "name": "prior runtime report",
-      "result": "stale over two hours; new deployed verification pending"
+      "name": "fresh deployed product/harness and runtime publication",
+      "result": "passed; receipt verified",
+      "run": 50254493705
     }
   ],
   "source_freshness": {
@@ -168,11 +169,26 @@
       "runtime_publication_commit": "06964827fa424d3aa77639814d4278c9f931bee5",
       "runtime_blob": "2bfdbf6223e12f47be31a946d9e48f455c55782d",
       "runtime_checked_at": "2026-12-17T06:13:47.598966+00:00"
+    },
+    "current_runtime_verification": {
+      "execution": "github_actions",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50254493705",
+      "result": "success",
+      "harness_tests": 17,
+      "product_tests": 27,
+      "product_exit_code": 0,
+      "checked_at": "2026-12-18T08:11:48.761774+00:00",
+      "publication_receipt": "https://github.com/sp33dracerx/Scepscrap/commit/e684e1e15afe2f4ba1c24f5b70f039c3e6691c99",
+      "runtime_blob": "e926fd7a75e3315c45f714e2406a195fe62548ee",
+      "receipt_bytes_verified": true,
+      "engineering_fresh": true,
+      "overall_status": "checked_no_change",
+      "remaining_gap": null
     }
   },
   "publication": {
     "status": "engineering checkpoint only; no source changes",
-    "runtime": "fresh deployed verification pending"
+    "runtime": "fresh deployed run passed and receipt verified"
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -213,8 +229,9 @@
         "result": "inspected; assigned issues0; latestCI success"
       },
       {
-        "name": "prior runtime report",
-        "result": "stale over two hours; new deployed verification pending"
+        "name": "fresh deployed product/harness and runtime publication",
+        "result": "passed; receipt verified",
+        "run": 50254493705
       }
     ],
     "source_freshness": {
@@ -223,7 +240,7 @@
     },
     "publication": {
       "status": "engineering checkpoint only; no source changes",
-      "runtime": "fresh deployed verification pending"
+      "runtime": "fresh deployed run passed and receipt verified"
     },
     "attempts": {
       "checks": 1,
@@ -233,7 +250,22 @@
     "unresolved_gaps": [
       "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
       "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
-    ]
+    ],
+    "deployed": {
+      "execution": "github_actions",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50254493705",
+      "result": "success",
+      "harness_tests": 17,
+      "product_tests": 27,
+      "product_exit_code": 0,
+      "checked_at": "2026-12-18T08:11:48.761774+00:00",
+      "publication_receipt": "https://github.com/sp33dracerx/Scepscrap/commit/e684e1e15afe2f4ba1c24f5b70f039c3e6691c99",
+      "runtime_blob": "e926fd7a75e3315c45f714e2406a195fe62548ee",
+      "receipt_bytes_verified": true,
+      "engineering_fresh": true,
+      "overall_status": "checked_no_change",
+      "remaining_gap": null
+    }
   },
   "current_run_health": {
     "ownership": "owned and nonarchived",
