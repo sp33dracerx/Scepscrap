@@ -1,24 +1,20 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T01:20:37.177Z",
+  "checked_at": "2026-12-18T02:17:30.685Z",
   "status": "checked_no_change",
-  "inspected_revision": "96978cf8a73fb60498ea33398a7f6ca66c0977e3",
+  "inspected_revision": "67510a5dcb72a02dc14845171e2b17f689eb0645",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "offline certificate-link inventory suite including actual CLI",
+      "name": "actual local product suite with CLI checks",
       "tests": 27,
       "result": "passed"
-    },
-    {
-      "name": "latest inspected CI and runtime",
-      "result": "success; deployed runtime50185510719 is a prior execution"
     }
   ],
   "source_freshness": {
-    "kind": "synthetic offline HTML fixtures",
-    "new_upstream_data": false,
-    "new_live_fetch": false
+    "kind": "offline synthetic fixtures; no live data refresh",
+    "primary_source": "unchanged prior technical ledger",
+    "measurement_time": null
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -170,7 +166,7 @@
   "publication": {
     "status": "heartbeat_only",
     "code_change": false,
-    "prior_runtime_url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50185510719"
+    "capability_commit": null
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -202,42 +198,41 @@
   "current_run": {
     "checks": [
       {
-        "name": "offline certificate-link inventory suite including actual CLI",
+        "name": "actual local product suite with CLI checks",
         "tests": 27,
         "result": "passed"
-      },
-      {
-        "name": "latest inspected CI and runtime",
-        "result": "success; deployed runtime50185510719 is a prior execution"
       }
     ],
     "source_freshness": {
-      "kind": "synthetic offline HTML fixtures",
-      "new_upstream_data": false,
-      "new_live_fetch": false
+      "kind": "offline synthetic fixtures; no live data refresh",
+      "primary_source": "unchanged prior technical ledger",
+      "measurement_time": null
     },
     "publication": {
       "status": "heartbeat_only",
       "code_change": false,
-      "prior_runtime_url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50185510719"
+      "capability_commit": null
     },
     "attempts": {
-      "behavior": 1,
+      "implementation": 0,
       "repairs": 0
     },
     "unresolved_gaps": [
-      "Candidate links do not validate certificate content, trust or SCEP enrollment."
+      "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
+      "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
     ],
     "next_task": "Rotate to excel-copy: audit Boolean literal cells under the opt-in worksheet policy using minimal synthetic fixtures. Demonstrate any ambiguous or coerced t=b values before implementing a bounded explicit 0/1 literal check from the captured snapshot. Preserve default behavior/source immutability/no-clobber, test unselected sheets and actual CLI; no formula evaluation or full OOXML claim.",
     "deployed": {
-      "run_url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50185510719",
-      "kind": "prior successful hourly execution, not newly executed in this engineering run"
+      "status": "awaiting fresh assigned runtime; prior executions not claimed as new"
     }
   },
   "current_run_health": {
     "product_tests": 27,
-    "result": "passed",
-    "workflow": "unchanged shared pin267e7a486c53603aa1c9cbd7271f7582d213281e",
-    "domain_data_refresh": false
+    "local_checks": "passed",
+    "latest_inspected_ci": "success",
+    "owned_non_archived": true,
+    "open_issues_returned": 0,
+    "shared_pin": "267e7a486c53603aa1c9cbd7271f7582d213281e",
+    "other_owner_paths": "untouched"
   }
 }
