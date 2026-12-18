@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T21:07:36.227Z",
+  "checked_at": "2026-12-18T21:09:41.082Z",
   "status": "checked_no_change",
-  "inspected_revision": "db59d169972414146216edc501c1c4be0052fdc3",
+  "inspected_revision": "6c1ca4ee88ed92c40a6f1065d075d4212ed77c53",
   "execution": "Engineering recovery run; fresh local checks distinct from timestamped GitHub Actions runtime",
   "checks": [
     {
@@ -13,6 +13,11 @@
     {
       "name": "owned heads/instructions/checkpoints/issues/latestCI",
       "result": "assigned issues0; latestCI success; ERCOT/threat-intel paths untouched"
+    },
+    {
+      "name": "fresh deployed checks and exact-commit published bytes",
+      "result": "passed",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50388741192"
     }
   ],
   "source_freshness": {
@@ -230,17 +235,17 @@
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "run": 50347032645,
-      "publication_commit": "e90f849f08fcd7eb64d3f6c05b17cffdf58d77a0",
-      "runtime_blob": "5a95812030eb8ee08dc6bccc7dcaddefd4de836e",
-      "checked_at": "2026-12-18T17:14:40.245405+00:00",
+      "run": 50388741192,
+      "publication_commit": "6c1ca4ee88ed92c40a6f1065d075d4212ed77c53",
+      "runtime_blob": "38eab5639dfb8cf862bbf90aaba762fbd81fcb30",
+      "checked_at": "2026-12-18T21:08:37.616970+00:00",
       "status": "checked_no_change",
       "product_tests": 39,
       "harness_tests": 17,
       "result": "success",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50347032645",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50388741192",
       "engineering_fresh": true,
-      "engineering_age_seconds": 130.620405,
+      "engineering_age_seconds": 61.38997,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "4f2648f8eef22f720cdabd05bcecdaec10aff09a",
@@ -248,7 +253,7 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50346233960",
     "source_blob": "5d31c9e08d9903a9d2cfcb26be7d5a6c001f79b2",
     "test_blob": "8da3fedf310fe4dcec336cb1ab2b592e2c2370ed",
-    "runtime_followup": "pending fresh deployed receipt; old receipt retains original execution timestamp"
+    "runtime_followup": "completed verified"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -265,11 +270,11 @@
     "completed": [
       "fresh heads/instructions/durable checkpoint",
       "fresh local checks",
-      "public code/test bytes unchanged"
+      "public code/test bytes unchanged",
+      "three owner heartbeats published",
+      "fresh deployed product/harness and exact-commit runtime receipt"
     ],
-    "pending": [
-      "fresh deployed checks and exact-commit receipt"
-    ],
+    "pending": [],
     "next": "Extend infrastructure-toolkit/cgminer_devs.py with opt-in per-device cumulative Accepted, Rejected and Hardware Errors counters after checking the official upstream API reference. Preserve default schema; use explicit unknown for missing fields, strict nonnegative integer validation and synthetic/API/CLI tests. No live discovery, rate inference, device writes or unverified vendor compatibility claim."
   },
   "attempts": {
@@ -288,6 +293,19 @@
     "assigned_issues": 0,
     "latest_ci": "success",
     "other_owners": "untouched",
-    "runtime": "stale execution requires refresh; original evidence retained"
+    "runtime": {
+      "run": 50388741192,
+      "publication_commit": "6c1ca4ee88ed92c40a6f1065d075d4212ed77c53",
+      "runtime_blob": "38eab5639dfb8cf862bbf90aaba762fbd81fcb30",
+      "checked_at": "2026-12-18T21:08:37.616970+00:00",
+      "status": "checked_no_change",
+      "product_tests": 39,
+      "harness_tests": 17,
+      "result": "success",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50388741192",
+      "engineering_fresh": true,
+      "engineering_age_seconds": 61.38997,
+      "exact_commit_bytes_verified": true
+    }
   }
 }
