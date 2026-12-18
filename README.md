@@ -1,5 +1,28 @@
 # Offline certificate-link inventory
 
+## 0.3.0: offline PEM envelope inventory
+
+New independent CLI `python pem_envelopes.py sample.pem`; API `pem_envelopes.inventory(raw_bytes)`. Python3.10+ stdlib, no install/dependencies or network. Original code covered by existing project MIT license. Existing cert_links.py API/CLI unchanged.
+
+Create sample.pem containing this synthetic payload, which is deliberately NOT an X.509 certificate:
+
+```text
+-----BEGIN CERTIFICATE-----
+YWJj
+-----END CERTIFICATE-----
+```
+
+Output blocks contains index1, begin_line1, end_line3 and decoded_bytes3. Indices and line numbers are1-based. The inspector returns envelope_only=true, x509_verified=false, trust_verified=false, network_requests=0. Decoded content and input path are not emitted. Matching the CERTIFICATE label is not proof of certificate content. Duplicate envelopes remain separate ordered blocks, not an inferred chain.
+
+Strict supported policy: bytes-only API; at most1MiB ASCII input,1..100 blocks,1..65536 decoded bytes per block. Exact uppercase boundaries, standard canonical padded base64 (including zero pad bits),64-character body lines except final1..64. Base64 lengths/padding must decode and re-encode identically. LF and CRLF (including mixed lines) supported; bare CR rejected. Final file newline optional. Only empty lines allowed outside blocks, no blanks inside. Reject BOM/non-ASCII, explanatory text, unsupported labels, headers, tabs/spaces, blank body lines, empty/nested/truncated/mismatched blocks, wrong wrapping and invalid alphabet/padding. Some legitimate files accepted by broader PEM parsers will reject: this is a deliberately narrow policy, not RFC7468 parser conformance.
+
+CLI success exits0 and emits JSON only after the whole file passes. Failure exits2 with fixed diagnostic, no partial JSON or echoed contents/path. Source bytes remain unchanged. Bounds limit accepted/read input but do not establish a hostile-resource sandbox. No ASN.1/BER/DER/X.509 parsing, certificate/signature/chain/date/purpose validation, trust-store access, URL fetch, SCEP enrollment or equipment access. To verify: `python -m unittest discover -s tests -v`. Seven new synthetic/actual CLI methods bring product suite to34. Five independent OpenSSL base64 decode comparisons match synthetic inputs at1,2,3,100 and65536 bytes; not certificate-validation evidence.
+
+Primary ledger read2026-12-18UTC: [RFC7468](https://www.rfc-editor.org/rfc/rfc7468.html), April2015 sections2/3/5.1, boundaries/wrapping and more flexible parser conventions; [RFC4648](https://www.rfc-editor.org/rfc/rfc4648.html), October2006 sections3.2/3.5/4, base64 padding/canonical form; [Python3.12 base64](https://docs.python.org/3.12/library/base64.html#base64.b64decode), validate=True rejects nonalphabet input. Strict subset/limits are original policy. No RFC grammar/code/prose/examples/certificate material copied; upstream rights retained, public access not redistribution permission. No credentials/API rate limits/live-source data/measurement freshness applies.
+
+Changelog0.3.0: add original bounded envelope CLI/API, strict canonical checks, fixed private errors and seven behavior methods; retain candidate-link inventory and licensing.
+
+
 ## Optional query rejection
 
 Default inventory behavior and result structure are unchanged. To reject candidate hrefs containing a query delimiter, including an explicit empty query, use:
