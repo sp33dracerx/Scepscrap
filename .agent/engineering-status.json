@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T09:15:44.763Z",
+  "checked_at": "2026-12-18T10:15:13.733Z",
   "status": "checked_no_change",
-  "inspected_revision": "f1dd6fed3eac31f9b7f6570353a07ac7358f39e4",
+  "inspected_revision": "9705df61eee6cce63dbc30a000e5260b0055d36b",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -15,8 +15,8 @@
       "result": "inspected; assigned open issues0; latestCI success"
     },
     {
-      "name": "existing deployed runtime report",
-      "result": "fresh prior execution at 2026-12-18T08:11:48.761774+00:00 inspected; no new dispatch"
+      "name": "prior deployed runtime report",
+      "result": "over two hours old; fresh verification pending"
     }
   ],
   "source_freshness": {
@@ -187,13 +187,13 @@
   },
   "publication": {
     "status": "engineering checkpoint only; no source changes",
-    "runtime": "prior fresh report inspected; no new execution"
+    "runtime": "fresh deployed report pending"
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Implement an offline motor shaft-torque calculator from declared shaft_kW and positive rpm using T=P/omega with explicit SI conversion. Verify against an official primary motor reference before implementation, add analytical/scaling/strict-input/actual-CLI tests, and distinguish shaft output from electrical input, starting torque and equipment suitability. No motor or drive controls.",
+  "next_task": "Implement an offline NPSH-available calculator for a single static supply reservoir with caller-declared absolute surface pressure, absolute vapor pressure, liquid density, gravity, liquid-surface elevation relative to pump datum and suction head loss. Verify the pressure/head convention against official primary pump guidance before implementation; add signed-elevation, absolute-versus-gauge unit and analytical/CLI tests. Do not infer fluid properties, NPSH required, a safety margin or pump suitability, and do not operate equipment.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts."
@@ -228,8 +228,8 @@
         "result": "inspected; assigned open issues0; latestCI success"
       },
       {
-        "name": "existing deployed runtime report",
-        "result": "fresh prior execution at 2026-12-18T08:11:48.761774+00:00 inspected; no new dispatch"
+        "name": "prior deployed runtime report",
+        "result": "over two hours old; fresh verification pending"
       }
     ],
     "source_freshness": {
@@ -238,13 +238,13 @@
     },
     "publication": {
       "status": "engineering checkpoint only; no source changes",
-      "runtime": "prior fresh report inspected; no new execution"
+      "runtime": "fresh deployed report pending"
     },
     "attempts": {
       "checks": 1,
       "repairs": 0
     },
-    "next_task": "Implement an offline motor shaft-torque calculator from declared shaft_kW and positive rpm using T=P/omega with explicit SI conversion. Verify against an official primary motor reference before implementation, add analytical/scaling/strict-input/actual-CLI tests, and distinguish shaft output from electrical input, starting torque and equipment suitability. No motor or drive controls.",
+    "next_task": "Implement an offline NPSH-available calculator for a single static supply reservoir with caller-declared absolute surface pressure, absolute vapor pressure, liquid density, gravity, liquid-surface elevation relative to pump datum and suction head loss. Verify the pressure/head convention against official primary pump guidance before implementation; add signed-elevation, absolute-versus-gauge unit and analytical/CLI tests. Do not infer fluid properties, NPSH required, a safety margin or pump suitability, and do not operate equipment.",
     "unresolved_gaps": [
       "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
       "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
