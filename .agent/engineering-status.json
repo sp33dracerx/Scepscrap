@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T03:11:01.298Z",
+  "checked_at": "2026-12-18T04:16:55.492Z",
   "status": "checked_no_change",
-  "inspected_revision": "7f75a7b8cf498b63c11112ff3f00ee6e0ff5d507",
+  "inspected_revision": "fbb6a0d786ced0cd67bbb5e493a5067b08a1e42b",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -13,7 +13,7 @@
   ],
   "source_freshness": {
     "kind": "offline synthetic fixtures; no live-data refresh",
-    "primary_source": "prior technical ledger unchanged",
+    "primary_source": "prior ledger unchanged",
     "measurement_time": null
   },
   "evidence": {
@@ -205,7 +205,7 @@
     ],
     "source_freshness": {
       "kind": "offline synthetic fixtures; no live-data refresh",
-      "primary_source": "prior technical ledger unchanged",
+      "primary_source": "prior ledger unchanged",
       "measurement_time": null
     },
     "publication": {
@@ -215,8 +215,7 @@
     },
     "attempts": {
       "implementation": 0,
-      "failed_repairs": 0,
-      "review_addition": "none"
+      "failed_repairs": 0
     },
     "unresolved_gaps": [
       "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -224,19 +223,7 @@
     ],
     "next_task": "Rotate to excel-copy: audit Boolean literal cells under the opt-in worksheet policy using minimal synthetic fixtures. Demonstrate any ambiguous or coerced t=b values before implementing a bounded explicit 0/1 literal check from the captured snapshot. Preserve default behavior/source immutability/no-clobber, test unselected sheets and actual CLI; no formula evaluation or full OOXML claim.",
     "deployed": {
-      "run": 50208316962,
-      "commit": "d7af073ead6f9e013cbd3329942580aeb05bf778",
-      "blob": "b760f8b95b2f5db276e5dadc64eb1dd955a57a35",
-      "checked_at": "2026-12-18T02:18:50.513075+00:00",
-      "tests": 27,
-      "status": "checked_no_change",
-      "run_url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50208316962",
-      "publication_url": "https://github.com/sp33dracerx/Scepscrap/commit/d7af073ead6f9e013cbd3329942580aeb05bf778",
-      "product_exit_code": 0,
-      "harness_tests": 17,
-      "verification": "workflow success and VERIFIED_PUBLICATION log; exact-commit GET matched runtime bytes; fresh engineering domain",
-      "domain_data_refreshed": false,
-      "kind": "prior successful runtime inspected this run, not newly executed"
+      "status": "pending fresh assigned runtime; prior runs are not claimed as new"
     }
   },
   "current_run_health": {
