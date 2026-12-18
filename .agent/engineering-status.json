@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T17:15:18.810Z",
-  "status": "changed_verified",
-  "inspected_revision": "e90f849f08fcd7eb64d3f6c05b17cffdf58d77a0",
-  "execution": "Engineering run; local tests executed separately from timestamped Actions runtime reports",
+  "checked_at": "2026-12-18T19:08:40.383Z",
+  "status": "checked_no_change",
+  "inspected_revision": "f502f56895819bfa9faab9b7525b74bcdeec7e3d",
+  "execution": "Engineering recovery run; fresh local checks separate from timestamped deployed runtime",
   "checks": [
     {
       "name": "local product suite",
@@ -11,29 +11,15 @@
       "result": "passed"
     },
     {
-      "name": "five owned heads/instructions/issues/latest CI",
-      "result": "assigned issues0/latest CI success; other-owner paths untouched"
-    },
-    {
-      "name": "public source/test hashes and hosted CI",
-      "result": "matched checked local bytes;39 hosted tests passed",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50346233960"
-    },
-    {
-      "name": "independent OpenSSL SHA-256 references",
-      "result": "three synthetic decoded payloads matched"
-    },
-    {
-      "name": "deployed runtime and exact-commit published bytes",
-      "result": "passed",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50347032645"
+      "name": "five owned heads/instructions/issues/latestCI",
+      "result": "owned/nonarchived; assigned issues0; latestCI success; other-owner paths untouched"
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Python3.12 hashlib primary API guidance read during run; exact external retrieval timestamp not retained; no domain measurements"
+    "description": "No live measurements or upstream data refresh. Previously verified primary implementation references retained; this run recovered the patch and fresh repository state."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -262,13 +248,13 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50346233960",
     "source_blob": "5d31c9e08d9903a9d2cfcb26be7d5a6c001f79b2",
     "test_blob": "8da3fedf310fe4dcec336cb1ab2b592e2c2370ed",
-    "runtime_followup": "completed verified"
+    "runtime_followup": "prior deployed receipt retains original execution time; report inspected fresh"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Audit excel-copy numeric-cell handling with synthetic XLSX fixtures for NaN, infinities and overflowing exponents. Establish whether parsing/export silently changes nonfinite values; add a bounded explicit rejection policy and regression tests if demonstrated, preserving valid finite numbers, source immutability and no-clobber output.",
+  "next_task": "Audit numeric underflow-to-zero in excel-copy strict-sheet-references with synthetic XLSX values such as1e-9999. Distinguish exact decimal zero from nonzero values rounded to zero; define a bounded rejection policy with zero/negative-zero/exponent/chunk/CLI and no-clobber tests if loss is demonstrated. No arbitrary precision or OOXML conformance claim.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts.",
@@ -277,36 +263,30 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh heads/state/instructions/CI",
-      "local product checks",
-      "primary reference/baseline/implementation",
-      "independent digests",
-      "public bytes/hosted39",
-      "fresh deployed product/harness checks and exact-commit runtime receipt"
+      "fresh heads/instructions/checkpoints/issues/CI",
+      "recovered archive hash/manifest",
+      "fresh local checks"
     ],
     "pending": [],
-    "next": "Audit excel-copy numeric-cell handling with synthetic XLSX fixtures for NaN, infinities and overflowing exponents. Establish whether parsing/export silently changes nonfinite values; add a bounded explicit rejection policy and regression tests if demonstrated, preserving valid finite numbers, source immutability and no-clobber output."
+    "next": "Audit numeric underflow-to-zero in excel-copy strict-sheet-references with synthetic XLSX values such as1e-9999. Distinguish exact decimal zero from nonzero values rounded to zero; define a bounded rejection policy with zero/negative-zero/exponent/chunk/CLI and no-clobber tests if loss is demonstrated. No arbitrary precision or OOXML conformance claim."
   },
   "attempts": {
-    "implementation": 1,
-    "publication_repair": 1,
+    "implementation": 0,
+    "publication_recovery": 0,
     "denied_connector_retries": 0
   },
   "current_run": {
     "product_tests": 39,
     "result": "passed",
-    "feature": "optional decoded-byte fingerprints",
-    "failures": [
-      "baseline11 errors",
-      "test publication escaped-newline failure corrected once"
-    ],
+    "feature": "owner health checkpoint",
+    "prior_failures": [],
     "equipment_authorization": "none"
   },
   "current_run_health": {
     "assigned_issues": 0,
     "latest_ci": "success",
     "other_owners": "untouched",
-    "runtime": {
+    "prior_runtime": {
       "run": 50347032645,
       "publication_commit": "e90f849f08fcd7eb64d3f6c05b17cffdf58d77a0",
       "runtime_blob": "5a95812030eb8ee08dc6bccc7dcaddefd4de836e",
