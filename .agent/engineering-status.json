@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T13:16:33.293Z",
+  "checked_at": "2026-12-18T14:12:58.379Z",
   "status": "checked_no_change",
-  "inspected_revision": "f2d1be4c0c7329d883dfd83691730758853065a2",
+  "inspected_revision": "bdc53400a7126436aa3b70d2a0441132823e83a1",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -11,14 +11,14 @@
       "result": "passed"
     },
     {
-      "name": "owned head instructions open issues latestCI",
-      "result": "owned/nonarchived; assigned issues0; inspected latestCI success"
+      "name": "owned heads instructions state issues latestCI",
+      "result": "owned/nonarchived; assigned issues0; latestCI success"
     }
   ],
   "source_freshness": {
-    "kind": "offline synthetic; no live measurements/adapters",
+    "kind": "offline synthetic; no live data or measurements",
     "measurement_time": null,
-    "review": "no new upstream technical claims"
+    "source_review": "no new upstream technical claims"
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -208,7 +208,7 @@
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Extend cooling_uncertainty.py standard propagation with an optional explicit flow/delta-T correlation coefficient while retaining independent density/heat-capacity assumptions and existing independent-mode behavior. Verify primary metrology guidance first; enforce finite correlation in [-1,1], explicit semantics and nonnegative variance with documented rounding tolerance. Add analytical positive/negative/perfect-correlation, invalid-input and actual CLI regressions. No coverage probability or field measurement validity claim.",
+  "next_task": "Add an offline bounded PEM certificate-envelope inventory to Scepscrap: read local bytes only, validate matching CERTIFICATE delimiters and strict base64 framing, record block indices/decoded lengths and reject malformed/truncated/oversized inputs. Verify RFC7468 primary framing guidance first; preserve link-inventory CLI. Synthetic fixtures and actual CLI must distinguish envelope parsing from ASN.1/X.509/signature/trust validation; no fetching, enrollment or equipment access.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts."
@@ -216,17 +216,17 @@
   "task_graph": {
     "completed": [
       "fresh owned heads/instructions/state/issues/CI",
-      "primary conservation/K basis where applicable",
+      "primary covariance guidance where changed",
       "local product checks",
-      "public bytes and hosted discovery where changed"
+      "public bytes and hosted discovered412 where changed"
     ],
     "pending": [],
-    "next": "Extend cooling_uncertainty.py standard propagation with an optional explicit flow/delta-T correlation coefficient while retaining independent density/heat-capacity assumptions and existing independent-mode behavior. Verify primary metrology guidance first; enforce finite correlation in [-1,1], explicit semantics and nonnegative variance with documented rounding tolerance. Add analytical positive/negative/perfect-correlation, invalid-input and actual CLI regressions. No coverage probability or field measurement validity claim."
+    "next": "Add an offline bounded PEM certificate-envelope inventory to Scepscrap: read local bytes only, validate matching CERTIFICATE delimiters and strict base64 framing, record block indices/decoded lengths and reject malformed/truncated/oversized inputs. Verify RFC7468 primary framing guidance first; preserve link-inventory CLI. Synthetic fixtures and actual CLI must distinguish envelope parsing from ASN.1/X.509/signature/trust validation; no fetching, enrollment or equipment access."
   },
   "attempts": {
     "implementation": 0,
     "product_repairs": 0,
-    "publication_path_correction": 0
+    "publication_corrections": 0
   },
   "current_run": {
     "checks": [
@@ -236,14 +236,14 @@
         "result": "passed"
       },
       {
-        "name": "owned head instructions open issues latestCI",
-        "result": "owned/nonarchived; assigned issues0; inspected latestCI success"
+        "name": "owned heads instructions state issues latestCI",
+        "result": "owned/nonarchived; assigned issues0; latestCI success"
       }
     ],
     "source_freshness": {
-      "kind": "offline synthetic; no live measurements/adapters",
+      "kind": "offline synthetic; no live data or measurements",
       "measurement_time": null,
-      "review": "no new upstream technical claims"
+      "source_review": "no new upstream technical claims"
     },
     "publication": {
       "status": "published_verified",
@@ -257,9 +257,9 @@
     "attempts": {
       "implementation": 0,
       "product_repairs": 0,
-      "publication_path_correction": 0
+      "publication_corrections": 0
     },
-    "next_task": "Extend cooling_uncertainty.py standard propagation with an optional explicit flow/delta-T correlation coefficient while retaining independent density/heat-capacity assumptions and existing independent-mode behavior. Verify primary metrology guidance first; enforce finite correlation in [-1,1], explicit semantics and nonnegative variance with documented rounding tolerance. Add analytical positive/negative/perfect-correlation, invalid-input and actual CLI regressions. No coverage probability or field measurement validity claim.",
+    "next_task": "Add an offline bounded PEM certificate-envelope inventory to Scepscrap: read local bytes only, validate matching CERTIFICATE delimiters and strict base64 framing, record block indices/decoded lengths and reject malformed/truncated/oversized inputs. Verify RFC7468 primary framing guidance first; preserve link-inventory CLI. Synthetic fixtures and actual CLI must distinguish envelope parsing from ASN.1/X.509/signature/trust validation; no fetching, enrollment or equipment access.",
     "unresolved_gaps": [
       "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
       "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
