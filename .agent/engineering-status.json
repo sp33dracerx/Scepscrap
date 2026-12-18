@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T06:21:39.043Z",
+  "checked_at": "2026-12-18T07:14:42.572Z",
   "status": "checked_no_change",
-  "inspected_revision": "c82bb5c0a202ec0af81fe20d8350ce30221a737f",
+  "inspected_revision": "d1104ecb2b0b28ac4325a98da352fb5419fc077c",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "local synthetic product suite including actual CLI",
+      "name": "local synthetic product suite with actual CLI",
       "tests": 27,
       "result": "passed"
     },
     {
-      "name": "fresh owned head, instructions, open issues and latest Actions",
-      "result": "inspected; assigned open issues0; latest CI success"
+      "name": "fresh owned head/instructions/issues/latest CI",
+      "result": "inspected; open issues0; latest CI success"
     },
     {
       "name": "existing deployed runtime report",
-      "result": "inspected at 2026-12-18T05:40:21.685259+00:00; prior execution, not a new run"
+      "result": "inspected prior execution at 2026-12-18T05:40:21.685259+00:00; not newly executed"
     }
   ],
   "source_freshness": {
@@ -171,14 +171,13 @@
     }
   },
   "publication": {
-    "status": "engineering checkpoint only; no source changes",
-    "runtime": "existing fresh report inspected; no new dispatch"
+    "status": "engineering checkpoint only; no source changes"
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Harden water_balance.py CLI rejection privacy: preserve valid output and simulation semantics; replace raw exception/path details with a fixed diagnostic, add real-subprocess UTF-8/duplicate/schema/missing-path/byte-boundary regressions, and verify CLI0/2 plus full product/harness suites. Keep local water accounting separate from pump or valve actuation.",
+  "next_task": "Extend existing water_balance simulator with optional per-interval pump_available boolean defaulting true. Unavailable intervals serve zero while inflow/spill/storage accounting continues. Preserve omitted-field results, enforce exact optional schema, add analytical conservation and actual CLI tests, document sampled availability assumptions and no equipment actuation.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts."
@@ -204,32 +203,31 @@
   "current_run": {
     "checks": [
       {
-        "name": "local synthetic product suite including actual CLI",
+        "name": "local synthetic product suite with actual CLI",
         "tests": 27,
         "result": "passed"
       },
       {
-        "name": "fresh owned head, instructions, open issues and latest Actions",
-        "result": "inspected; assigned open issues0; latest CI success"
+        "name": "fresh owned head/instructions/issues/latest CI",
+        "result": "inspected; open issues0; latest CI success"
       },
       {
         "name": "existing deployed runtime report",
-        "result": "inspected at 2026-12-18T05:40:21.685259+00:00; prior execution, not a new run"
+        "result": "inspected prior execution at 2026-12-18T05:40:21.685259+00:00; not newly executed"
       }
     ],
+    "publication": {
+      "status": "engineering checkpoint only; no source changes"
+    },
     "source_freshness": {
       "kind": "offline synthetic checks; prior source ledger unchanged",
       "measurement_time": null
-    },
-    "publication": {
-      "status": "engineering checkpoint only; no source changes",
-      "runtime": "existing fresh report inspected; no new dispatch"
     },
     "attempts": {
       "checks": 1,
       "repairs": 0
     },
-    "next_task": "Harden water_balance.py CLI rejection privacy: preserve valid output and simulation semantics; replace raw exception/path details with a fixed diagnostic, add real-subprocess UTF-8/duplicate/schema/missing-path/byte-boundary regressions, and verify CLI0/2 plus full product/harness suites. Keep local water accounting separate from pump or valve actuation.",
+    "next_task": "Extend existing water_balance simulator with optional per-interval pump_available boolean defaulting true. Unavailable intervals serve zero while inflow/spill/storage accounting continues. Preserve omitted-field results, enforce exact optional schema, add analytical conservation and actual CLI tests, document sampled availability assumptions and no equipment actuation.",
     "unresolved_gaps": [
       "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
       "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
