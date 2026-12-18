@@ -8,8 +8,7 @@ import unittest
 from pem_envelopes import inventory, MAX_BLOCKS, MAX_DECODED_BYTES
 
 
-def envelope(data=b'abc', newline=b'
-'):
+def envelope(data=b'abc', newline=b'\n'):
     encoded=base64.b64encode(data)
     return newline.join([b'-----BEGIN CERTIFICATE-----', *[encoded[i:i+64] for i in range(0,len(encoded),64)], b'-----END CERTIFICATE-----'])+newline
 
@@ -27,8 +26,7 @@ class FingerprintTests(unittest.TestCase):
         self.assertEqual(new['network_requests'],0)
 
     def test_ordered_groups_and_line_endings(self):
-        raw=envelope()+envelope(b'xyz')+envelope(newline=b'
-')+envelope(b'xyz')+envelope(b'only')
+        raw=envelope()+envelope(b'xyz')+envelope(newline=b'\r\n')+envelope(b'xyz')+envelope(b'only')
         out=inventory(raw,fingerprints=True)
         self.assertEqual([g['block_indices'] for g in out['duplicate_groups']],[[1,3],[2,4]])
         self.assertEqual([b['index'] for b in out['blocks']],list(range(1,6)))
@@ -63,8 +61,7 @@ class FingerprintTests(unittest.TestCase):
             path.write_bytes(raw+b'bad')
             r=subprocess.run(cmd+['--fingerprints'],text=True,capture_output=True)
             self.assertEqual(r.returncode,2);self.assertEqual(r.stdout,'')
-            self.assertEqual(r.stderr,'error: invalid or unreadable PEM envelope input
-')
+            self.assertEqual(r.stderr,'error: invalid or unreadable PEM envelope input\n')
 
 
 if __name__=='__main__':unittest.main()
