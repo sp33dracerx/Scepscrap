@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T07:14:42.572Z",
+  "checked_at": "2026-12-18T08:09:47.638Z",
   "status": "checked_no_change",
-  "inspected_revision": "d1104ecb2b0b28ac4325a98da352fb5419fc077c",
+  "inspected_revision": "5be3cc15961dab2e1bf0884084a2492ea388860d",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "local synthetic product suite with actual CLI",
+      "name": "local synthetic product suite including actual CLI",
       "tests": 27,
       "result": "passed"
     },
     {
-      "name": "fresh owned head/instructions/issues/latest CI",
-      "result": "inspected; open issues0; latest CI success"
+      "name": "fresh owned head/instructions/open issues/latestCI",
+      "result": "inspected; assigned issues0; latestCI success"
     },
     {
-      "name": "existing deployed runtime report",
-      "result": "inspected prior execution at 2026-12-18T05:40:21.685259+00:00; not newly executed"
+      "name": "prior runtime report",
+      "result": "stale over two hours; new deployed verification pending"
     }
   ],
   "source_freshness": {
@@ -171,13 +171,14 @@
     }
   },
   "publication": {
-    "status": "engineering checkpoint only; no source changes"
+    "status": "engineering checkpoint only; no source changes",
+    "runtime": "fresh deployed verification pending"
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Extend existing water_balance simulator with optional per-interval pump_available boolean defaulting true. Unavailable intervals serve zero while inflow/spill/storage accounting continues. Preserve omitted-field results, enforce exact optional schema, add analytical conservation and actual CLI tests, document sampled availability assumptions and no equipment actuation.",
+  "next_task": "Implement an offline three-phase voltage-imbalance calculator from three declared line-to-line RMS voltages: percent maximum absolute deviation from their average, explicit units and strict finite validation. Verify the definition against official primary motor guidance before implementation, add analytical and actual CLI tests, distinguish this metric from negative-sequence unbalance, and make no motor/relay setting or code-compliance recommendation.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts."
@@ -203,31 +204,32 @@
   "current_run": {
     "checks": [
       {
-        "name": "local synthetic product suite with actual CLI",
+        "name": "local synthetic product suite including actual CLI",
         "tests": 27,
         "result": "passed"
       },
       {
-        "name": "fresh owned head/instructions/issues/latest CI",
-        "result": "inspected; open issues0; latest CI success"
+        "name": "fresh owned head/instructions/open issues/latestCI",
+        "result": "inspected; assigned issues0; latestCI success"
       },
       {
-        "name": "existing deployed runtime report",
-        "result": "inspected prior execution at 2026-12-18T05:40:21.685259+00:00; not newly executed"
+        "name": "prior runtime report",
+        "result": "stale over two hours; new deployed verification pending"
       }
     ],
-    "publication": {
-      "status": "engineering checkpoint only; no source changes"
-    },
     "source_freshness": {
       "kind": "offline synthetic checks; prior source ledger unchanged",
       "measurement_time": null
+    },
+    "publication": {
+      "status": "engineering checkpoint only; no source changes",
+      "runtime": "fresh deployed verification pending"
     },
     "attempts": {
       "checks": 1,
       "repairs": 0
     },
-    "next_task": "Extend existing water_balance simulator with optional per-interval pump_available boolean defaulting true. Unavailable intervals serve zero while inflow/spill/storage accounting continues. Preserve omitted-field results, enforce exact optional schema, add analytical conservation and actual CLI tests, document sampled availability assumptions and no equipment actuation.",
+    "next_task": "Implement an offline three-phase voltage-imbalance calculator from three declared line-to-line RMS voltages: percent maximum absolute deviation from their average, explicit units and strict finite validation. Verify the definition against official primary motor guidance before implementation, add analytical and actual CLI tests, distinguish this metric from negative-sequence unbalance, and make no motor/relay setting or code-compliance recommendation.",
     "unresolved_gaps": [
       "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
       "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
