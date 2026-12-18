@@ -1,24 +1,37 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T14:12:58.379Z",
-  "status": "checked_no_change",
-  "inspected_revision": "bdc53400a7126436aa3b70d2a0441132823e83a1",
+  "checked_at": "2026-12-18T15:06:34.290Z",
+  "status": "changed_verified",
+  "inspected_revision": "e3e2ecafb7051f55f66c3264eb5ef31a14344d55",
   "execution": "scheduled_engineering",
   "checks": [
     {
       "name": "local product suite",
-      "tests": 27,
+      "tests": 34,
       "result": "passed"
     },
     {
-      "name": "owned heads instructions state issues latestCI",
+      "name": "owned heads instructions issues latestCI",
       "result": "owned/nonarchived; assigned issues0; latestCI success"
+    },
+    {
+      "name": "hostedCI50322300029 discovered count",
+      "tests": 34,
+      "result": "passed"
+    },
+    {
+      "name": "public source/test bytes",
+      "result": "matched37162e1d9af03e173685a0145f60b35ccd97b9c5/ca1032c4bfa5d4bef588dda9072f70eebe196d82"
+    },
+    {
+      "name": "OpenSSL independent synthetic base64 decoding",
+      "result": "matched1/2/3/100/65536 bytes; not certificate validation"
     }
   ],
   "source_freshness": {
-    "kind": "offline synthetic; no live data or measurements",
+    "kind": "offline synthetic local inputs; no source-data measurements",
     "measurement_time": null,
-    "source_review": "no new upstream technical claims"
+    "source_review": "2026-12-18UTC RFC7468/RFC4648/Python3.12 base64, README ledger"
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -193,38 +206,43 @@
       "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50293531152",
       "engineering_fresh": true,
       "exact_commit_bytes_verified": true
+    },
+    "pem_envelopes": {
+      "source_blob": "37162e1d9af03e173685a0145f60b35ccd97b9c5",
+      "test_blob": "ca1032c4bfa5d4bef588dda9072f70eebe196d82",
+      "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322300029"
     }
   },
   "publication": {
     "status": "published_verified",
-    "runtime": "prior fresh deployed report inspected, not newly executed",
-    "prior_runtime": {
-      "run": 50301369830,
-      "checked_at": "2026-12-18T13:06:09.398926+00:00",
-      "status": "checked_no_change"
-    }
+    "runtime": "fresh deployed verification pending; do not refresh prior execution timestamps",
+    "source_commit": "4f2648f8eef22f720cdabd05bcecdaec10aff09a",
+    "test_commit": "d0637e6936924a8d3d12b5b37b410f7711797661",
+    "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322300029"
   },
   "unresolved_gaps": [
-    "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
-    "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
+    "Strict original envelope subset, not RFC parser conformance",
+    "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Add an offline bounded PEM certificate-envelope inventory to Scepscrap: read local bytes only, validate matching CERTIFICATE delimiters and strict base64 framing, record block indices/decoded lengths and reject malformed/truncated/oversized inputs. Verify RFC7468 primary framing guidance first; preserve link-inventory CLI. Synthetic fixtures and actual CLI must distinguish envelope parsing from ASN.1/X.509/signature/trust validation; no fetching, enrollment or equipment access.",
+  "next_task": "Extend infrastructure-toolkit/cooling_flow_uncertainty.py standard mode with optional declared heat/delta-T correlation and independent density/cp assertion. Read primary metrology guidance, derive the negative cross term for the quotient, preserve prior independent/interval behavior, and test signed/perfect/near-perfect correlation, input conflicts, finite-range/underflow and actual CLI. No coverage, measurement validity or equipment authorization claim.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
-    "Select the exact repository publication receipt; harness tests also emit example receipts."
+    "Select the exact repository publication receipt; harness tests also emit example receipts.",
+    "Canonical envelope/base64 syntax cannot establish certificate content or trust; disclose the stricter parsing subset."
   ],
   "task_graph": {
     "completed": [
-      "fresh owned heads/instructions/state/issues/CI",
-      "primary covariance guidance where changed",
-      "local product checks",
-      "public bytes and hosted discovered412 where changed"
+      "fresh five heads/instructions/state/issues/CI/runtime",
+      "local product suites",
+      "primary framing guidance/public bytes/hosted34 where changed"
     ],
-    "pending": [],
-    "next": "Add an offline bounded PEM certificate-envelope inventory to Scepscrap: read local bytes only, validate matching CERTIFICATE delimiters and strict base64 framing, record block indices/decoded lengths and reject malformed/truncated/oversized inputs. Verify RFC7468 primary framing guidance first; preserve link-inventory CLI. Synthetic fixtures and actual CLI must distinguish envelope parsing from ASN.1/X.509/signature/trust validation; no fetching, enrollment or equipment access."
+    "pending": [
+      "fresh deployed runtime receipt"
+    ],
+    "next": "Extend infrastructure-toolkit/cooling_flow_uncertainty.py standard mode with optional declared heat/delta-T correlation and independent density/cp assertion. Read primary metrology guidance, derive the negative cross term for the quotient, preserve prior independent/interval behavior, and test signed/perfect/near-perfect correlation, input conflicts, finite-range/underflow and actual CLI. No coverage, measurement validity or equipment authorization claim."
   },
   "attempts": {
-    "implementation": 0,
+    "implementation": 1,
     "product_repairs": 0,
     "publication_corrections": 0
   },
@@ -232,37 +250,48 @@
     "checks": [
       {
         "name": "local product suite",
-        "tests": 27,
+        "tests": 34,
         "result": "passed"
       },
       {
-        "name": "owned heads instructions state issues latestCI",
+        "name": "owned heads instructions issues latestCI",
         "result": "owned/nonarchived; assigned issues0; latestCI success"
+      },
+      {
+        "name": "hostedCI50322300029 discovered count",
+        "tests": 34,
+        "result": "passed"
+      },
+      {
+        "name": "public source/test bytes",
+        "result": "matched37162e1d9af03e173685a0145f60b35ccd97b9c5/ca1032c4bfa5d4bef588dda9072f70eebe196d82"
+      },
+      {
+        "name": "OpenSSL independent synthetic base64 decoding",
+        "result": "matched1/2/3/100/65536 bytes; not certificate validation"
       }
     ],
     "source_freshness": {
-      "kind": "offline synthetic; no live data or measurements",
+      "kind": "offline synthetic local inputs; no source-data measurements",
       "measurement_time": null,
-      "source_review": "no new upstream technical claims"
+      "source_review": "2026-12-18UTC RFC7468/RFC4648/Python3.12 base64, README ledger"
     },
     "publication": {
       "status": "published_verified",
-      "runtime": "prior fresh deployed report inspected, not newly executed",
-      "prior_runtime": {
-        "run": 50301369830,
-        "checked_at": "2026-12-18T13:06:09.398926+00:00",
-        "status": "checked_no_change"
-      }
+      "runtime": "fresh deployed verification pending; do not refresh prior execution timestamps",
+      "source_commit": "4f2648f8eef22f720cdabd05bcecdaec10aff09a",
+      "test_commit": "d0637e6936924a8d3d12b5b37b410f7711797661",
+      "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322300029"
     },
     "attempts": {
-      "implementation": 0,
+      "implementation": 1,
       "product_repairs": 0,
       "publication_corrections": 0
     },
-    "next_task": "Add an offline bounded PEM certificate-envelope inventory to Scepscrap: read local bytes only, validate matching CERTIFICATE delimiters and strict base64 framing, record block indices/decoded lengths and reject malformed/truncated/oversized inputs. Verify RFC7468 primary framing guidance first; preserve link-inventory CLI. Synthetic fixtures and actual CLI must distinguish envelope parsing from ASN.1/X.509/signature/trust validation; no fetching, enrollment or equipment access.",
+    "next_task": "Extend infrastructure-toolkit/cooling_flow_uncertainty.py standard mode with optional declared heat/delta-T correlation and independent density/cp assertion. Read primary metrology guidance, derive the negative cross term for the quotient, preserve prior independent/interval behavior, and test signed/perfect/near-perfect correlation, input conflicts, finite-range/underflow and actual CLI. No coverage, measurement validity or equipment authorization claim.",
     "unresolved_gaps": [
-      "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
-      "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
+      "Strict original envelope subset, not RFC parser conformance",
+      "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
     ]
   },
   "current_run_health": {
