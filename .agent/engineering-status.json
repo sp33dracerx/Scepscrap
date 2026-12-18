@@ -1,19 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T05:09:25.369Z",
+  "checked_at": "2026-12-18T06:21:39.043Z",
   "status": "checked_no_change",
-  "inspected_revision": "19e1e6d5510cc8212b924649bea2769287611e86",
+  "inspected_revision": "c82bb5c0a202ec0af81fe20d8350ce30221a737f",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "local product suite with actual CLI",
+      "name": "local synthetic product suite including actual CLI",
       "tests": 27,
       "result": "passed"
+    },
+    {
+      "name": "fresh owned head, instructions, open issues and latest Actions",
+      "result": "inspected; assigned open issues0; latest CI success"
+    },
+    {
+      "name": "existing deployed runtime report",
+      "result": "inspected at 2026-12-18T05:40:21.685259+00:00; prior execution, not a new run"
     }
   ],
   "source_freshness": {
-    "kind": "offline synthetic input checks; no live financial or engineering data refresh",
-    "primary_source": "prior ledger unchanged",
+    "kind": "offline synthetic checks; prior source ledger unchanged",
     "measurement_time": null
   },
   "evidence": {
@@ -164,15 +171,14 @@
     }
   },
   "publication": {
-    "status": "heartbeat_only",
-    "code_change": false,
-    "access": "authorized browser verified; known connector403 not assumed repaired; CLI unauthenticated"
+    "status": "engineering checkpoint only; no source changes",
+    "runtime": "existing fresh report inspected; no new dispatch"
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Rotate to excel-copy: audit Boolean literal cells under the opt-in worksheet policy using minimal synthetic fixtures. Demonstrate any ambiguous or coerced t=b values before implementing a bounded explicit 0/1 literal check from the captured snapshot. Preserve default behavior/source immutability/no-clobber, test unselected sheets and actual CLI; no formula evaluation or full OOXML claim.",
+  "next_task": "Harden water_balance.py CLI rejection privacy: preserve valid output and simulation semantics; replace raw exception/path details with a fixed diagnostic, add real-subprocess UTF-8/duplicate/schema/missing-path/byte-boundary regressions, and verify CLI0/2 plus full product/harness suites. Keep local water accounting separate from pump or valve actuation.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts."
@@ -198,52 +204,43 @@
   "current_run": {
     "checks": [
       {
-        "name": "local product suite with actual CLI",
+        "name": "local synthetic product suite including actual CLI",
         "tests": 27,
         "result": "passed"
+      },
+      {
+        "name": "fresh owned head, instructions, open issues and latest Actions",
+        "result": "inspected; assigned open issues0; latest CI success"
+      },
+      {
+        "name": "existing deployed runtime report",
+        "result": "inspected at 2026-12-18T05:40:21.685259+00:00; prior execution, not a new run"
       }
     ],
     "source_freshness": {
-      "kind": "offline synthetic input checks; no live financial or engineering data refresh",
-      "primary_source": "prior ledger unchanged",
+      "kind": "offline synthetic checks; prior source ledger unchanged",
       "measurement_time": null
     },
     "publication": {
-      "status": "heartbeat_only",
-      "code_change": false,
-      "access": "authorized browser verified; known connector403 not assumed repaired; CLI unauthenticated"
+      "status": "engineering checkpoint only; no source changes",
+      "runtime": "existing fresh report inspected; no new dispatch"
     },
     "attempts": {
-      "implementation": 0,
-      "failed_repairs": 0
+      "checks": 1,
+      "repairs": 0
     },
+    "next_task": "Harden water_balance.py CLI rejection privacy: preserve valid output and simulation semantics; replace raw exception/path details with a fixed diagnostic, add real-subprocess UTF-8/duplicate/schema/missing-path/byte-boundary regressions, and verify CLI0/2 plus full product/harness suites. Keep local water accounting separate from pump or valve actuation.",
     "unresolved_gaps": [
       "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
       "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
-    ],
-    "next_task": "Rotate to excel-copy: audit Boolean literal cells under the opt-in worksheet policy using minimal synthetic fixtures. Demonstrate any ambiguous or coerced t=b values before implementing a bounded explicit 0/1 literal check from the captured snapshot. Preserve default behavior/source immutability/no-clobber, test unselected sheets and actual CLI; no formula evaluation or full OOXML claim.",
-    "deployed": {
-      "run": 50223584498,
-      "commit": "d3cbf6fbd4a05c457a3ceda4688ba0e0cbccfaab",
-      "blob": "8b8a6467836bde239e6d6646a7aede7b9538388d",
-      "checked_at": "2026-12-18T04:18:08.490207+00:00",
-      "tests": 27,
-      "status": "checked_no_change",
-      "run_url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50223584498",
-      "publication_url": "https://github.com/sp33dracerx/Scepscrap/commit/d3cbf6fbd4a05c457a3ceda4688ba0e0cbccfaab",
-      "product_exit_code": 0,
-      "harness_tests": 17,
-      "verification": "workflow success and VERIFIED_PUBLICATION log; exact-commit GET matched runtime bytes; fresh engineering domain",
-      "domain_data_refreshed": false,
-      "kind": "prior successful deployed report inspected this run, not newly executed"
-    }
+    ]
   },
   "current_run_health": {
-    "owned_non_archived": true,
-    "initial_latest_ci": "success",
+    "ownership": "owned and nonarchived",
     "assigned_open_issues": 0,
-    "local_product_tests": 27,
-    "shared_pin": "267e7a486c53603aa1c9cbd7271f7582d213281e",
+    "latest_ci": "success",
+    "local_tests": 27,
+    "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
     "other_owner_paths": "untouched"
   }
 }
