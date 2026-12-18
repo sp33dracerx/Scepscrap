@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T02:17:30.685Z",
+  "checked_at": "2026-12-18T02:19:58.914Z",
   "status": "checked_no_change",
   "inspected_revision": "67510a5dcb72a02dc14845171e2b17f689eb0645",
   "execution": "scheduled_engineering",
@@ -223,7 +223,18 @@
     ],
     "next_task": "Rotate to excel-copy: audit Boolean literal cells under the opt-in worksheet policy using minimal synthetic fixtures. Demonstrate any ambiguous or coerced t=b values before implementing a bounded explicit 0/1 literal check from the captured snapshot. Preserve default behavior/source immutability/no-clobber, test unselected sheets and actual CLI; no formula evaluation or full OOXML claim.",
     "deployed": {
-      "status": "awaiting fresh assigned runtime; prior executions not claimed as new"
+      "run": 50208316962,
+      "commit": "d7af073ead6f9e013cbd3329942580aeb05bf778",
+      "blob": "b760f8b95b2f5db276e5dadc64eb1dd955a57a35",
+      "checked_at": "2026-12-18T02:18:50.513075+00:00",
+      "tests": 27,
+      "status": "checked_no_change",
+      "run_url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50208316962",
+      "publication_url": "https://github.com/sp33dracerx/Scepscrap/commit/d7af073ead6f9e013cbd3329942580aeb05bf778",
+      "product_exit_code": 0,
+      "harness_tests": 17,
+      "verification": "workflow success and VERIFIED_PUBLICATION log; exact-commit GET matched runtime bytes; fresh engineering domain",
+      "domain_data_refreshed": false
     }
   },
   "current_run_health": {
@@ -233,6 +244,20 @@
     "owned_non_archived": true,
     "open_issues_returned": 0,
     "shared_pin": "267e7a486c53603aa1c9cbd7271f7582d213281e",
-    "other_owner_paths": "untouched"
+    "other_owner_paths": "untouched",
+    "deployed": {
+      "run": 50208316962,
+      "commit": "d7af073ead6f9e013cbd3329942580aeb05bf778",
+      "blob": "b760f8b95b2f5db276e5dadc64eb1dd955a57a35",
+      "checked_at": "2026-12-18T02:18:50.513075+00:00",
+      "tests": 27,
+      "status": "checked_no_change",
+      "run_url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50208316962",
+      "publication_url": "https://github.com/sp33dracerx/Scepscrap/commit/d7af073ead6f9e013cbd3329942580aeb05bf778",
+      "product_exit_code": 0,
+      "harness_tests": 17,
+      "verification": "workflow success and VERIFIED_PUBLICATION log; exact-commit GET matched runtime bytes; fresh engineering domain",
+      "domain_data_refreshed": false
+    }
   }
 }
