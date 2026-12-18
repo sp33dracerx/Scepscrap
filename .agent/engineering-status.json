@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T04:19:25.298Z",
+  "checked_at": "2026-12-18T05:09:25.369Z",
   "status": "checked_no_change",
-  "inspected_revision": "fbb6a0d786ced0cd67bbb5e493a5067b08a1e42b",
+  "inspected_revision": "19e1e6d5510cc8212b924649bea2769287611e86",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "local product suite including actual CLI",
+      "name": "local product suite with actual CLI",
       "tests": 27,
       "result": "passed"
     }
   ],
   "source_freshness": {
-    "kind": "offline synthetic fixtures; no live-data refresh",
+    "kind": "offline synthetic input checks; no live financial or engineering data refresh",
     "primary_source": "prior ledger unchanged",
     "measurement_time": null
   },
@@ -198,13 +198,13 @@
   "current_run": {
     "checks": [
       {
-        "name": "local product suite including actual CLI",
+        "name": "local product suite with actual CLI",
         "tests": 27,
         "result": "passed"
       }
     ],
     "source_freshness": {
-      "kind": "offline synthetic fixtures; no live-data refresh",
+      "kind": "offline synthetic input checks; no live financial or engineering data refresh",
       "primary_source": "prior ledger unchanged",
       "measurement_time": null
     },
@@ -234,7 +234,8 @@
       "product_exit_code": 0,
       "harness_tests": 17,
       "verification": "workflow success and VERIFIED_PUBLICATION log; exact-commit GET matched runtime bytes; fresh engineering domain",
-      "domain_data_refreshed": false
+      "domain_data_refreshed": false,
+      "kind": "prior successful deployed report inspected this run, not newly executed"
     }
   },
   "current_run_health": {
@@ -243,20 +244,6 @@
     "assigned_open_issues": 0,
     "local_product_tests": 27,
     "shared_pin": "267e7a486c53603aa1c9cbd7271f7582d213281e",
-    "other_owner_paths": "untouched",
-    "deployed": {
-      "run": 50223584498,
-      "commit": "d3cbf6fbd4a05c457a3ceda4688ba0e0cbccfaab",
-      "blob": "8b8a6467836bde239e6d6646a7aede7b9538388d",
-      "checked_at": "2026-12-18T04:18:08.490207+00:00",
-      "tests": 27,
-      "status": "checked_no_change",
-      "run_url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50223584498",
-      "publication_url": "https://github.com/sp33dracerx/Scepscrap/commit/d3cbf6fbd4a05c457a3ceda4688ba0e0cbccfaab",
-      "product_exit_code": 0,
-      "harness_tests": 17,
-      "verification": "workflow success and VERIFIED_PUBLICATION log; exact-commit GET matched runtime bytes; fresh engineering domain",
-      "domain_data_refreshed": false
-    }
+    "other_owner_paths": "untouched"
   }
 }
