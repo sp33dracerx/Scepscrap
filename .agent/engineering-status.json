@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T21:09:41.082Z",
+  "checked_at": "2026-12-18T22:15:49.377Z",
   "status": "checked_no_change",
-  "inspected_revision": "6c1ca4ee88ed92c40a6f1065d075d4212ed77c53",
-  "execution": "Engineering recovery run; fresh local checks distinct from timestamped GitHub Actions runtime",
+  "inspected_revision": "afb779a27cb861e270fd6dd7881b079d30f60919",
+  "execution": "Engineering run; offline local checks distinct from deployed GitHub Actions runtime",
   "checks": [
     {
       "name": "local product suite",
@@ -11,20 +11,20 @@
       "result": "passed"
     },
     {
-      "name": "owned heads/instructions/checkpoints/issues/latestCI",
-      "result": "assigned issues0; latestCI success; ERCOT/threat-intel paths untouched"
+      "name": "owned heads/instructions/checkpoints/issues/latest CI",
+      "result": "owner/nonarchived scope verified; assigned open issues0/latest CI success; ERCOT inspected read-only"
     },
     {
-      "name": "fresh deployed checks and exact-commit published bytes",
-      "result": "passed",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50388741192"
+      "name": "shared harness rejection suite",
+      "tests": 17,
+      "result": "passed; intentional nested failing fixture rejected"
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "No upstream measurements/data refresh. Prior primary implementation references retained; this run recovered documentation and verified repository state."
+    "description": "No upstream measurements/source-data refresh; fresh local behavior suite and repository health inspected."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -259,53 +259,43 @@
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Extend infrastructure-toolkit/cgminer_devs.py with opt-in per-device cumulative Accepted, Rejected and Hardware Errors counters after checking the official upstream API reference. Preserve default schema; use explicit unknown for missing fields, strict nonnegative integer validation and synthetic/API/CLI tests. No live discovery, rate inference, device writes or unverified vendor compatibility claim.",
+  "next_task": "Extend existing fleet_compare.py with opt-in hardware-error deltas and explicit missing-counter unknowns. Preserve default API/output and existing generation, counter-epoch and increasing-timestamp gates; test resets/decreases/missing fields and actual CLI. No implicit DEVS identity binding, rates or live polling.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts.",
     "Canonical envelope/base64 syntax cannot establish certificate content or trust; disclose the stricter parsing subset.",
-    "Local product verification and timestamped deployed evidence remain separate."
+    "Local product verification and timestamped deployed evidence remain separate.",
+    "Passing fixture inventory checks do not establish certificate trust or a live integration."
   ],
   "task_graph": {
     "completed": [
-      "fresh heads/instructions/durable checkpoint",
-      "fresh local checks",
-      "public code/test bytes unchanged",
-      "three owner heartbeats published",
-      "fresh deployed product/harness and exact-commit runtime receipt"
+      "fresh owned head/instructions/checkpoints/issues/latest CI",
+      "fresh local product checks",
+      "prior deployed receipt retained with original time"
     ],
     "pending": [],
-    "next": "Extend infrastructure-toolkit/cgminer_devs.py with opt-in per-device cumulative Accepted, Rejected and Hardware Errors counters after checking the official upstream API reference. Preserve default schema; use explicit unknown for missing fields, strict nonnegative integer validation and synthetic/API/CLI tests. No live discovery, rate inference, device writes or unverified vendor compatibility claim."
+    "next": "Extend existing fleet_compare.py with opt-in hardware-error deltas and explicit missing-counter unknowns. Preserve default API/output and existing generation, counter-epoch and increasing-timestamp gates; test resets/decreases/missing fields and actual CLI. No implicit DEVS identity binding, rates or live polling."
   },
   "attempts": {
     "implementation": 0,
-    "publication_recovery": 0,
-    "denied_connector_retries": 0
+    "connector_write_probe": 0,
+    "connector_result": "403 Resource not accessible by integration; no retry loop",
+    "browser_publication": 1
   },
   "current_run": {
     "product_tests": 39,
+    "harness_tests": 17,
     "result": "passed",
     "scope": "owner health and continuation",
     "product_code_changes": 0,
     "equipment_authorization": "none"
   },
   "current_run_health": {
+    "inspected_revision": "afb779a27cb861e270fd6dd7881b079d30f60919",
     "assigned_issues": 0,
-    "latest_ci": "success",
-    "other_owners": "untouched",
-    "runtime": {
-      "run": 50388741192,
-      "publication_commit": "6c1ca4ee88ed92c40a6f1065d075d4212ed77c53",
-      "runtime_blob": "38eab5639dfb8cf862bbf90aaba762fbd81fcb30",
-      "checked_at": "2026-12-18T21:08:37.616970+00:00",
-      "status": "checked_no_change",
-      "product_tests": 39,
-      "harness_tests": 17,
-      "result": "success",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50388741192",
-      "engineering_fresh": true,
-      "engineering_age_seconds": 61.38997,
-      "exact_commit_bytes_verified": true
-    }
+    "recent_ci": "success",
+    "ownership": "authenticated-user-owned nonarchived",
+    "other_owner_paths": "untouched",
+    "runtime": "prior timestamped receipt retained; not relabeled as this engineering run"
   }
 }
