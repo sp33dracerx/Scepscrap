@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T08:13:28.087Z",
+  "checked_at": "2026-12-18T09:15:44.763Z",
   "status": "checked_no_change",
-  "inspected_revision": "5be3cc15961dab2e1bf0884084a2492ea388860d",
+  "inspected_revision": "f1dd6fed3eac31f9b7f6570353a07ac7358f39e4",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -11,13 +11,12 @@
       "result": "passed"
     },
     {
-      "name": "fresh owned head/instructions/open issues/latestCI",
-      "result": "inspected; assigned issues0; latestCI success"
+      "name": "fresh owned head/instructions/issues/latestCI",
+      "result": "inspected; assigned open issues0; latestCI success"
     },
     {
-      "name": "fresh deployed product/harness and runtime publication",
-      "result": "passed; receipt verified",
-      "run": 50254493705
+      "name": "existing deployed runtime report",
+      "result": "fresh prior execution at 2026-12-18T08:11:48.761774+00:00 inspected; no new dispatch"
     }
   ],
   "source_freshness": {
@@ -188,13 +187,13 @@
   },
   "publication": {
     "status": "engineering checkpoint only; no source changes",
-    "runtime": "fresh deployed run passed and receipt verified"
+    "runtime": "prior fresh report inspected; no new execution"
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Implement an offline three-phase voltage-imbalance calculator from three declared line-to-line RMS voltages: percent maximum absolute deviation from their average, explicit units and strict finite validation. Verify the definition against official primary motor guidance before implementation, add analytical and actual CLI tests, distinguish this metric from negative-sequence unbalance, and make no motor/relay setting or code-compliance recommendation.",
+  "next_task": "Implement an offline motor shaft-torque calculator from declared shaft_kW and positive rpm using T=P/omega with explicit SI conversion. Verify against an official primary motor reference before implementation, add analytical/scaling/strict-input/actual-CLI tests, and distinguish shaft output from electrical input, starting torque and equipment suitability. No motor or drive controls.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts."
@@ -225,13 +224,12 @@
         "result": "passed"
       },
       {
-        "name": "fresh owned head/instructions/open issues/latestCI",
-        "result": "inspected; assigned issues0; latestCI success"
+        "name": "fresh owned head/instructions/issues/latestCI",
+        "result": "inspected; assigned open issues0; latestCI success"
       },
       {
-        "name": "fresh deployed product/harness and runtime publication",
-        "result": "passed; receipt verified",
-        "run": 50254493705
+        "name": "existing deployed runtime report",
+        "result": "fresh prior execution at 2026-12-18T08:11:48.761774+00:00 inspected; no new dispatch"
       }
     ],
     "source_freshness": {
@@ -240,32 +238,17 @@
     },
     "publication": {
       "status": "engineering checkpoint only; no source changes",
-      "runtime": "fresh deployed run passed and receipt verified"
+      "runtime": "prior fresh report inspected; no new execution"
     },
     "attempts": {
       "checks": 1,
       "repairs": 0
     },
-    "next_task": "Implement an offline three-phase voltage-imbalance calculator from three declared line-to-line RMS voltages: percent maximum absolute deviation from their average, explicit units and strict finite validation. Verify the definition against official primary motor guidance before implementation, add analytical and actual CLI tests, distinguish this metric from negative-sequence unbalance, and make no motor/relay setting or code-compliance recommendation.",
+    "next_task": "Implement an offline motor shaft-torque calculator from declared shaft_kW and positive rpm using T=P/omega with explicit SI conversion. Verify against an official primary motor reference before implementation, add analytical/scaling/strict-input/actual-CLI tests, and distinguish shaft output from electrical input, starting torque and equipment suitability. No motor or drive controls.",
     "unresolved_gaps": [
       "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
       "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
-    ],
-    "deployed": {
-      "execution": "github_actions",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50254493705",
-      "result": "success",
-      "harness_tests": 17,
-      "product_tests": 27,
-      "product_exit_code": 0,
-      "checked_at": "2026-12-18T08:11:48.761774+00:00",
-      "publication_receipt": "https://github.com/sp33dracerx/Scepscrap/commit/e684e1e15afe2f4ba1c24f5b70f039c3e6691c99",
-      "runtime_blob": "e926fd7a75e3315c45f714e2406a195fe62548ee",
-      "receipt_bytes_verified": true,
-      "engineering_fresh": true,
-      "overall_status": "checked_no_change",
-      "remaining_gap": null
-    }
+    ]
   },
   "current_run_health": {
     "ownership": "owned and nonarchived",
