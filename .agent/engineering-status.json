@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T19:08:40.383Z",
+  "checked_at": "2026-12-18T21:07:36.227Z",
   "status": "checked_no_change",
-  "inspected_revision": "f502f56895819bfa9faab9b7525b74bcdeec7e3d",
-  "execution": "Engineering recovery run; fresh local checks separate from timestamped deployed runtime",
+  "inspected_revision": "db59d169972414146216edc501c1c4be0052fdc3",
+  "execution": "Engineering recovery run; fresh local checks distinct from timestamped GitHub Actions runtime",
   "checks": [
     {
       "name": "local product suite",
@@ -11,15 +11,15 @@
       "result": "passed"
     },
     {
-      "name": "five owned heads/instructions/issues/latestCI",
-      "result": "owned/nonarchived; assigned issues0; latestCI success; other-owner paths untouched"
+      "name": "owned heads/instructions/checkpoints/issues/latestCI",
+      "result": "assigned issues0; latestCI success; ERCOT/threat-intel paths untouched"
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "No live measurements or upstream data refresh. Previously verified primary implementation references retained; this run recovered the patch and fresh repository state."
+    "description": "No upstream measurements/data refresh. Prior primary implementation references retained; this run recovered documentation and verified repository state."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -248,13 +248,13 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50346233960",
     "source_blob": "5d31c9e08d9903a9d2cfcb26be7d5a6c001f79b2",
     "test_blob": "8da3fedf310fe4dcec336cb1ab2b592e2c2370ed",
-    "runtime_followup": "prior deployed receipt retains original execution time; report inspected fresh"
+    "runtime_followup": "pending fresh deployed receipt; old receipt retains original execution timestamp"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Audit numeric underflow-to-zero in excel-copy strict-sheet-references with synthetic XLSX values such as1e-9999. Distinguish exact decimal zero from nonzero values rounded to zero; define a bounded rejection policy with zero/negative-zero/exponent/chunk/CLI and no-clobber tests if loss is demonstrated. No arbitrary precision or OOXML conformance claim.",
+  "next_task": "Extend infrastructure-toolkit/cgminer_devs.py with opt-in per-device cumulative Accepted, Rejected and Hardware Errors counters after checking the official upstream API reference. Preserve default schema; use explicit unknown for missing fields, strict nonnegative integer validation and synthetic/API/CLI tests. No live discovery, rate inference, device writes or unverified vendor compatibility claim.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts.",
@@ -263,12 +263,14 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh heads/instructions/checkpoints/issues/CI",
-      "recovered archive hash/manifest",
-      "fresh local checks"
+      "fresh heads/instructions/durable checkpoint",
+      "fresh local checks",
+      "public code/test bytes unchanged"
     ],
-    "pending": [],
-    "next": "Audit numeric underflow-to-zero in excel-copy strict-sheet-references with synthetic XLSX values such as1e-9999. Distinguish exact decimal zero from nonzero values rounded to zero; define a bounded rejection policy with zero/negative-zero/exponent/chunk/CLI and no-clobber tests if loss is demonstrated. No arbitrary precision or OOXML conformance claim."
+    "pending": [
+      "fresh deployed checks and exact-commit receipt"
+    ],
+    "next": "Extend infrastructure-toolkit/cgminer_devs.py with opt-in per-device cumulative Accepted, Rejected and Hardware Errors counters after checking the official upstream API reference. Preserve default schema; use explicit unknown for missing fields, strict nonnegative integer validation and synthetic/API/CLI tests. No live discovery, rate inference, device writes or unverified vendor compatibility claim."
   },
   "attempts": {
     "implementation": 0,
@@ -278,27 +280,14 @@
   "current_run": {
     "product_tests": 39,
     "result": "passed",
-    "feature": "owner health checkpoint",
-    "prior_failures": [],
+    "scope": "owner health and continuation",
+    "product_code_changes": 0,
     "equipment_authorization": "none"
   },
   "current_run_health": {
     "assigned_issues": 0,
     "latest_ci": "success",
     "other_owners": "untouched",
-    "prior_runtime": {
-      "run": 50347032645,
-      "publication_commit": "e90f849f08fcd7eb64d3f6c05b17cffdf58d77a0",
-      "runtime_blob": "5a95812030eb8ee08dc6bccc7dcaddefd4de836e",
-      "checked_at": "2026-12-18T17:14:40.245405+00:00",
-      "status": "checked_no_change",
-      "product_tests": 39,
-      "harness_tests": 17,
-      "result": "success",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50347032645",
-      "engineering_fresh": true,
-      "engineering_age_seconds": 130.620405,
-      "exact_commit_bytes_verified": true
-    }
+    "runtime": "stale execution requires refresh; original evidence retained"
   }
 }
