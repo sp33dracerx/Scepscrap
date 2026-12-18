@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T02:19:58.914Z",
+  "checked_at": "2026-12-18T03:11:01.298Z",
   "status": "checked_no_change",
-  "inspected_revision": "67510a5dcb72a02dc14845171e2b17f689eb0645",
+  "inspected_revision": "7f75a7b8cf498b63c11112ff3f00ee6e0ff5d507",
   "execution": "scheduled_engineering",
   "checks": [
     {
-      "name": "actual local product suite with CLI checks",
+      "name": "local product suite including actual CLI",
       "tests": 27,
       "result": "passed"
     }
   ],
   "source_freshness": {
-    "kind": "offline synthetic fixtures; no live data refresh",
-    "primary_source": "unchanged prior technical ledger",
+    "kind": "offline synthetic fixtures; no live-data refresh",
+    "primary_source": "prior technical ledger unchanged",
     "measurement_time": null
   },
   "evidence": {
@@ -166,7 +166,7 @@
   "publication": {
     "status": "heartbeat_only",
     "code_change": false,
-    "capability_commit": null
+    "access": "authorized browser verified; known connector403 not assumed repaired; CLI unauthenticated"
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -198,24 +198,25 @@
   "current_run": {
     "checks": [
       {
-        "name": "actual local product suite with CLI checks",
+        "name": "local product suite including actual CLI",
         "tests": 27,
         "result": "passed"
       }
     ],
     "source_freshness": {
-      "kind": "offline synthetic fixtures; no live data refresh",
-      "primary_source": "unchanged prior technical ledger",
+      "kind": "offline synthetic fixtures; no live-data refresh",
+      "primary_source": "prior technical ledger unchanged",
       "measurement_time": null
     },
     "publication": {
       "status": "heartbeat_only",
       "code_change": false,
-      "capability_commit": null
+      "access": "authorized browser verified; known connector403 not assumed repaired; CLI unauthenticated"
     },
     "attempts": {
       "implementation": 0,
-      "repairs": 0
+      "failed_repairs": 0,
+      "review_addition": "none"
     },
     "unresolved_gaps": [
       "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
@@ -234,30 +235,16 @@
       "product_exit_code": 0,
       "harness_tests": 17,
       "verification": "workflow success and VERIFIED_PUBLICATION log; exact-commit GET matched runtime bytes; fresh engineering domain",
-      "domain_data_refreshed": false
+      "domain_data_refreshed": false,
+      "kind": "prior successful runtime inspected this run, not newly executed"
     }
   },
   "current_run_health": {
-    "product_tests": 27,
-    "local_checks": "passed",
-    "latest_inspected_ci": "success",
     "owned_non_archived": true,
-    "open_issues_returned": 0,
+    "initial_latest_ci": "success",
+    "assigned_open_issues": 0,
+    "local_product_tests": 27,
     "shared_pin": "267e7a486c53603aa1c9cbd7271f7582d213281e",
-    "other_owner_paths": "untouched",
-    "deployed": {
-      "run": 50208316962,
-      "commit": "d7af073ead6f9e013cbd3329942580aeb05bf778",
-      "blob": "b760f8b95b2f5db276e5dadc64eb1dd955a57a35",
-      "checked_at": "2026-12-18T02:18:50.513075+00:00",
-      "tests": 27,
-      "status": "checked_no_change",
-      "run_url": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50208316962",
-      "publication_url": "https://github.com/sp33dracerx/Scepscrap/commit/d7af073ead6f9e013cbd3329942580aeb05bf778",
-      "product_exit_code": 0,
-      "harness_tests": 17,
-      "verification": "workflow success and VERIFIED_PUBLICATION log; exact-commit GET matched runtime bytes; fresh engineering domain",
-      "domain_data_refreshed": false
-    }
+    "other_owner_paths": "untouched"
   }
 }
