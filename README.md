@@ -130,3 +130,16 @@ This reports anchors_seen 3, rejected_anchors 2, missing_href 1, outside_origin 
 Five new synthetic/actual CLI0/2 methods cover mixed partitions, compound-failure precedence, fixed zero keys, isolated calls, anchor permutations and immutable input bytes. All18 product methods pass. An additional500 seeded mixed-HTML comparisons against the prior source preserved every preexisting output field. This is bounded regression evidence, not proof for all malformed HTML. No network fetch, certificate inspection/trust, enrollment, dependency, license or workflow/shared-harness pin changes. Original MIT implementation and fixtures. This local counting change uses the existing parser contract and source ledger above; no new upstream source-data refresh is claimed.
 
 Changelog0.2.0: add deterministic rejection_reasons with fixed precedence and aggregate-count preservation.
+
+
+## Decoded-payload fingerprints (0.4.0)
+
+~~~sh
+python pem_envelopes.py example.pem --fingerprints
+~~~
+
+The optional --fingerprints flag adds a lowercase SHA-256 hex digest to each block and duplicate_groups containing digest-matching block indices. API: inventory(raw, fingerprints=True); the keyword must be a literal boolean. False preserves the prior output exactly, with neither new field. Groups include at least two blocks, in first-occurrence order; indices remain one-based input order. No blocks are removed. Hashes cover decoded bytes, not delimiters, base64 text, newline style or input file paths. LF and CRLF envelopes of equal payloads therefore match. Hash matching is a candidate duplicate signal, not proof against collisions. This does not parse ASN.1, validate X.509, authenticate identity or establish trust. Fingerprints can correlate otherwise private material; keep real input and reports local.
+
+Existing ASCII, wrapping, input/block/decoded-size limits and fixed invalid-input CLI errors remain. No network requests or new dependencies. Five new synthetic test methods exercise known digest, defaults/strict assertions, mixed newline duplicate groups, limits/malformed input and actual CLI0/2 with source immutability. Three OpenSSL SHA-256 reference calculations matched synthetic decoded payloads. No real certificates were published.
+
+Source ledger: Python3.12 hashlib documentation https://docs.python.org/3.12/library/hashlib.html read2026-12-18UTC for SHA-256 bytes input and hex output. Original grouping policy; no upstream code, examples or prose copied. Existing MIT project license and upstream rights retained; no new dependencies, API credentials, quotas or upstream measurement freshness. Existing framing references continue to apply. Changelog0.4.0: add opt-in decoded-byte SHA-256 and deterministic digest-match groups while preserving default schema and parser limits.
