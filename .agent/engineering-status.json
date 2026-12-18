@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T15:09:23.903Z",
-  "status": "changed_verified",
-  "inspected_revision": "e3e2ecafb7051f55f66c3264eb5ef31a14344d55",
-  "execution": "scheduled_engineering",
+  "checked_at": "2026-12-18T16:15:46.606Z",
+  "status": "checked_no_change",
+  "inspected_revision": "9283b0ba4456b8a00a8ca813d4f15a9098faea39",
+  "execution": "Engineering run; local checks executed. GitHub Actions runtime evidence is reported with its own original timestamp.",
   "checks": [
     {
       "name": "local product suite",
@@ -13,30 +13,13 @@
     {
       "name": "owned heads instructions issues latestCI",
       "result": "owned/nonarchived; assigned issues0; latestCI success"
-    },
-    {
-      "name": "hostedCI50322300029 discovered count",
-      "tests": 34,
-      "result": "passed"
-    },
-    {
-      "name": "public source/test bytes",
-      "result": "matched37162e1d9af03e173685a0145f60b35ccd97b9c5/ca1032c4bfa5d4bef588dda9072f70eebe196d82"
-    },
-    {
-      "name": "OpenSSL independent synthetic base64 decoding",
-      "result": "matched1/2/3/100/65536 bytes; not certificate validation"
-    },
-    {
-      "name": "deployed product/harness and exact-commit runtime receipt",
-      "result": "passed",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322856737"
     }
   ],
   "source_freshness": {
-    "kind": "offline synthetic local inputs; no source-data measurements",
     "measurement_time": null,
-    "source_review": "2026-12-18UTC RFC7468/RFC4648/Python3.12 base64, README ledger"
+    "publication_time": null,
+    "fetch_time": "2026-12-18T16:15:46.606Z",
+    "description": "Repository state inspected and local synthetic product suite executed; no upstream measurements or new domain feature."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -267,98 +250,48 @@
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Extend infrastructure-toolkit/cooling_flow_uncertainty.py standard mode with optional declared heat/delta-T correlation and independent density/cp assertion. Read primary metrology guidance, derive the negative cross term for the quotient, preserve prior independent/interval behavior, and test signed/perfect/near-perfect correlation, input conflicts, finite-range/underflow and actual CLI. No coverage, measurement validity or equipment authorization claim.",
+  "next_task": "Extend Scepscrap/pem_envelopes.py with opt-in SHA-256 fingerprints of decoded envelope bytes and duplicate groups. Preserve default schema and existing size/wrapping limits; test equal payloads with LF/CRLF, unequal payloads, multiple blocks, opt-in conflicts and actual CLI. Use synthetic payloads only; no X.509, trust or identity-validation claim.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts.",
-    "Canonical envelope/base64 syntax cannot establish certificate content or trust; disclose the stricter parsing subset."
+    "Canonical envelope/base64 syntax cannot establish certificate content or trust; disclose the stricter parsing subset.",
+    "Local product verification and timestamped deployed evidence remain separate."
   ],
   "task_graph": {
     "completed": [
-      "fresh five heads/instructions/state/issues/CI/runtime",
-      "local product suites",
-      "primary framing guidance/public bytes/hosted34 where changed",
-      "fresh deployed checks and exact-commit runtime receipt"
+      "fresh heads/instructions/checkpoints/issues/CI/runtime inspected",
+      "local product checks"
     ],
     "pending": [],
-    "next": "Extend infrastructure-toolkit/cooling_flow_uncertainty.py standard mode with optional declared heat/delta-T correlation and independent density/cp assertion. Read primary metrology guidance, derive the negative cross term for the quotient, preserve prior independent/interval behavior, and test signed/perfect/near-perfect correlation, input conflicts, finite-range/underflow and actual CLI. No coverage, measurement validity or equipment authorization claim."
+    "next": "Extend Scepscrap/pem_envelopes.py with opt-in SHA-256 fingerprints of decoded envelope bytes and duplicate groups. Preserve default schema and existing size/wrapping limits; test equal payloads with LF/CRLF, unequal payloads, multiple blocks, opt-in conflicts and actual CLI. Use synthetic payloads only; no X.509, trust or identity-validation claim."
   },
   "attempts": {
-    "implementation": 1,
-    "product_repairs": 0,
-    "publication_corrections": 0
+    "implementation": 0,
+    "repair": 0,
+    "denied_connector_retries": 0
   },
   "current_run": {
-    "checks": [
-      {
-        "name": "local product suite",
-        "tests": 34,
-        "result": "passed"
-      },
-      {
-        "name": "owned heads instructions issues latestCI",
-        "result": "owned/nonarchived; assigned issues0; latestCI success"
-      },
-      {
-        "name": "hostedCI50322300029 discovered count",
-        "tests": 34,
-        "result": "passed"
-      },
-      {
-        "name": "public source/test bytes",
-        "result": "matched37162e1d9af03e173685a0145f60b35ccd97b9c5/ca1032c4bfa5d4bef588dda9072f70eebe196d82"
-      },
-      {
-        "name": "OpenSSL independent synthetic base64 decoding",
-        "result": "matched1/2/3/100/65536 bytes; not certificate validation"
-      },
-      {
-        "name": "deployed product/harness and exact-commit runtime receipt",
-        "result": "passed",
-        "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322856737"
-      }
-    ],
-    "source_freshness": {
-      "kind": "offline synthetic local inputs; no source-data measurements",
-      "measurement_time": null,
-      "source_review": "2026-12-18UTC RFC7468/RFC4648/Python3.12 base64, README ledger"
-    },
-    "publication": {
-      "status": "published_verified",
-      "runtime": {
-        "run": 50322856737,
-        "publication_commit": "8887bd8bd44dcf1fa5757cd560ef9576481c964d",
-        "runtime_blob": "8d11c4c8f34a8e0315c72dd902dc8a183a3486cd",
-        "checked_at": "2026-12-18T15:07:53.724858+00:00",
-        "status": "checked_no_change",
-        "product_tests": 34,
-        "harness_tests": 17,
-        "result": "success",
-        "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322856737",
-        "engineering_fresh": true,
-        "exact_commit_bytes_verified": true
-      },
-      "source_commit": "4f2648f8eef22f720cdabd05bcecdaec10aff09a",
-      "test_commit": "d0637e6936924a8d3d12b5b37b410f7711797661",
-      "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322300029"
-    },
-    "attempts": {
-      "implementation": 1,
-      "product_repairs": 0,
-      "publication_corrections": 0
-    },
-    "next_task": "Extend infrastructure-toolkit/cooling_flow_uncertainty.py standard mode with optional declared heat/delta-T correlation and independent density/cp assertion. Read primary metrology guidance, derive the negative cross term for the quotient, preserve prior independent/interval behavior, and test signed/perfect/near-perfect correlation, input conflicts, finite-range/underflow and actual CLI. No coverage, measurement validity or equipment authorization claim.",
-    "unresolved_gaps": [
-      "Strict original envelope subset, not RFC parser conformance",
-      "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
-    ]
+    "local_product_tests": 34,
+    "result": "passed",
+    "publication": "engineering checkpoint only",
+    "runtime": "prior receipt retained with original execution timestamp"
   },
   "current_run_health": {
-    "ownership": "owned and nonarchived",
-    "assigned_open_issues": 0,
+    "assigned_issues": 0,
     "latest_ci": "success",
-    "local_tests": 27,
-    "pinned_harness_revision": "267e7a486c53603aa1c9cbd7271f7582d213281e",
-    "other_owner_paths": "untouched"
+    "other_owners": "untouched",
+    "runtime": {
+      "run": 50322856737,
+      "publication_commit": "8887bd8bd44dcf1fa5757cd560ef9576481c964d",
+      "runtime_blob": "8d11c4c8f34a8e0315c72dd902dc8a183a3486cd",
+      "checked_at": "2026-12-18T15:07:53.724858+00:00",
+      "status": "checked_no_change",
+      "product_tests": 34,
+      "harness_tests": 17,
+      "result": "success",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322856737",
+      "engineering_fresh": true,
+      "exact_commit_bytes_verified": true
+    }
   }
 }
