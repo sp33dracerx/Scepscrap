@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T12:19:02.473Z",
+  "checked_at": "2026-12-18T13:16:33.293Z",
   "status": "checked_no_change",
-  "inspected_revision": "37c94db250a31b066ab33958e96bfd364522c980",
+  "inspected_revision": "f2d1be4c0c7329d883dfd83691730758853065a2",
   "execution": "scheduled_engineering",
   "checks": [
     {
@@ -11,19 +11,14 @@
       "result": "passed"
     },
     {
-      "name": "owned head instructions issues latest CI",
-      "result": "inspected; assigned open issues0, latestCI success"
-    },
-    {
-      "name": "deployed product/harness and exact-commit runtime receipt",
-      "result": "passed",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50293531152"
+      "name": "owned head instructions open issues latestCI",
+      "result": "owned/nonarchived; assigned issues0; inspected latestCI success"
     }
   ],
   "source_freshness": {
-    "kind": "offline synthetic inputs; no field measurements or live adapters",
+    "kind": "offline synthetic; no live measurements/adapters",
     "measurement_time": null,
-    "source_review": "no new upstream claims"
+    "review": "no new upstream technical claims"
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -202,43 +197,36 @@
   },
   "publication": {
     "status": "published_verified",
-    "runtime": {
-      "run": 50293531152,
-      "publication_commit": "b0f6e9c287fa61ca74b30489d265e37275e89fb0",
-      "runtime_blob": "381883acd9a04865e51b64b91b6230ec5c3e2dc6",
-      "checked_at": "2026-12-18T12:17:33.354968+00:00",
-      "status": "checked_no_change",
-      "product_tests": 27,
-      "harness_tests": 17,
-      "result": "success",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50293531152",
-      "engineering_fresh": true,
-      "exact_commit_bytes_verified": true
+    "runtime": "prior fresh deployed report inspected, not newly executed",
+    "prior_runtime": {
+      "run": 50301369830,
+      "checked_at": "2026-12-18T13:06:09.398926+00:00",
+      "status": "checked_no_change"
     }
   },
   "unresolved_gaps": [
     "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
     "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
   ],
-  "next_task": "Extend the offline pipe-loss tool with a bounded series-segment mode: one common declared flow, explicit per-segment internal diameter, length, Darcy factor and K referenced to that segment velocity; preserve per-segment losses and sum them without adding elevation head. Test different diameters, empty/duplicate/invalid segments, zero flow, sum overflow and actual CLI. No factor lookup, branching-network solver or equipment access.",
+  "next_task": "Extend cooling_uncertainty.py standard propagation with an optional explicit flow/delta-T correlation coefficient while retaining independent density/heat-capacity assumptions and existing independent-mode behavior. Verify primary metrology guidance first; enforce finite correlation in [-1,1], explicit semantics and nonnegative variance with documented rounding tolerance. Add analytical positive/negative/perfect-correlation, invalid-input and actual CLI regressions. No coverage probability or field measurement validity claim.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts."
   ],
   "task_graph": {
     "completed": [
-      "fresh state/instructions/owned heads/issues/CI",
-      "local product verification",
-      "public code/tests/CI where changed",
-      "deployed passing checks and exact-commit runtime receipt"
+      "fresh owned heads/instructions/state/issues/CI",
+      "primary conservation/K basis where applicable",
+      "local product checks",
+      "public bytes and hosted discovery where changed"
     ],
     "pending": [],
-    "next": "Extend the offline pipe-loss tool with a bounded series-segment mode: one common declared flow, explicit per-segment internal diameter, length, Darcy factor and K referenced to that segment velocity; preserve per-segment losses and sum them without adding elevation head. Test different diameters, empty/duplicate/invalid segments, zero flow, sum overflow and actual CLI. No factor lookup, branching-network solver or equipment access."
+    "next": "Extend cooling_uncertainty.py standard propagation with an optional explicit flow/delta-T correlation coefficient while retaining independent density/heat-capacity assumptions and existing independent-mode behavior. Verify primary metrology guidance first; enforce finite correlation in [-1,1], explicit semantics and nonnegative variance with documented rounding tolerance. Add analytical positive/negative/perfect-correlation, invalid-input and actual CLI regressions. No coverage probability or field measurement validity claim."
   },
   "attempts": {
     "implementation": 0,
     "product_repairs": 0,
-    "verification_fixture_corrections": 0
+    "publication_path_correction": 0
   },
   "current_run": {
     "checks": [
@@ -248,42 +236,30 @@
         "result": "passed"
       },
       {
-        "name": "owned head instructions issues latest CI",
-        "result": "inspected; assigned open issues0, latestCI success"
-      },
-      {
-        "name": "deployed product/harness and exact-commit runtime receipt",
-        "result": "passed",
-        "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50293531152"
+        "name": "owned head instructions open issues latestCI",
+        "result": "owned/nonarchived; assigned issues0; inspected latestCI success"
       }
     ],
     "source_freshness": {
-      "kind": "offline synthetic inputs; no field measurements or live adapters",
+      "kind": "offline synthetic; no live measurements/adapters",
       "measurement_time": null,
-      "source_review": "no new upstream claims"
+      "review": "no new upstream technical claims"
     },
     "publication": {
       "status": "published_verified",
-      "runtime": {
-        "run": 50293531152,
-        "publication_commit": "b0f6e9c287fa61ca74b30489d265e37275e89fb0",
-        "runtime_blob": "381883acd9a04865e51b64b91b6230ec5c3e2dc6",
-        "checked_at": "2026-12-18T12:17:33.354968+00:00",
-        "status": "checked_no_change",
-        "product_tests": 27,
-        "harness_tests": 17,
-        "result": "success",
-        "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50293531152",
-        "engineering_fresh": true,
-        "exact_commit_bytes_verified": true
+      "runtime": "prior fresh deployed report inspected, not newly executed",
+      "prior_runtime": {
+        "run": 50301369830,
+        "checked_at": "2026-12-18T13:06:09.398926+00:00",
+        "status": "checked_no_change"
       }
     },
     "attempts": {
       "implementation": 0,
       "product_repairs": 0,
-      "verification_fixture_corrections": 0
+      "publication_path_correction": 0
     },
-    "next_task": "Extend the offline pipe-loss tool with a bounded series-segment mode: one common declared flow, explicit per-segment internal diameter, length, Darcy factor and K referenced to that segment velocity; preserve per-segment losses and sum them without adding elevation head. Test different diameters, empty/duplicate/invalid segments, zero flow, sum overflow and actual CLI. No factor lookup, branching-network solver or equipment access.",
+    "next_task": "Extend cooling_uncertainty.py standard propagation with an optional explicit flow/delta-T correlation coefficient while retaining independent density/heat-capacity assumptions and existing independent-mode behavior. Verify primary metrology guidance first; enforce finite correlation in [-1,1], explicit semantics and nonnegative variance with documented rounding tolerance. Add analytical positive/negative/perfect-correlation, invalid-input and actual CLI regressions. No coverage probability or field measurement validity claim.",
     "unresolved_gaps": [
       "Certificate contents, validity, trust and enrollment support remain outside this offline link tool.",
       "URL parsing remains a lexical supported subset, not browser/RFC/WHATWG conformance or safe-fetch authorization; content/trust/completeness and percent normalization remain unimplemented."
