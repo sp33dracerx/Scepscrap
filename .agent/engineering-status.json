@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T17:12:29.625Z",
+  "checked_at": "2026-12-18T17:15:18.810Z",
   "status": "changed_verified",
-  "inspected_revision": "1adee1f6d14e43963d03ef49ef821d509754030d",
+  "inspected_revision": "e90f849f08fcd7eb64d3f6c05b17cffdf58d77a0",
   "execution": "Engineering run; local tests executed separately from timestamped Actions runtime reports",
   "checks": [
     {
@@ -22,6 +22,11 @@
     {
       "name": "independent OpenSSL SHA-256 references",
       "result": "three synthetic decoded payloads matched"
+    },
+    {
+      "name": "deployed runtime and exact-commit published bytes",
+      "result": "passed",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50347032645"
     }
   ],
   "source_freshness": {
@@ -239,16 +244,17 @@
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "run": 50322856737,
-      "publication_commit": "8887bd8bd44dcf1fa5757cd560ef9576481c964d",
-      "runtime_blob": "8d11c4c8f34a8e0315c72dd902dc8a183a3486cd",
-      "checked_at": "2026-12-18T15:07:53.724858+00:00",
+      "run": 50347032645,
+      "publication_commit": "e90f849f08fcd7eb64d3f6c05b17cffdf58d77a0",
+      "runtime_blob": "5a95812030eb8ee08dc6bccc7dcaddefd4de836e",
+      "checked_at": "2026-12-18T17:14:40.245405+00:00",
       "status": "checked_no_change",
-      "product_tests": 34,
+      "product_tests": 39,
       "harness_tests": 17,
       "result": "success",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322856737",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50347032645",
       "engineering_fresh": true,
+      "engineering_age_seconds": 130.620405,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "4f2648f8eef22f720cdabd05bcecdaec10aff09a",
@@ -256,7 +262,7 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50346233960",
     "source_blob": "5d31c9e08d9903a9d2cfcb26be7d5a6c001f79b2",
     "test_blob": "8da3fedf310fe4dcec336cb1ab2b592e2c2370ed",
-    "runtime_followup": "pending fresh deployed runtime; prior receipt retained with original execution time"
+    "runtime_followup": "completed verified"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -275,11 +281,10 @@
       "local product checks",
       "primary reference/baseline/implementation",
       "independent digests",
-      "public bytes/hosted39"
+      "public bytes/hosted39",
+      "fresh deployed product/harness checks and exact-commit runtime receipt"
     ],
-    "pending": [
-      "fresh deployed runtime receipt"
-    ],
+    "pending": [],
     "next": "Audit excel-copy numeric-cell handling with synthetic XLSX fixtures for NaN, infinities and overflowing exponents. Establish whether parsing/export silently changes nonfinite values; add a bounded explicit rejection policy and regression tests if demonstrated, preserving valid finite numbers, source immutability and no-clobber output."
   },
   "attempts": {
@@ -302,16 +307,17 @@
     "latest_ci": "success",
     "other_owners": "untouched",
     "runtime": {
-      "run": 50322856737,
-      "publication_commit": "8887bd8bd44dcf1fa5757cd560ef9576481c964d",
-      "runtime_blob": "8d11c4c8f34a8e0315c72dd902dc8a183a3486cd",
-      "checked_at": "2026-12-18T15:07:53.724858+00:00",
+      "run": 50347032645,
+      "publication_commit": "e90f849f08fcd7eb64d3f6c05b17cffdf58d77a0",
+      "runtime_blob": "5a95812030eb8ee08dc6bccc7dcaddefd4de836e",
+      "checked_at": "2026-12-18T17:14:40.245405+00:00",
       "status": "checked_no_change",
-      "product_tests": 34,
+      "product_tests": 39,
       "harness_tests": 17,
       "result": "success",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322856737",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50347032645",
       "engineering_fresh": true,
+      "engineering_age_seconds": 130.620405,
       "exact_commit_bytes_verified": true
     }
   }
