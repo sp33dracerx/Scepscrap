@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T15:06:34.290Z",
+  "checked_at": "2026-12-18T15:09:23.903Z",
   "status": "changed_verified",
   "inspected_revision": "e3e2ecafb7051f55f66c3264eb5ef31a14344d55",
   "execution": "scheduled_engineering",
@@ -26,6 +26,11 @@
     {
       "name": "OpenSSL independent synthetic base64 decoding",
       "result": "matched1/2/3/100/65536 bytes; not certificate validation"
+    },
+    {
+      "name": "deployed product/harness and exact-commit runtime receipt",
+      "result": "passed",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322856737"
     }
   ],
   "source_freshness": {
@@ -210,12 +215,50 @@
     "pem_envelopes": {
       "source_blob": "37162e1d9af03e173685a0145f60b35ccd97b9c5",
       "test_blob": "ca1032c4bfa5d4bef588dda9072f70eebe196d82",
-      "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322300029"
+      "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322300029",
+      "deployed": {
+        "run": 50322856737,
+        "publication_commit": "8887bd8bd44dcf1fa5757cd560ef9576481c964d",
+        "runtime_blob": "8d11c4c8f34a8e0315c72dd902dc8a183a3486cd",
+        "checked_at": "2026-12-18T15:07:53.724858+00:00",
+        "status": "checked_no_change",
+        "product_tests": 34,
+        "harness_tests": 17,
+        "result": "success",
+        "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322856737",
+        "engineering_fresh": true,
+        "exact_commit_bytes_verified": true
+      }
+    },
+    "pem_run_runtime": {
+      "run": 50322856737,
+      "publication_commit": "8887bd8bd44dcf1fa5757cd560ef9576481c964d",
+      "runtime_blob": "8d11c4c8f34a8e0315c72dd902dc8a183a3486cd",
+      "checked_at": "2026-12-18T15:07:53.724858+00:00",
+      "status": "checked_no_change",
+      "product_tests": 34,
+      "harness_tests": 17,
+      "result": "success",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322856737",
+      "engineering_fresh": true,
+      "exact_commit_bytes_verified": true
     }
   },
   "publication": {
     "status": "published_verified",
-    "runtime": "fresh deployed verification pending; do not refresh prior execution timestamps",
+    "runtime": {
+      "run": 50322856737,
+      "publication_commit": "8887bd8bd44dcf1fa5757cd560ef9576481c964d",
+      "runtime_blob": "8d11c4c8f34a8e0315c72dd902dc8a183a3486cd",
+      "checked_at": "2026-12-18T15:07:53.724858+00:00",
+      "status": "checked_no_change",
+      "product_tests": 34,
+      "harness_tests": 17,
+      "result": "success",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322856737",
+      "engineering_fresh": true,
+      "exact_commit_bytes_verified": true
+    },
     "source_commit": "4f2648f8eef22f720cdabd05bcecdaec10aff09a",
     "test_commit": "d0637e6936924a8d3d12b5b37b410f7711797661",
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322300029"
@@ -234,11 +277,10 @@
     "completed": [
       "fresh five heads/instructions/state/issues/CI/runtime",
       "local product suites",
-      "primary framing guidance/public bytes/hosted34 where changed"
+      "primary framing guidance/public bytes/hosted34 where changed",
+      "fresh deployed checks and exact-commit runtime receipt"
     ],
-    "pending": [
-      "fresh deployed runtime receipt"
-    ],
+    "pending": [],
     "next": "Extend infrastructure-toolkit/cooling_flow_uncertainty.py standard mode with optional declared heat/delta-T correlation and independent density/cp assertion. Read primary metrology guidance, derive the negative cross term for the quotient, preserve prior independent/interval behavior, and test signed/perfect/near-perfect correlation, input conflicts, finite-range/underflow and actual CLI. No coverage, measurement validity or equipment authorization claim."
   },
   "attempts": {
@@ -269,6 +311,11 @@
       {
         "name": "OpenSSL independent synthetic base64 decoding",
         "result": "matched1/2/3/100/65536 bytes; not certificate validation"
+      },
+      {
+        "name": "deployed product/harness and exact-commit runtime receipt",
+        "result": "passed",
+        "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322856737"
       }
     ],
     "source_freshness": {
@@ -278,7 +325,19 @@
     },
     "publication": {
       "status": "published_verified",
-      "runtime": "fresh deployed verification pending; do not refresh prior execution timestamps",
+      "runtime": {
+        "run": 50322856737,
+        "publication_commit": "8887bd8bd44dcf1fa5757cd560ef9576481c964d",
+        "runtime_blob": "8d11c4c8f34a8e0315c72dd902dc8a183a3486cd",
+        "checked_at": "2026-12-18T15:07:53.724858+00:00",
+        "status": "checked_no_change",
+        "product_tests": 34,
+        "harness_tests": 17,
+        "result": "success",
+        "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322856737",
+        "engineering_fresh": true,
+        "exact_commit_bytes_verified": true
+      },
       "source_commit": "4f2648f8eef22f720cdabd05bcecdaec10aff09a",
       "test_commit": "d0637e6936924a8d3d12b5b37b410f7711797661",
       "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50322300029"
