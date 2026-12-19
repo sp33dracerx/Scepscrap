@@ -1,29 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T22:22:10.707Z",
+  "checked_at": "2026-12-19T23:09:38.679Z",
   "status": "checked_no_change",
-  "inspected_revision": "d1da1e621291014939088285727577adfa5bb102",
-  "execution": "Engineering inspection and local toolkit checks; deployed runtime execution tracked separately",
+  "inspected_revision": "37d8ce5a48b3467549d661da68ad0276de0f1d0c",
+  "execution": "Engineering inspection and local toolkit checks; GitHub Actions execution recorded separately with original times",
   "checks": [
     {
-      "name": "owned nonarchived head, instructions, checkpoint, open issues and latest CI",
-      "result": "inspected; assigned issues0 and latest CI success; ERCOT read-only"
+      "name": "owned nonarchived head/instructions/checkpoints/issues/latest CI",
+      "result": "assigned issues0; latest completed CI success; other-owner paths unchanged"
     },
     {
       "name": "source freshness",
-      "result": "no upstream measurements fetched; prior runtime age retained, fresh follow-up pending"
+      "result": "no upstream measurements or source-data refresh"
     },
     {
-      "name": "fresh deployed behavior and exact-commit runtime bytes",
-      "result": "passed 39 product and17 harness; engineering checkpoint fresh",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50547177175"
+      "name": "prior deployed runtime inspection",
+      "result": "existing successful behavior receipt retained with original checked_at; not rerun locally or relabeled"
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Local original bookkeeping extension and repository inspection; no new external technical or upstream-data freshness claim."
+    "description": "Original local interval policy and repository-state inspection; no new external claim or upstream-data freshness."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -256,7 +255,7 @@
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Add an optional positive-integer maximum elapsed microseconds bound to fleet_compare.py API/CLI. Preserve default behavior; test exact equality, excess interval, UTC parsing and invalid bounds. A permitted interval must not imply verified measurement freshness.",
+  "next_task": "Verify current official MISO day-ahead LMP CSV schema and access/redistribution terms, then implement a bounded offline validator with explicit timestamp, units, node/hour and duplicate checks plus synthetic CLI fixtures. No live-data compatibility claim until a permitted bounded upstream read is verified.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts.",
@@ -267,11 +266,10 @@
   "task_graph": {
     "completed": [
       "fresh owned head/instructions/checkpoints/issues/latest CI",
-      "three owner checkpoints published",
-      "fresh deployed product/harness and exact-commit publication verified"
+      "prior deployed report inspected with original timestamp"
     ],
     "pending": [],
-    "next": "Add an optional positive-integer maximum elapsed microseconds bound to fleet_compare.py API/CLI. Preserve default behavior; test exact equality, excess interval, UTC parsing and invalid bounds. A permitted interval must not imply verified measurement freshness."
+    "next": "Verify current official MISO day-ahead LMP CSV schema and access/redistribution terms, then implement a bounded offline validator with explicit timestamp, units, node/hour and duplicate checks plus synthetic CLI fixtures. No live-data compatibility claim until a permitted bounded upstream read is verified."
   },
   "attempts": {
     "implementation": 0,
@@ -282,24 +280,13 @@
     "scope": "owner health inspection",
     "local_product_tests": 0,
     "local_harness_tests": 0,
-    "result": "checks passed",
-    "live_equipment_access": false
+    "equipment_access": false,
+    "result": "checks passed"
   },
   "current_run_health": {
-    "inspected_revision": "d1da1e621291014939088285727577adfa5bb102",
-    "recent_ci": "success",
-    "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50547177175",
-      "publication_commit": "d1da1e621291014939088285727577adfa5bb102",
-      "runtime_blob": "ce9afd113a791f249112661b16d575af76b54ba6",
-      "checked_at": "2026-12-19T22:21:07.725468+00:00",
-      "product_tests": 39,
-      "harness_tests": 17,
-      "result": "success",
-      "status": "checked_no_change",
-      "engineering_fresh": true,
-      "exact_commit_bytes_verified": true
-    },
-    "other_owner_paths": "untouched"
+    "inspected_revision": "37d8ce5a48b3467549d661da68ad0276de0f1d0c",
+    "latest_completed_ci": "success",
+    "other_owner_paths": "untouched",
+    "runtime": "prior receipt retained with original execution time"
   }
 }
