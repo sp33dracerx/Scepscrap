@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T22:19:23.610Z",
+  "checked_at": "2026-12-19T22:22:10.707Z",
   "status": "checked_no_change",
-  "inspected_revision": "9801b8b2186336bb236f30d0bb4351a73fef20e4",
+  "inspected_revision": "d1da1e621291014939088285727577adfa5bb102",
   "execution": "Engineering inspection and local toolkit checks; deployed runtime execution tracked separately",
   "checks": [
     {
@@ -12,6 +12,11 @@
     {
       "name": "source freshness",
       "result": "no upstream measurements fetched; prior runtime age retained, fresh follow-up pending"
+    },
+    {
+      "name": "fresh deployed behavior and exact-commit runtime bytes",
+      "result": "passed 39 product and17 harness; engineering checkpoint fresh",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50547177175"
     }
   ],
   "source_freshness": {
@@ -229,17 +234,15 @@
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "run": 50388741192,
-      "publication_commit": "6c1ca4ee88ed92c40a6f1065d075d4212ed77c53",
-      "runtime_blob": "38eab5639dfb8cf862bbf90aaba762fbd81fcb30",
-      "checked_at": "2026-12-18T21:08:37.616970+00:00",
-      "status": "checked_no_change",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50547177175",
+      "publication_commit": "d1da1e621291014939088285727577adfa5bb102",
+      "runtime_blob": "ce9afd113a791f249112661b16d575af76b54ba6",
+      "checked_at": "2026-12-19T22:21:07.725468+00:00",
       "product_tests": 39,
       "harness_tests": 17,
       "result": "success",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50388741192",
+      "status": "checked_no_change",
       "engineering_fresh": true,
-      "engineering_age_seconds": 61.38997,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "4f2648f8eef22f720cdabd05bcecdaec10aff09a",
@@ -263,11 +266,11 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh owned head/instructions/checkpoints/issues/latest CI"
+      "fresh owned head/instructions/checkpoints/issues/latest CI",
+      "three owner checkpoints published",
+      "fresh deployed product/harness and exact-commit publication verified"
     ],
-    "pending": [
-      "fresh deployed behavior and runtime publication verification"
-    ],
+    "pending": [],
     "next": "Add an optional positive-integer maximum elapsed microseconds bound to fleet_compare.py API/CLI. Preserve default behavior; test exact equality, excess interval, UTC parsing and invalid bounds. A permitted interval must not imply verified measurement freshness."
   },
   "attempts": {
@@ -283,11 +286,20 @@
     "live_equipment_access": false
   },
   "current_run_health": {
-    "inspected_revision": "afb779a27cb861e270fd6dd7881b079d30f60919",
-    "assigned_issues": 0,
+    "inspected_revision": "d1da1e621291014939088285727577adfa5bb102",
     "recent_ci": "success",
-    "ownership": "authenticated-user-owned nonarchived",
-    "other_owner_paths": "untouched",
-    "runtime": "prior timestamped receipt retained; not relabeled as this engineering run"
+    "runtime": {
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50547177175",
+      "publication_commit": "d1da1e621291014939088285727577adfa5bb102",
+      "runtime_blob": "ce9afd113a791f249112661b16d575af76b54ba6",
+      "checked_at": "2026-12-19T22:21:07.725468+00:00",
+      "product_tests": 39,
+      "harness_tests": 17,
+      "result": "success",
+      "status": "checked_no_change",
+      "engineering_fresh": true,
+      "exact_commit_bytes_verified": true
+    },
+    "other_owner_paths": "untouched"
   }
 }
