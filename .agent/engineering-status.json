@@ -1,32 +1,24 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T13:20:54.197Z",
+  "checked_at": "2026-12-20T14:17:08.338Z",
   "status": "checked_no_change",
-  "inspected_revision": "3633903efff7633bb65143aa861f28b3069fa3fa",
-  "execution": "Engineering repository health inspection; deployed runtime evidence retains actual execution timestamps",
+  "inspected_revision": "038ec16de1e3794f606fe9ee9ec5ad2f37e18408",
+  "execution": "Engineering repository health inspection",
   "checks": [
     {
-      "name": "current repository health",
-      "result": "Owned nonarchived repository; instructions and durable state recovered; assigned open issues 0; latest completed CI successful"
+      "name": "current health",
+      "result": "Owned nonarchived; instructions and durable state read; assigned open issues0; latest completed CI success"
     },
     {
-      "name": "verification this run",
-      "result": "No local product tests rerun; latest completed CI and prior runtime report inspected at their original timestamps"
-    },
-    {
-      "name": "publication",
-      "result": "Fresh engineering checkpoint; deployed follow-up pending"
-    },
-    {
-      "name": "deployed verification",
-      "result": "47 product and 17 harness passed; runtime JSON fetched at exact publication commit; engineering checkpoint fresh"
+      "name": "actual checks",
+      "result": "Fresh repository head, CI and actual prior runtime checked_at inspected; no local product rerun this run"
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Offline repository health only; no live upstream measurements or domain-source refresh"
+    "description": "No live domain measurements or new external source claims. Existing thermal-storage primary ledger retained with its original review date; not reread this run."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
@@ -308,37 +300,33 @@
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Audit thermal_buffer.py energy-balance and runtime arithmetic using independent synthetic balances and extreme finite inputs. Reproduce a concrete defect before one bounded correction; retain explicit fluid/model assumptions and no equipment guarantees.",
+  "next_task": "Audit thermal_profile.py sampled depletion boundaries and elapsed-time accounting using independent synthetic energy integrals, including exact exhaustion and zero-duty intervals. Require a demonstrated defect before correction; retain offline and explicit model limits.",
   "lessons": [
-    "Keep existing product limitations and actual deployed timestamps distinct from current health inspection"
+    "Retain true runtime/source timestamps separately from current engineering inspection"
   ],
   "task_graph": {
     "completed": [
-      "fresh heads instructions CI and runtime-age inspection",
-      "deployed product/17 harness pass and exact publication-commit runtime report bytes verified"
+      "fresh heads instructions CI and runtime timestamp inspection"
     ],
-    "blocked": [],
     "pending": [],
-    "next": "Audit thermal_buffer.py energy-balance and runtime arithmetic using independent synthetic balances and extreme finite inputs. Reproduce a concrete defect before one bounded correction; retain explicit fluid/model assumptions and no equipment guarantees."
+    "blocked": [],
+    "next": "Audit thermal_profile.py sampled depletion boundaries and elapsed-time accounting using independent synthetic energy integrals, including exact exhaustion and zero-duty intervals. Require a demonstrated defect before correction; retain offline and explicit model limits."
   },
   "attempts": {
-    "implementation": 0,
-    "full_suite_followup": "not applicable",
-    "connector_write": "One capability probe returned 403; no repeated denied writes",
-    "publication": "Authorized browser publication; routine editor modal race recovered without duplicate commits"
+    "implementation": 1,
+    "connector_write": "one capability probe403; no retries",
+    "publication": "authorized browser fallback"
   },
   "current_run": {
-    "scope": "repository health and continuation",
+    "scope": "repository health",
     "local_product_tests": 0,
     "local_harness_tests": 0,
-    "independent_fetched_tests": 0,
-    "result": "Health inspected and deployed product/17 harness passed; exact publication-commit runtime report bytes verified",
+    "fetched_tests": 0,
+    "result": "current health inspected; existing runtime retains actual timestamp",
     "equipment_access": false
   },
   "current_run_health": {
-    "assigned_repository_health": "All three owned, nonarchived, no assigned open issues; latest completed CI passed",
-    "ercot_mcp_checkpoint": "2026-12-20T12:27:58.529222+00:00 partial; other owner; no edits",
-    "ercot_queue_checkpoint": "2026-12-16T07:31:43.925527+00:00 partial and stale; existing coordination issue1 remains open; no duplicate",
-    "other_owner_files_modified": false
+    "ercot": "Other owners; queue coordination issue1 remains open; no duplicate or domain edits",
+    "assigned_repositories": "All owned nonarchived, assigned issues0 and latest completed CI success"
   }
 }
