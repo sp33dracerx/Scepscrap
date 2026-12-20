@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T11:08:56.589Z",
+  "checked_at": "2026-12-20T12:10:25.308Z",
   "status": "checked_no_change",
-  "inspected_revision": "46fbd0b8cdb7f9012b82e217909936e23eff0ef3",
-  "execution": "Engineering repository health inspection; existing runtime execution times retained",
+  "inspected_revision": "f5fb51ca7f39ff7ced2a3dfb7e3e1714eda4a7ec",
+  "execution": "Engineering health inspection; prior runtime execution times retained",
   "checks": [
     {
-      "name": "fresh ownership instructions heads issues CI",
-      "result": "owned nonarchived; assigned open issues0; latest completed CI success; other-owner files untouched"
+      "name": "current repository health",
+      "result": "owned nonarchived; assigned issues0; latest completed CI success; instructions and handoff recovered"
     },
     {
-      "name": "current local checks",
-      "result": "product suite not rerun; no domain code changes"
+      "name": "local verification",
+      "result": "domain product suite not rerun; no domain code changes"
     },
     {
-      "name": "policy and provenance",
-      "result": "no new source-data or technical freshness claim"
+      "name": "source and applicability",
+      "result": "no upstream source-data refresh claimed"
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Local code/fixture and repository health only; no new external technical or upstream-data refresh"
+    "description": "Repository health only; no new source measurement/publication freshness"
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -306,7 +306,7 @@
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Audit cooling.py and cooling_flow_uncertainty.py using independently derived analytical energy/uncertainty cases and extreme finite-value inputs. Reproduce a concrete numerical or validation defect before one bounded correction; retain explicit units/uncertainty assumptions and no physical sizing or equipment-control claims.",
+  "next_task": "Audit the forward cooling_uncertainty.py correlated temperature-difference path for cancellation and underflow using independent high-precision sensitivity references. Reproduce any concrete defect before a bounded correction; preserve interval versus standard semantics, explicit correlation assumptions and no physical equipment/coverage guarantees.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts.",
@@ -318,11 +318,13 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh heads instructions completed CI and runtime-age inspection"
+      "fresh heads instructions CI and runtime-age inspection"
     ],
     "blocked": [],
-    "pending": [],
-    "next": "Audit cooling.py and cooling_flow_uncertainty.py using independently derived analytical energy/uncertainty cases and extreme finite-value inputs. Reproduce a concrete numerical or validation defect before one bounded correction; retain explicit units/uncertainty assumptions and no physical sizing or equipment-control claims."
+    "pending": [
+      "deployed runtime verification"
+    ],
+    "next": "Audit the forward cooling_uncertainty.py correlated temperature-difference path for cancellation and underflow using independent high-precision sensitivity references. Reproduce any concrete defect before a bounded correction; preserve interval versus standard semantics, explicit correlation assumptions and no physical equipment/coverage guarantees."
   },
   "attempts": {
     "implementation": 0,
@@ -338,16 +340,10 @@
     "equipment_access": false
   },
   "current_run_health": {
-    "inspected_revision": "46fbd0b8cdb7f9012b82e217909936e23eff0ef3",
+    "inspected_revision": "f5fb51ca7f39ff7ced2a3dfb7e3e1714eda4a7ec",
     "latest_completed_ci": "success",
-    "runtime_observed_checked_at": "2026-12-20T10:18:10.860438+00:00",
-    "runtime_note": "existing report observed with original execution time; no newly executed checks claimed",
-    "coordination": {
-      "issue": "https://github.com/sp33dracerx/ercot-queue-explorer/issues/1",
-      "state": "open; no duplicate",
-      "mcp_domain_checked_at": "2026-12-20T10:25:26.866101+00:00",
-      "queue_domain_checked_at": "2026-12-16T07:31:43.925527+00:00",
-      "queue_gap": "separate-owner stale domain checkpoint"
-    }
+    "runtime_followup": "pending refresh and verification",
+    "coordination_issue": "https://github.com/sp33dracerx/ercot-queue-explorer/issues/1",
+    "coordination_status": "existing owner issue; no duplicate or other-owner file edits"
   }
 }
