@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T10:16:52.271Z",
+  "checked_at": "2026-12-20T10:19:16.861Z",
   "status": "checked_no_change",
   "inspected_revision": "518aab9c2d79ba4306b64047a798925cc9155a48",
-  "execution": "Engineering repository health inspection; prior execution timestamps retained",
+  "execution": "Engineering health inspection and separately verified deployed execution",
   "checks": [
     {
       "name": "fresh ownership instructions heads issues completed CI",
@@ -16,6 +16,10 @@
     {
       "name": "publication",
       "result": "current runtime report observed with its original timestamp; no upstream refresh claim"
+    },
+    {
+      "name": "deployed checks",
+      "result": "47 product and17 harness passed; exact report bytes verified at 6e68e85bf3c3cdf5841ed89372b67eda9f21b20e"
     }
   ],
   "source_freshness": {
@@ -283,16 +287,16 @@
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50600946596",
-      "publication_commit": "7293f2c02d992d86366f19109167272e6d029022",
-      "runtime_blob": "c571150dc586464f736f9f37371af12c19d43937",
-      "checked_at": "2026-12-20T08:17:54.562461+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50612415196",
+      "publication_commit": "6e68e85bf3c3cdf5841ed89372b67eda9f21b20e",
+      "runtime_blob": "04e69792ddac72fcb805892c98b764439bec3f32",
+      "checked_at": "2026-12-20T10:18:10.860438+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
       "result": "success",
       "engineering_fresh": true,
-      "engineering_age_seconds": 74.004461,
+      "engineering_age_seconds": 78.589438,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "8a147fa7473274763f965176b5bc065b5c35211e",
@@ -318,12 +322,11 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh instructions heads ownership issues CI runtime-age inspection"
+      "fresh instructions heads ownership issues CI runtime-age inspection",
+      "deployed product and17 harness passed; exact publication-commit report bytes verified"
     ],
     "blocked": [],
-    "pending": [
-      "deployed runtime refresh verification"
-    ],
+    "pending": [],
     "next": "Rotate to offline service operations: inspect existing work_orders.py and maintenance_due.py, identify and reproduce a concrete history/status consistency gap using synthetic records, then implement one bounded correction with actual CLI checks; preserve explicit unknowns and no dispatch/equipment writes."
   },
   "attempts": {
@@ -336,14 +339,27 @@
     "scope": "repository health and continuation",
     "local_product_tests": 0,
     "local_harness_tests": 0,
-    "result": "health inspected",
+    "result": "health and deployed product/harness checks verified with exact publication-commit report bytes",
     "equipment_access": false
   },
   "current_run_health": {
     "inspected_revision": "518aab9c2d79ba4306b64047a798925cc9155a48",
     "latest_completed_ci": "success",
-    "runtime_followup": "pending refresh and verification",
+    "runtime_followup": "completed verified",
     "coordination_issue": "https://github.com/sp33dracerx/ercot-queue-explorer/issues/1",
-    "coordination_status": "existing open issue; no duplicate or other-owner file edits"
+    "coordination_status": "existing open issue; no duplicate or other-owner file edits",
+    "runtime": {
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50612415196",
+      "publication_commit": "6e68e85bf3c3cdf5841ed89372b67eda9f21b20e",
+      "runtime_blob": "04e69792ddac72fcb805892c98b764439bec3f32",
+      "checked_at": "2026-12-20T10:18:10.860438+00:00",
+      "status": "checked_no_change",
+      "product_tests": 47,
+      "harness_tests": 17,
+      "result": "success",
+      "engineering_fresh": true,
+      "engineering_age_seconds": 78.589438,
+      "exact_commit_bytes_verified": true
+    }
   }
 }
