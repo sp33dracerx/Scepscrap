@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T19:17:06.002Z",
+  "checked_at": "2026-12-20T19:20:02.067Z",
   "status": "checked_no_change",
-  "inspected_revision": "a08273f8cea8fbfc8ff2636cb056745980e2fb32",
+  "inspected_revision": "15c2209f4caa512dee366f3064bf502bb16422dc",
   "execution": "engineering",
   "checks": [
     {
@@ -12,6 +12,11 @@
     {
       "name": "actual engineering checks",
       "result": "Current public repository head, instructions, CI and original runtime timestamp inspected; no local product rerun claimed. Fresh deployed runtime verification pending."
+    },
+    {
+      "name": "fresh deployed runtime",
+      "result": "Actual product47 and harness17 passed; published report bytes inspected at exact commit; own engineering checkpoint fresh",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50668599052"
     }
   ],
   "source_freshness": {
@@ -167,16 +172,16 @@
       "runtime_checked_at": "2026-12-17T06:13:47.598966+00:00"
     },
     "current_runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50655284262",
-      "publication_commit": "754094d1852b7476ed17bd43061744ebb62d76e3",
-      "runtime_blob": "189b86f9f23d4fe19c1ec03550ca86d80e454601",
-      "checked_at": "2026-12-20T17:14:39.107976+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50668599052",
+      "publication_commit": "15c2209f4caa512dee366f3064bf502bb16422dc",
+      "runtime_blob": "3ea1ad69d0228e98ba902076c5d8365735c8b341",
+      "checked_at": "2026-12-20T19:18:34.338617+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
       "result": "success",
       "engineering_fresh": true,
-      "engineering_age_seconds": 75.349976,
+      "engineering_age_seconds": 88.336617,
       "exact_commit_bytes_verified": true
     },
     "pipe_loss_runtime": {
@@ -277,16 +282,16 @@
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50655284262",
-      "publication_commit": "754094d1852b7476ed17bd43061744ebb62d76e3",
-      "runtime_blob": "189b86f9f23d4fe19c1ec03550ca86d80e454601",
-      "checked_at": "2026-12-20T17:14:39.107976+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50668599052",
+      "publication_commit": "15c2209f4caa512dee366f3064bf502bb16422dc",
+      "runtime_blob": "3ea1ad69d0228e98ba902076c5d8365735c8b341",
+      "checked_at": "2026-12-20T19:18:34.338617+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
       "result": "success",
       "engineering_fresh": true,
-      "engineering_age_seconds": 75.349976,
+      "engineering_age_seconds": 88.336617,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "8a147fa7473274763f965176b5bc065b5c35211e",
@@ -294,7 +299,7 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
     "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
     "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
-    "runtime_followup": "Fresh deployed verification pending; retained runtime receipt below refers to its original execution time"
+    "runtime_followup": "Completed fresh deployed checks and exact-publication-commit report verification"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -307,12 +312,11 @@
   "task_graph": {
     "completed": [
       "fresh owned head/instructions/health",
-      "passing current CI and prior runtime original timestamp inspected"
+      "passing current CI and prior runtime original timestamp inspected",
+      "engineering heartbeat bytes verified",
+      "fresh deployed product/harness and exact-commit runtime report verified"
     ],
-    "pending": [
-      "fresh engineering heartbeat publication",
-      "fresh deployed runtime execution and exact-commit report verification"
-    ],
+    "pending": [],
     "blocked": [],
     "next": "Recheck this repository head, product CI and deployed hourly report; preserve its existing domain backlog while the next infrastructure capability is implemented in infrastructure-toolkit."
   },
@@ -327,8 +331,10 @@
     "local_product_tests": null,
     "local_harness_tests": null,
     "fetched_tests": null,
-    "result": "Read-only health inspection; deployed follow-up pending",
-    "equipment_access": false
+    "result": "Repository health checked; fresh deployed product47 and harness17 passed; exact publication report verified; no local product rerun claimed",
+    "equipment_access": false,
+    "deployed_product_tests": 47,
+    "deployed_harness_tests": 17
   },
   "current_run_health": {
     "assigned": "Assigned repositories remain owned/nonarchived, no open issues, latest completed product CI passed",
