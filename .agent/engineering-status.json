@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T05:14:38.332Z",
+  "checked_at": "2026-12-20T05:16:27.434Z",
   "status": "changed_verified",
   "inspected_revision": "7b7ac13e7552c561a33ced0479712027877f4bdb",
   "execution": "Engineering local inventory audit and independent hosted verification; Actions execution retained separately",
@@ -21,6 +21,12 @@
     {
       "name": "license dependencies privacy and source freshness",
       "result": "original MIT stdlib narrow delta and synthetic fixtures reviewed; no dependencies/shared-pin/workflow changes or external source/data refresh"
+    },
+    {
+      "name": "fresh deployed product/harness and exact-commit report bytes",
+      "result": "43 product/17 harness pass; domain fresh; overall checked_no_change",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50584973895",
+      "executed_at": "2026-12-20T05:15:53.685043+00:00"
     }
   ],
   "source_freshness": {
@@ -245,21 +251,33 @@
       "output_audit": "existing10000 anchors/2048-character resolved URL limits; no output-quota defect demonstrated; output may exceed1MiB",
       "fix": "reject oversized character count before UTF-8 encoding, retain byte limit and ordinary accepted-input schema",
       "limits": "not hostile-resource sandbox or arbitrary-Python-object safety; no fetch/content/trust validation",
-      "source_ledger": "existing README primary ledger; pure local validation-order change, no new external claim"
+      "source_ledger": "existing README primary ledger; pure local validation-order change, no new external claim",
+      "runtime": {
+        "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50584973895",
+        "publication_commit": "15819516bed240b8554cb34d4c830971ddddf0db",
+        "runtime_blob": "b927fd6359b4c1e0ff4ce42805ffcd41dfa4e35f",
+        "checked_at": "2026-12-20T05:15:53.685043+00:00",
+        "status": "checked_no_change",
+        "product_tests": 43,
+        "harness_tests": 17,
+        "result": "success",
+        "engineering_fresh": true,
+        "exact_commit_bytes_verified": true
+      }
     }
   },
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50574474692",
-      "publication_commit": "6f332f50158fbb6c1de900fd5a099dbbee7900de",
-      "runtime_blob": "b9889718dbedb04e0f10fa2071e2ad759e185b1f",
-      "checked_at": "2026-12-20T03:14:17.301050+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50584973895",
+      "publication_commit": "15819516bed240b8554cb34d4c830971ddddf0db",
+      "runtime_blob": "b927fd6359b4c1e0ff4ce42805ffcd41dfa4e35f",
+      "checked_at": "2026-12-20T05:15:53.685043+00:00",
       "status": "checked_no_change",
-      "engineering_fresh": true,
-      "product_tests": 39,
+      "product_tests": 43,
       "harness_tests": 17,
       "result": "success",
+      "engineering_fresh": true,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "7b7ac13e7552c561a33ced0479712027877f4bdb",
@@ -267,7 +285,7 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50584727361",
     "source_blob": "386fa40a1a52bb589ae7ded9c79644141fc19323",
     "test_blob": "657bb9c3b77cf34e16f74636bc366997915316b0",
-    "runtime_followup": "pending fresh43 deployed verification; old receipt retains actual timestamp"
+    "runtime_followup": "completed verified"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -287,12 +305,11 @@
       "fresh state health",
       "baseline39 and failing encoding regression",
       "local43/17 CLI0/2",
-      "public bytes hosted43"
+      "public bytes hosted43",
+      "fresh deployed report verified at publication commit"
     ],
     "blocked": [],
-    "pending": [
-      "fresh deployed43 and exact-commit report"
-    ],
+    "pending": [],
     "next": "Extend the toolkit with an offline BACnet point inventory validator using existing bacnet_oid numeric bounds, caller-declared device identifiers, duplicate (device, object identifier) detection and explicit nonblank unit labels. Use bounded synthetic JSON and actual CLI tests; do not infer assigned object types, unit correctness, device uniqueness across networks, protocol compatibility or authorization."
   },
   "attempts": {
@@ -305,12 +322,24 @@
     "scope": "HTML input output resource audit",
     "local_product_tests": 43,
     "local_harness_tests": 17,
-    "result": "local and hosted passed",
+    "result": "executed checks and deployed report verified",
     "equipment_access": false
   },
   "current_run_health": {
     "inspected_revision": "7b7ac13e7552c561a33ced0479712027877f4bdb",
     "latest_completed_ci": "success",
-    "runtime_followup": "pending deployed43"
+    "runtime_followup": "completed verified",
+    "runtime": {
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50584973895",
+      "publication_commit": "15819516bed240b8554cb34d4c830971ddddf0db",
+      "runtime_blob": "b927fd6359b4c1e0ff4ce42805ffcd41dfa4e35f",
+      "checked_at": "2026-12-20T05:15:53.685043+00:00",
+      "status": "checked_no_change",
+      "product_tests": 43,
+      "harness_tests": 17,
+      "result": "success",
+      "engineering_fresh": true,
+      "exact_commit_bytes_verified": true
+    }
   }
 }
