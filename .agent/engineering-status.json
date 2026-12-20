@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T15:13:39.361Z",
+  "checked_at": "2026-12-20T15:16:02.574Z",
   "status": "checked_no_change",
   "inspected_revision": "98f914d008da11d197ec4b5d020e50daa0113a8e",
   "execution": "Engineering repository health inspection",
@@ -12,6 +12,10 @@
     {
       "name": "actual engineering checks",
       "result": "Fresh heads, instructions, CI and original runtime timestamps inspected. No local product rerun this run."
+    },
+    {
+      "name": "deployed verification",
+      "result": "47 product and17 harness passed; report fetched at exact publication commit; engineering checkpoint fresh"
     }
   ],
   "source_freshness": {
@@ -167,16 +171,16 @@
       "runtime_checked_at": "2026-12-17T06:13:47.598966+00:00"
     },
     "current_runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
-      "publication_commit": "3c010a02eb6515f61830347962d5c474b6ec122c",
-      "runtime_blob": "60e1e8b4123eca0155b59d3186e2e277a366c0ba",
-      "checked_at": "2026-12-20T13:19:30.694053+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50642423337",
+      "publication_commit": "55b712116322f69000d0ee505a385cd93631ae4e",
+      "runtime_blob": "1bb69175487210b59d2db90571fdcce8251c1283",
+      "checked_at": "2026-12-20T15:14:44.089073+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
       "result": "success",
       "engineering_fresh": true,
-      "engineering_age_seconds": 90.118053,
+      "engineering_age_seconds": 64.728073,
       "exact_commit_bytes_verified": true
     },
     "pipe_loss_runtime": {
@@ -277,16 +281,16 @@
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
-      "publication_commit": "3c010a02eb6515f61830347962d5c474b6ec122c",
-      "runtime_blob": "60e1e8b4123eca0155b59d3186e2e277a366c0ba",
-      "checked_at": "2026-12-20T13:19:30.694053+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50642423337",
+      "publication_commit": "55b712116322f69000d0ee505a385cd93631ae4e",
+      "runtime_blob": "1bb69175487210b59d2db90571fdcce8251c1283",
+      "checked_at": "2026-12-20T15:14:44.089073+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
       "result": "success",
       "engineering_fresh": true,
-      "engineering_age_seconds": 90.118053,
+      "engineering_age_seconds": 64.728073,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "8a147fa7473274763f965176b5bc065b5c35211e",
@@ -294,7 +298,7 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
     "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
     "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
-    "runtime_followup": "pending actual execution"
+    "runtime_followup": "completed verified"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -306,11 +310,10 @@
   ],
   "task_graph": {
     "completed": [
-      "recover owned heads instructions CI and actual runtime ages"
+      "recover owned heads instructions CI and actual runtime ages",
+      "deployed product/17 harness pass and exact publication-commit report verified"
     ],
-    "pending": [
-      "deployed verification"
-    ],
+    "pending": [],
     "blocked": [],
     "next": "Audit mining_compare.py common-budget and financing cash-flow timing with independent synthetic ledgers, including zero mining output and financing payoff boundaries. Reproduce a defect before changing behavior; retain explicit scenario assumptions and no forecasts."
   },
@@ -324,7 +327,7 @@
     "local_product_tests": 0,
     "local_harness_tests": 0,
     "fetched_tests": 0,
-    "result": "Health inspected; deployed refresh pending; prior execution timestamp retained",
+    "result": "Health inspected and deployed product/17 harness passed; actual publication-commit report bytes verified",
     "equipment_access": false
   },
   "current_run_health": {
