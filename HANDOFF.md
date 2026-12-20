@@ -1,3 +1,15 @@
+## Current continuation: HTML input/output resource audit
+
+Audit complete: existing1MiB UTF-8,10000-anchor and2048-character resolved-URL caps bound accepted data. Unique candidate count cannot exceed anchor count; no output-quota defect was demonstrated. Output may amplify relative to input and is not limited to1MiB. Found avoidable API allocation: oversized character strings were UTF-8 encoded before their size rejection. Added early len(html)>MAX_BYTES check before the unchanged byte check. Ordinary accepted input/result schema and CLI behavior remain unchanged. No memory/CPU sandbox or arbitrary-Python-object safety claim.
+
+Acceptance: one early-encode regression failed before; all43 product and17 harness tests passed after. Four new methods cover encode not called on oversized text, exact ASCII/multibyte UTF-8 boundaries, invalid surrogate,10000 unique sorted candidates/one-over rejection, actual CLI0/2/no partial JSON and immutable source. Source386fa40a1a52bb589ae7ded9c79644141fc19323/test657bb9c3b77cf34e16f74636bc366997915316b0 match checked public bytes; hosted CI50584727361 ran43 successfully. Runtime exact-commit evidence is recorded separately in engineering-status.json.
+
+Graph: fresh state/instructions/health -> reproduce early encoding -> bounded local correction -> local43/17 -> public bytes/hosted43 -> deployed report. Original MIT standard-library code, no dependencies/options/shared-pin/workflow changes. Existing source ledger retained; this pure local validation-order correction needs no new external API/protocol claim or source refresh. No live fetch, trust, certificate validation, enrollment or equipment operations. Initial local restore failed because destination directory was absent; created workspace directory, restored exact public files and baseline39 passed. Known connector403 once, browser fallback used without permission changes.
+
+Lesson: a finite acceptance limit should reject obviously oversized text before creating its encoded copy. Accepted-data bounds do not promise a hostile-resource sandbox.
+
+Exact next substantive task: Extend the toolkit with an offline BACnet point inventory validator using existing bacnet_oid numeric bounds, caller-declared device identifiers, duplicate (device, object identifier) detection and explicit nonblank unit labels. Use bounded synthetic JSON and actual CLI tests; do not infer assigned object types, unit correctness, device uniqueness across networks, protocol compatibility or authorization.
+
 # Engineering handoff
 
 ## Current continuation: optional decoded fingerprints verified
