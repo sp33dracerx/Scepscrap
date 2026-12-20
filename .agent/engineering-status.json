@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T03:13:01.382Z",
+  "checked_at": "2026-12-20T03:15:27.445Z",
   "status": "checked_no_change",
   "inspected_revision": "5a899a6e8d3e90134c6154224a1290f18fe030f2",
   "execution": "Engineering repository health inspection; Actions evidence retains its original execution time",
@@ -16,6 +16,12 @@
     {
       "name": "local product execution",
       "result": "not rerun in this engineering inspection; no domain-source refresh"
+    },
+    {
+      "name": "fresh deployed behavior and exact-commit report bytes",
+      "result": "39 product/17 harness passed; domain checkpoint fresh; overall checked_no_change",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50574474692",
+      "executed_at": "2026-12-20T03:14:17.301050+00:00"
     }
   ],
   "source_freshness": {
@@ -233,15 +239,15 @@
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50568023349",
-      "publication_commit": "b4e4c6491e2b2f327d045f3f3d87e17fef5dafdc",
-      "runtime_blob": "5c6226c1ed76990095227352cf8b6708be889595",
-      "checked_at": "2026-12-20T02:01:41.979530+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50574474692",
+      "publication_commit": "6f332f50158fbb6c1de900fd5a099dbbee7900de",
+      "runtime_blob": "b9889718dbedb04e0f10fa2071e2ad759e185b1f",
+      "checked_at": "2026-12-20T03:14:17.301050+00:00",
+      "status": "checked_no_change",
+      "engineering_fresh": true,
       "product_tests": 39,
       "harness_tests": 17,
       "result": "success",
-      "status": "checked_no_change",
-      "engineering_fresh": true,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "4f2648f8eef22f720cdabd05bcecdaec10aff09a",
@@ -249,7 +255,7 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50346233960",
     "source_blob": "5d31c9e08d9903a9d2cfcb26be7d5a6c001f79b2",
     "test_blob": "8da3fedf310fe4dcec336cb1ab2b592e2c2370ed",
-    "runtime_followup": "pending fresh runtime verification"
+    "runtime_followup": "completed verified"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -280,12 +286,24 @@
     "scope": "repository health",
     "local_product_tests": 0,
     "local_harness_tests": 0,
-    "result": "health inspected; fresh runtime pending",
+    "result": "health inspected and separate deployed checks passed",
     "equipment_access": false
   },
   "current_run_health": {
     "inspected_revision": "5a899a6e8d3e90134c6154224a1290f18fe030f2",
     "latest_completed_ci": "success",
-    "runtime_followup": "pending dispatch"
+    "runtime_followup": "pending dispatch",
+    "runtime": {
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50574474692",
+      "publication_commit": "6f332f50158fbb6c1de900fd5a099dbbee7900de",
+      "runtime_blob": "b9889718dbedb04e0f10fa2071e2ad759e185b1f",
+      "checked_at": "2026-12-20T03:14:17.301050+00:00",
+      "status": "checked_no_change",
+      "engineering_fresh": true,
+      "product_tests": 39,
+      "harness_tests": 17,
+      "result": "success",
+      "exact_commit_bytes_verified": true
+    }
   }
 }
