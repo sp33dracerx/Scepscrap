@@ -1,28 +1,24 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T17:15:55.391Z",
+  "checked_at": "2026-12-20T18:16:12.211Z",
   "status": "checked_no_change",
-  "inspected_revision": "9e8163c9516b8011582e7cfa104641673423eaa5",
+  "inspected_revision": "920ef0dae0ffcf373a4a5cc15ad7045d2117dafc",
   "execution": "Engineering repository health inspection",
   "checks": [
     {
       "name": "current health",
-      "result": "Owned nonarchived; instructions and durable state read; assigned issues0; latest completed CI success"
+      "result": "Owned nonarchived; applicable instructions and durable state read; assigned issues0; latest completed CI success"
     },
     {
       "name": "actual engineering checks",
-      "result": "Fresh head, CI and original runtime timestamp inspected; no local product rerun this run. Fresh deployed verification pending."
-    },
-    {
-      "name": "deployed verification",
-      "result": "47 product and17 harness passed; report fetched at exact verified publication commit; own engineering checkpoint fresh"
+      "result": "Fresh head, instructions, CI and original runtime timestamp inspected. No local product rerun or new deployed execution claimed this run."
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Local diagnostics/tests and repository health only. Existing solar model/source ledgers retained with historical dates; no new external claim or live source-data refresh."
+    "description": "Local diagnostics/state tests and public repository health only. Existing commissioning process/source ledger retains original references/dates; no new external rule or domain-data refresh."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
@@ -298,41 +294,40 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
     "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
     "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
-    "runtime_followup": "completed verified"
+    "runtime_followup": "Prior report inspected at original timestamp; no new runtime requested"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Audit readiness_history.py current/superseded evidence and prerequisite-pin handling against independent synthetic histories, including CLI input-failure privacy. Reproduce a concrete defect before changing behavior; no evidence authentication or energization approval.",
+  "next_task": "Implement optional per-interval UTC start timestamps in solar_bess.py: all-or-none presence, bounded strict UTC syntax, and duration-based adjacency rejection for gaps or overlaps. Preserve legacy schema/output when omitted; add synthetic continuity/gap/overlap and actual CLI tests. Timestamps remain caller assertions, with no live-data freshness or dispatch claim.",
   "lessons": [
-    "Engineering inspection does not refresh runtime execution or upstream data"
+    "Engineering checked_at is distinct from actual runtime and upstream timestamps"
   ],
   "task_graph": {
     "completed": [
-      "recover owned heads instructions CI and actual runtime ages",
-      "deployed product/17 harness pass and exact publication-commit runtime report verified"
+      "recover owned heads instructions CI and actual runtime-age inspection"
     ],
     "pending": [],
     "blocked": [],
-    "next": "Audit readiness_history.py current/superseded evidence and prerequisite-pin handling against independent synthetic histories, including CLI input-failure privacy. Reproduce a concrete defect before changing behavior; no evidence authentication or energization approval."
+    "next": "Implement optional per-interval UTC start timestamps in solar_bess.py: all-or-none presence, bounded strict UTC syntax, and duration-based adjacency rejection for gaps or overlaps. Preserve legacy schema/output when omitted; add synthetic continuity/gap/overlap and actual CLI tests. Timestamps remain caller assertions, with no live-data freshness or dispatch claim."
   },
   "attempts": {
     "implementation": 0,
-    "connector_write": "one capability probe403; no repeated denial",
-    "publication": "authorized browser; new-file commit navigated to tests tree, verified visible result and remote hash without replay"
+    "connector_write": "one capability probe403; no repeated denied writes",
+    "publication": "authorized browser; completed commit destination waited and public bytes checked"
   },
   "current_run": {
     "scope": "repository health",
     "local_product_tests": 0,
     "local_harness_tests": 0,
     "fetched_tests": 0,
-    "result": "Health inspected and deployed product/17 harness passed; original stale execution gap resolved by verified fresh runtime report",
+    "result": "health inspected; prior actual runtime timestamp retained without freshness inference",
     "equipment_access": false
   },
   "current_run_health": {
-    "assigned": "All three assigned deployed product and harness checks passed with fresh engineering checkpoints; runtime/source timestamps kept separate",
-    "other_owners": "ERCOT queue checkpoint stale under existing issue1; no duplicate or owner-domain edit",
+    "assigned": "Owned nonarchived, assigned issues0, latest completed CI success; prior runtime reports retain original execution times",
+    "other_owners": "ERCOT queue checkpoint remains stale under existing issue1; no duplicate issue or domain edit",
     "other_owner_paths_modified": false
   }
 }
