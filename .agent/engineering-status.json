@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T18:16:12.211Z",
+  "checked_at": "2026-12-20T19:17:06.002Z",
   "status": "checked_no_change",
-  "inspected_revision": "920ef0dae0ffcf373a4a5cc15ad7045d2117dafc",
-  "execution": "Engineering repository health inspection",
+  "inspected_revision": "a08273f8cea8fbfc8ff2636cb056745980e2fb32",
+  "execution": "engineering",
   "checks": [
     {
-      "name": "current health",
-      "result": "Owned nonarchived; applicable instructions and durable state read; assigned issues0; latest completed CI success"
+      "name": "owned repository health",
+      "result": "Owned nonarchived repository, applicable instructions, durable state, current head and open issues inspected; assigned issues0, latest completed CI success"
     },
     {
       "name": "actual engineering checks",
-      "result": "Fresh head, instructions, CI and original runtime timestamp inspected. No local product rerun or new deployed execution claimed this run."
+      "result": "Current public repository head, instructions, CI and original runtime timestamp inspected; no local product rerun claimed. Fresh deployed runtime verification pending."
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Local diagnostics/state tests and public repository health only. Existing commissioning process/source ledger retains original references/dates; no new external rule or domain-data refresh."
+    "description": "Repository health check only. No domain source-data refresh or new measurement claim."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
@@ -294,40 +294,45 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
     "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
     "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
-    "runtime_followup": "Prior report inspected at original timestamp; no new runtime requested"
+    "runtime_followup": "Fresh deployed verification pending; retained runtime receipt below refers to its original execution time"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Implement optional per-interval UTC start timestamps in solar_bess.py: all-or-none presence, bounded strict UTC syntax, and duration-based adjacency rejection for gaps or overlaps. Preserve legacy schema/output when omitted; add synthetic continuity/gap/overlap and actual CLI tests. Timestamps remain caller assertions, with no live-data freshness or dispatch claim.",
+  "next_task": "Recheck this repository head, product CI and deployed hourly report; preserve its existing domain backlog while the next infrastructure capability is implemented in infrastructure-toolkit.",
   "lessons": [
     "Engineering checked_at is distinct from actual runtime and upstream timestamps"
   ],
   "task_graph": {
     "completed": [
-      "recover owned heads instructions CI and actual runtime-age inspection"
+      "fresh owned head/instructions/health",
+      "passing current CI and prior runtime original timestamp inspected"
     ],
-    "pending": [],
+    "pending": [
+      "fresh engineering heartbeat publication",
+      "fresh deployed runtime execution and exact-commit report verification"
+    ],
     "blocked": [],
-    "next": "Implement optional per-interval UTC start timestamps in solar_bess.py: all-or-none presence, bounded strict UTC syntax, and duration-based adjacency rejection for gaps or overlaps. Preserve legacy schema/output when omitted; add synthetic continuity/gap/overlap and actual CLI tests. Timestamps remain caller assertions, with no live-data freshness or dispatch claim."
+    "next": "Recheck this repository head, product CI and deployed hourly report; preserve its existing domain backlog while the next infrastructure capability is implemented in infrastructure-toolkit."
   },
   "attempts": {
     "implementation": 0,
-    "connector_write": "one capability probe403; no repeated denied writes",
-    "publication": "authorized browser; completed commit destination waited and public bytes checked"
+    "publication": "Authorized signed-in browser fallback; exact source/test bytes verified; completed commit destinations waited",
+    "connector": "Historical integration mutation403 remains a limitation; no repeated denied writes",
+    "local_browser": "Tool unavailable; authorized cloud browser used"
   },
   "current_run": {
-    "scope": "repository health",
-    "local_product_tests": 0,
-    "local_harness_tests": 0,
-    "fetched_tests": 0,
-    "result": "health inspected; prior actual runtime timestamp retained without freshness inference",
+    "scope": "Assigned repository health and checkpoint maintenance",
+    "local_product_tests": null,
+    "local_harness_tests": null,
+    "fetched_tests": null,
+    "result": "Read-only health inspection; deployed follow-up pending",
     "equipment_access": false
   },
   "current_run_health": {
-    "assigned": "Owned nonarchived, assigned issues0, latest completed CI success; prior runtime reports retain original execution times",
-    "other_owners": "ERCOT queue checkpoint remains stale under existing issue1; no duplicate issue or domain edit",
+    "assigned": "Assigned repositories remain owned/nonarchived, no open issues, latest completed product CI passed",
+    "other_owners": "ERCOT MCP partial checkpoint18:25UTC inspected; queue checkpoint remains stale under existing issue1. No duplicate issue or other-owner edit.",
     "other_owner_paths_modified": false
   }
 }
