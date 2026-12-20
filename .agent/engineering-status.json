@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T21:08:49.438Z",
+  "checked_at": "2026-12-20T21:11:04.483Z",
   "status": "checked_no_change",
-  "inspected_revision": "42304d83005f6d7de53fe110432c5604eb28ad6d",
+  "inspected_revision": "c73c4b43d7cc60bd321fa0c0178d0129508d4de1",
   "execution": "engineering",
   "checks": [
     {
@@ -12,6 +12,11 @@
     {
       "name": "actual engineering checks",
       "result": "Repository head, instructions, CI and prior runtime timestamp inspected; no local product rerun claimed"
+    },
+    {
+      "name": "fresh deployed runtime",
+      "result": "Product47 and harness17 passed, own domain fresh, exact publication report verified",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50680299465"
     }
   ],
   "source_freshness": {
@@ -167,16 +172,16 @@
       "runtime_checked_at": "2026-12-17T06:13:47.598966+00:00"
     },
     "current_runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50668599052",
-      "publication_commit": "15c2209f4caa512dee366f3064bf502bb16422dc",
-      "runtime_blob": "3ea1ad69d0228e98ba902076c5d8365735c8b341",
-      "checked_at": "2026-12-20T19:18:34.338617+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50680299465",
+      "publication_commit": "c73c4b43d7cc60bd321fa0c0178d0129508d4de1",
+      "runtime_blob": "0fa23473b601e39ce1ab206ad806b251d145c462",
+      "checked_at": "2026-12-20T21:09:56.896650+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
       "result": "success",
       "engineering_fresh": true,
-      "engineering_age_seconds": 88.336617,
+      "engineering_age_seconds": 67.45865,
       "exact_commit_bytes_verified": true
     },
     "pipe_loss_runtime": {
@@ -277,16 +282,16 @@
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50668599052",
-      "publication_commit": "15c2209f4caa512dee366f3064bf502bb16422dc",
-      "runtime_blob": "3ea1ad69d0228e98ba902076c5d8365735c8b341",
-      "checked_at": "2026-12-20T19:18:34.338617+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50680299465",
+      "publication_commit": "c73c4b43d7cc60bd321fa0c0178d0129508d4de1",
+      "runtime_blob": "0fa23473b601e39ce1ab206ad806b251d145c462",
+      "checked_at": "2026-12-20T21:09:56.896650+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
       "result": "success",
       "engineering_fresh": true,
-      "engineering_age_seconds": 88.336617,
+      "engineering_age_seconds": 67.45865,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "8a147fa7473274763f965176b5bc065b5c35211e",
@@ -294,7 +299,7 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
     "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
     "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
-    "runtime_followup": "Fresh deployed verification pending; retained report refers to original execution"
+    "runtime_followup": "Completed fresh deployed execution and exact-commit report verification"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -306,11 +311,11 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh head/instructions/state and passing CI inspected"
+      "fresh head/instructions/state and passing CI inspected",
+      "fresh engineering checkpoint published",
+      "fresh deployed product/harness and exact-commit report verified"
     ],
-    "pending": [
-      "fresh deployed checks and report verification"
-    ],
+    "pending": [],
     "blocked": [],
     "next": "Recheck repository head, product CI and hourly runtime report while preserving existing domain backlog."
   },
@@ -324,8 +329,10 @@
     "local_product_tests": null,
     "local_harness_tests": null,
     "fetched_tests": null,
-    "result": "Engineering checks verified; fresh deployed followup pending",
-    "equipment_access": false
+    "result": "Repository health inspected; fresh deployed product47 and harness17 passed; exact publication report verified; no local rerun claimed",
+    "equipment_access": false,
+    "deployed_product_tests": 47,
+    "deployed_harness_tests": 17
   },
   "current_run_health": {
     "assigned": "Three owned repositories inspected with passing CI",
