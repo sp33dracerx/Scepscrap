@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T14:17:08.338Z",
+  "checked_at": "2026-12-20T15:13:39.361Z",
   "status": "checked_no_change",
-  "inspected_revision": "038ec16de1e3794f606fe9ee9ec5ad2f37e18408",
+  "inspected_revision": "98f914d008da11d197ec4b5d020e50daa0113a8e",
   "execution": "Engineering repository health inspection",
   "checks": [
     {
       "name": "current health",
-      "result": "Owned nonarchived; instructions and durable state read; assigned open issues0; latest completed CI success"
+      "result": "Owned nonarchived; instructions and durable state recovered; assigned issues0; latest completed CI success"
     },
     {
-      "name": "actual checks",
-      "result": "Fresh repository head, CI and actual prior runtime checked_at inspected; no local product rerun this run"
+      "name": "actual engineering checks",
+      "result": "Fresh heads, instructions, CI and original runtime timestamps inspected. No local product rerun this run."
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "No live domain measurements or new external source claims. Existing thermal-storage primary ledger retained with its original review date; not reread this run."
+    "description": "Pure local acceptance/health work; no source-data refresh or new external technical claim. Existing thermal source ledger retains original2026-12-18 review date."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
@@ -294,27 +294,29 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
     "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
     "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
-    "runtime_followup": "completed verified"
+    "runtime_followup": "pending actual execution"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Audit thermal_profile.py sampled depletion boundaries and elapsed-time accounting using independent synthetic energy integrals, including exact exhaustion and zero-duty intervals. Require a demonstrated defect before correction; retain offline and explicit model limits.",
+  "next_task": "Audit mining_compare.py common-budget and financing cash-flow timing with independent synthetic ledgers, including zero mining output and financing payoff boundaries. Reproduce a defect before changing behavior; retain explicit scenario assumptions and no forecasts.",
   "lessons": [
-    "Retain true runtime/source timestamps separately from current engineering inspection"
+    "Fresh engineering checked_at does not refresh runtime execution or source data"
   ],
   "task_graph": {
     "completed": [
-      "fresh heads instructions CI and runtime timestamp inspection"
+      "recover owned heads instructions CI and actual runtime ages"
     ],
-    "pending": [],
+    "pending": [
+      "deployed verification"
+    ],
     "blocked": [],
-    "next": "Audit thermal_profile.py sampled depletion boundaries and elapsed-time accounting using independent synthetic energy integrals, including exact exhaustion and zero-duty intervals. Require a demonstrated defect before correction; retain offline and explicit model limits."
+    "next": "Audit mining_compare.py common-budget and financing cash-flow timing with independent synthetic ledgers, including zero mining output and financing payoff boundaries. Reproduce a defect before changing behavior; retain explicit scenario assumptions and no forecasts."
   },
   "attempts": {
     "implementation": 1,
-    "connector_write": "one capability probe403; no retries",
+    "connector_write": "one capability probe403, no repeated denied writes",
     "publication": "authorized browser fallback"
   },
   "current_run": {
@@ -322,11 +324,12 @@
     "local_product_tests": 0,
     "local_harness_tests": 0,
     "fetched_tests": 0,
-    "result": "current health inspected; existing runtime retains actual timestamp",
+    "result": "Health inspected; deployed refresh pending; prior execution timestamp retained",
     "equipment_access": false
   },
   "current_run_health": {
-    "ercot": "Other owners; queue coordination issue1 remains open; no duplicate or domain edits",
-    "assigned_repositories": "All owned nonarchived, assigned issues0 and latest completed CI success"
+    "ercot_mcp": "Other-owner partial checkpoint2026-12-20T14:29:46.512537+00:00; no edits",
+    "ercot_queue": "Other-owner partial checkpoint2026-12-16T07:31:43.925527+00:00 remains stale; existing issue1 open; no duplicate",
+    "other_owner_paths_modified": false
   }
 }
