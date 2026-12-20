@@ -1,23 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T02:09:53.369Z",
+  "checked_at": "2026-12-20T03:13:01.382Z",
   "status": "checked_no_change",
-  "inspected_revision": "1fc79043d63a23fd47d72c9f6be7b0fa31c76da3",
-  "execution": "Engineering inspection and local toolkit checks; Actions executions retain separate timestamps",
+  "inspected_revision": "5a899a6e8d3e90134c6154224a1290f18fe030f2",
+  "execution": "Engineering repository health inspection; Actions evidence retains its original execution time",
   "checks": [
     {
-      "name": "owned head instructions issues and CI",
-      "result": "owned nonarchived; applicable instructions read; open issues0; latest completed CI pass"
+      "name": "fresh ownership instructions head issues and CI",
+      "result": "owned nonarchived; instructions read; open issues0; latest completed CI success"
     },
     {
-      "name": "existing deployed behavior",
-      "result": "prior execution39 product/17 harness passed; exact-commit runtime bytes verified",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50568023349",
-      "executed_at": "2026-12-20T02:01:41.979530+00:00"
+      "name": "runtime freshness",
+      "result": "prior runtime retains original checked_at; dispatch fresh runtime after checkpoint publication"
     },
     {
-      "name": "source freshness",
-      "result": "no certificate fetching, validation or upstream refresh; no local product rerun this engineering run"
+      "name": "local product execution",
+      "result": "not rerun in this engineering inspection; no domain-source refresh"
     }
   ],
   "source_freshness": {
@@ -251,7 +249,7 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50346233960",
     "source_blob": "5d31c9e08d9903a9d2cfcb26be7d5a6c001f79b2",
     "test_blob": "8da3fedf310fe4dcec336cb1ab2b592e2c2370ed",
-    "runtime_followup": "completed verified"
+    "runtime_followup": "pending fresh runtime verification"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -279,26 +277,15 @@
     "browser_checkpoint": 1
   },
   "current_run": {
-    "scope": "repository health and checkpoint maintenance",
+    "scope": "repository health",
     "local_product_tests": 0,
     "local_harness_tests": 0,
-    "result": "repository health and dated runtime evidence verified",
+    "result": "health inspected; fresh runtime pending",
     "equipment_access": false
   },
   "current_run_health": {
-    "inspected_revision": "1fc79043d63a23fd47d72c9f6be7b0fa31c76da3",
+    "inspected_revision": "5a899a6e8d3e90134c6154224a1290f18fe030f2",
     "latest_completed_ci": "success",
-    "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50568023349",
-      "publication_commit": "b4e4c6491e2b2f327d045f3f3d87e17fef5dafdc",
-      "runtime_blob": "5c6226c1ed76990095227352cf8b6708be889595",
-      "checked_at": "2026-12-20T02:01:41.979530+00:00",
-      "product_tests": 39,
-      "harness_tests": 17,
-      "result": "success",
-      "status": "checked_no_change",
-      "engineering_fresh": true,
-      "exact_commit_bytes_verified": true
-    }
+    "runtime_followup": "pending dispatch"
   }
 }
