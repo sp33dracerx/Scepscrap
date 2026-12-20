@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T20:06:33.484Z",
+  "checked_at": "2026-12-20T21:08:49.438Z",
   "status": "checked_no_change",
-  "inspected_revision": "9f29058ac302ce895a44d0546dede10298443eac",
+  "inspected_revision": "42304d83005f6d7de53fe110432c5604eb28ad6d",
   "execution": "engineering",
   "checks": [
     {
       "name": "owned repository health",
-      "result": "Fresh owned nonarchived head, applicable instructions/state, assigned issues0 and latest passing CI inspected"
+      "result": "Fresh owned nonarchived head/instructions/state inspected; assigned issues0 and latest completed CI passed"
     },
     {
-      "name": "actual checks",
-      "result": "Head, CI and prior runtime report inspected with original execution timestamp. No local product rerun or new deployed execution claimed this run."
+      "name": "actual engineering checks",
+      "result": "Repository head, instructions, CI and prior runtime timestamp inspected; no local product rerun claimed"
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Repository health only; no source-data refresh or measurement claim."
+    "description": "Repository health only; no upstream data refresh"
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
@@ -294,41 +294,42 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
     "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
     "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
-    "runtime_followup": "Prior report inspected at its original execution time; no new runtime requested"
+    "runtime_followup": "Fresh deployed verification pending; retained report refers to original execution"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Recheck repository head, product CI and hourly report while preserving its existing domain backlog.",
+  "next_task": "Recheck repository head, product CI and hourly runtime report while preserving existing domain backlog.",
   "lessons": [
     "Engineering checked_at is distinct from actual runtime and upstream timestamps"
   ],
   "task_graph": {
     "completed": [
-      "fresh head instructions and durable checkpoint",
-      "passing CI and prior runtime original timestamp inspected"
+      "fresh head/instructions/state and passing CI inspected"
     ],
-    "pending": [],
+    "pending": [
+      "fresh deployed checks and report verification"
+    ],
     "blocked": [],
-    "next": "Recheck repository head, product CI and hourly report while preserving its existing domain backlog."
+    "next": "Recheck repository head, product CI and hourly runtime report while preserving existing domain backlog."
   },
   "attempts": {
     "implementation": 0,
-    "connector_write": "One capability probe403; no repeated denied writes",
-    "publication": "Authorized signed-in browser, narrow guarded changes and completed navigation"
+    "connector": "One capability probe403; no repeated denied writes",
+    "publication": "Authorized signed-in browser fallback; guarded narrow edits and completed destinations"
   },
   "current_run": {
-    "scope": "Owned repository health and heartbeat",
+    "scope": "Assigned repository health",
     "local_product_tests": null,
     "local_harness_tests": null,
     "fetched_tests": null,
-    "result": "Passing existing CI and runtime report inspected; no new execution claimed",
+    "result": "Engineering checks verified; fresh deployed followup pending",
     "equipment_access": false
   },
   "current_run_health": {
-    "assigned": "Three owned repositories inspected; no assigned open issue or latest CI failure",
-    "other_owners": "MCP19:26UTC partial checkpoint inspected; queue checkpoint stale under existing issue1; no other-owner changes",
+    "assigned": "Three owned repositories inspected with passing CI",
+    "other_owners": "MCP20:23UTC partial checkpoint inspected; queue checkpoint stale under existing issue1. No other-owner edits.",
     "other_owner_paths_modified": false
   }
 }
