@@ -32,7 +32,8 @@ def parts(value):
 def inventory(html, base_url, *, reject_query=False):
     if type(reject_query) is not bool:
         raise ValueError('reject_query must be boolean')
-    if not isinstance(html, str) or len(html.encode('utf-8')) > MAX_BYTES:
+    if (not isinstance(html, str) or len(html) > MAX_BYTES
+            or len(html.encode('utf-8')) > MAX_BYTES):
         raise ValueError('HTML must be text at most 1 MiB UTF-8')
     base, origin = parts(base_url)
     if '?' in base_url or '#' in base_url:
