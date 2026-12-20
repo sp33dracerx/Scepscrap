@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T09:15:23.617Z",
+  "checked_at": "2026-12-20T10:16:52.271Z",
   "status": "checked_no_change",
-  "inspected_revision": "5102d7e4968109438925adaa82aa86bf786c62af",
-  "execution": "Engineering health inspection; prior runtime executions retain original timestamps",
+  "inspected_revision": "518aab9c2d79ba4306b64047a798925cc9155a48",
+  "execution": "Engineering repository health inspection; prior execution timestamps retained",
   "checks": [
     {
-      "name": "repository health",
-      "result": "owned nonarchived; assigned issues0; latest completed CI success; applicable instructions recovered"
+      "name": "fresh ownership instructions heads issues completed CI",
+      "result": "owned nonarchived; assigned issues0 at inspection; latest completed CI success; other-owner files untouched"
     },
     {
-      "name": "local checks",
-      "result": "domain suite not rerun; no domain code changes"
+      "name": "local verification",
+      "result": "product suite not rerun; no domain code changes"
     },
     {
-      "name": "public verification",
-      "result": "prior deployed report observed with original timestamp; no new execution or upstream freshness claimed"
+      "name": "publication",
+      "result": "current runtime report observed with its original timestamp; no upstream refresh claim"
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Repository health only; no upstream data/source refresh"
+    "description": "Local diagnostic behavior and repository health only; no new external technical claim or upstream data refresh"
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -306,7 +306,7 @@
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Rotate to workbook maintenance: audit default output diagnostics and path handling against synthetic unreadable/invalid workbook inputs, reproduce any concrete disclosure or validation defect before a bounded correction, and preserve immutable source/no-clobber behavior. No COM/template/live equipment claims.",
+  "next_task": "Rotate to offline service operations: inspect existing work_orders.py and maintenance_due.py, identify and reproduce a concrete history/status consistency gap using synthetic records, then implement one bounded correction with actual CLI checks; preserve explicit unknowns and no dispatch/equipment writes.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts.",
@@ -318,31 +318,32 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh heads instructions CI and runtime report age inspection"
+      "fresh instructions heads ownership issues CI runtime-age inspection"
     ],
     "blocked": [],
-    "pending": [],
-    "next": "Rotate to workbook maintenance: audit default output diagnostics and path handling against synthetic unreadable/invalid workbook inputs, reproduce any concrete disclosure or validation defect before a bounded correction, and preserve immutable source/no-clobber behavior. No COM/template/live equipment claims."
+    "pending": [
+      "deployed runtime refresh verification"
+    ],
+    "next": "Rotate to offline service operations: inspect existing work_orders.py and maintenance_due.py, identify and reproduce a concrete history/status consistency gap using synthetic records, then implement one bounded correction with actual CLI checks; preserve explicit unknowns and no dispatch/equipment writes."
   },
   "attempts": {
     "implementation": 0,
     "connector_probe": "403 once; no retry",
-    "test_publication": null
+    "verification": null,
+    "browser_navigation": "await actual branch URL before editing; no unintended main test edits"
   },
   "current_run": {
-    "scope": "repository health",
+    "scope": "repository health and continuation",
     "local_product_tests": 0,
     "local_harness_tests": 0,
-    "independent_fetched_tests": 0,
     "result": "health inspected",
     "equipment_access": false
   },
   "current_run_health": {
-    "inspected_revision": "5102d7e4968109438925adaa82aa86bf786c62af",
+    "inspected_revision": "518aab9c2d79ba4306b64047a798925cc9155a48",
     "latest_completed_ci": "success",
-    "runtime_observed_checked_at": "2026-12-20T08:28:40.396273+00:00",
-    "runtime_note": "Observed existing report; original execution time retained",
+    "runtime_followup": "pending refresh and verification",
     "coordination_issue": "https://github.com/sp33dracerx/ercot-queue-explorer/issues/1",
-    "coordination_status": "open; no duplicate issue or other-owner file edits"
+    "coordination_status": "existing open issue; no duplicate or other-owner file edits"
   }
 }
