@@ -1,3 +1,15 @@
+## Current continuation: fixed CLI runtime diagnostics
+
+Confirmed cert_links.py runtime disclosures using synthetic fixtures: invalid-port exception echoed supplied port marker; missing-file error echoed filename; invalid UTF-8 diagnostic exposed offending byte. Replaced raw parser.error(str(exc)) with parser.exit(2, fixed message). Handled OSError/ValueError runtime failures now emit exactly error: invalid or unreadable HTML input plus newline, with exit2 and no JSON. API exceptions, successful default/strict-query JSON, input bytes, argparse usage/help remain unchanged. This is not generalized argument/log/report redaction; unexpected programming/output errors are outside this change.
+
+Acceptance: two new methods failed before; four new methods pass after. All47 product and17 harness tests passed. Actual CLI covers read/decode/limit/base failures, directory/missing file, fixed stderr, immutable input, both success modes and usage/help. Public sourceffd77245198ccdc31f76bff8992eefd40210e9a5/testf432df503f8e1969170178f435aea4d1bc6da8ce match checked local bytes. Hosted CI50594522754 ran47 successfully; deployed exact-commit receipts recorded separately in engineering-status.json.
+
+Graph: fresh heads/instructions/health -> synthetic disclosure reproduction -> narrow original error-format correction -> local47/17 -> public byte/hosted47 -> deployed report. Original MIT stdlib; no dependencies/options/workflows/shared-pin changes, copied third-party material or private artifacts. Existing source ledger retained; purely local behavior correction with no new external API/protocol claim or upstream source/data refresh. Connector403 once; authorized browser fallback. Other-owner paths untouched.
+
+Lesson: runtime errors should not format raw OS/decoder/URL exceptions into user-facing logs; successful reports and argument usage errors retain their own disclosure scope.
+
+Exact next substantive task: Verify official SNMP OBJECT IDENTIFIER numeric arc constraints from primary RFC sources, then add an original bounded offline canonical dotted-decimal OID validator with strict syntax/range/length checks and synthetic boundary/actual CLI tests. No BER packet parser, network discovery, authentication, device writes or vendor compatibility claim. No SNMP module was found in the inspected toolkit tree.
+
 ## Current continuation: HTML input/output resource audit
 
 Audit complete: existing1MiB UTF-8,10000-anchor and2048-character resolved-URL caps bound accepted data. Unique candidate count cannot exceed anchor count; no output-quota defect was demonstrated. Output may amplify relative to input and is not limited to1MiB. Found avoidable API allocation: oversized character strings were UTF-8 encoded before their size rejection. Added early len(html)>MAX_BYTES check before the unchanged byte check. Ordinary accepted input/result schema and CLI behavior remain unchanged. No memory/CPU sandbox or arbitrary-Python-object safety claim.
