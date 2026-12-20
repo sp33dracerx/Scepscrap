@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T00:12:51.406Z",
+  "checked_at": "2026-12-20T00:15:34.285Z",
   "status": "checked_no_change",
-  "inspected_revision": "107a82b9e5a3f32f6fe5d3f158df5a95fc6c121e",
+  "inspected_revision": "5578edc0287e8006208bcfdd9e8f07e62c9b1113",
   "execution": "Engineering research/implementation and repository inspection; deployed Actions evidence separate",
   "checks": [
     {
@@ -12,6 +12,11 @@
     {
       "name": "source freshness",
       "result": "no market measurements fetched or republished; original synthetic data only"
+    },
+    {
+      "name": "fresh deployed behavior and exact-commit runtime bytes",
+      "result": "passed 39 product/17 harness; fresh engineering checkpoint consumed",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50558119057"
     }
   ],
   "source_freshness": {
@@ -229,10 +234,10 @@
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50547177175",
-      "publication_commit": "d1da1e621291014939088285727577adfa5bb102",
-      "runtime_blob": "ce9afd113a791f249112661b16d575af76b54ba6",
-      "checked_at": "2026-12-19T22:21:07.725468+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50558119057",
+      "publication_commit": "5578edc0287e8006208bcfdd9e8f07e62c9b1113",
+      "runtime_blob": "87abb47378543c6def7f845b83924640c9b1df8f",
+      "checked_at": "2026-12-20T00:14:14.180245+00:00",
       "product_tests": 39,
       "harness_tests": 17,
       "result": "success",
@@ -261,12 +266,12 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh owned state/instructions/issues/CI"
+      "fresh owned state/instructions/issues/CI",
+      "three assigned checkpoints published and inspected",
+      "fresh deployed product/harness and exact-commit runtime receipts verified"
     ],
     "blocked": [],
-    "pending": [
-      "fresh deployed behavior/publication receipt"
-    ],
+    "pending": [],
     "next": "Add optional declared UTC start/end window validation and per-node missing-hour counts to hourly_prices.py. Require exact hourly boundaries, bounded windows and synthetic gap/outside-window/CLI tests; do not infer full market coverage or timestamp authenticity. Resume MISO integration only after authorized schema/sample access and reuse terms are established."
   },
   "attempts": {
@@ -286,6 +291,17 @@
     "inspected_revision": "107a82b9e5a3f32f6fe5d3f158df5a95fc6c121e",
     "latest_completed_ci": "success",
     "other_owner_paths": "untouched",
-    "runtime": "prior dated receipt retained; fresh deployed verification pending"
+    "runtime": {
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50558119057",
+      "publication_commit": "5578edc0287e8006208bcfdd9e8f07e62c9b1113",
+      "runtime_blob": "87abb47378543c6def7f845b83924640c9b1df8f",
+      "checked_at": "2026-12-20T00:14:14.180245+00:00",
+      "product_tests": 39,
+      "harness_tests": 17,
+      "result": "success",
+      "status": "checked_no_change",
+      "engineering_fresh": true,
+      "exact_commit_bytes_verified": true
+    }
   }
 }
