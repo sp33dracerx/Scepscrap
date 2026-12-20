@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T07:07:53.468Z",
+  "checked_at": "2026-12-20T07:09:44.345Z",
   "status": "changed_verified",
   "inspected_revision": "8a147fa7473274763f965176b5bc065b5c35211e",
   "execution": "Engineering synthetic diagnostic audit and independent hosted verification; Actions execution recorded separately",
@@ -21,6 +21,12 @@
     {
       "name": "license dependencies privacy source review",
       "result": "original MIT stdlib narrow error-format change and synthetic fixtures; no new dependencies/shared-pin/workflow changes; no source/data refresh"
+    },
+    {
+      "name": "fresh deployed47/17 and exact-commit report bytes",
+      "result": "passed; fresh changed_verified engineering; overall checked_no_change",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594813748",
+      "executed_at": "2026-12-20T07:09:10.058853+00:00"
     }
   ],
   "source_freshness": {
@@ -269,21 +275,35 @@
       "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
       "contract": "handled OSError/ValueError runtime input failures exit2 with fixed message and no JSON; successful output/API/argparse usage preserved",
       "limits": "no redaction of successful reports, argument usage errors, shell history or unexpected programming errors",
-      "source_ledger": "existing README primary ledger retained; pure local error formatting, no new external claim"
+      "source_ledger": "existing README primary ledger retained; pure local error formatting, no new external claim",
+      "runtime": {
+        "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594813748",
+        "publication_commit": "dca4c6c108023fed02a6caf3d8a27a1cd33dc9a0",
+        "runtime_blob": "2688486a33bf5277570f21b0dcce327468522289",
+        "checked_at": "2026-12-20T07:09:10.058853+00:00",
+        "product_tests": 47,
+        "harness_tests": 17,
+        "result": "success",
+        "status": "checked_no_change",
+        "engineering_fresh": true,
+        "engineering_age_seconds": 76.590853,
+        "exact_commit_bytes_verified": true
+      }
     }
   },
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50584973895",
-      "publication_commit": "15819516bed240b8554cb34d4c830971ddddf0db",
-      "runtime_blob": "b927fd6359b4c1e0ff4ce42805ffcd41dfa4e35f",
-      "checked_at": "2026-12-20T05:15:53.685043+00:00",
-      "status": "checked_no_change",
-      "product_tests": 43,
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594813748",
+      "publication_commit": "dca4c6c108023fed02a6caf3d8a27a1cd33dc9a0",
+      "runtime_blob": "2688486a33bf5277570f21b0dcce327468522289",
+      "checked_at": "2026-12-20T07:09:10.058853+00:00",
+      "product_tests": 47,
       "harness_tests": 17,
       "result": "success",
+      "status": "checked_no_change",
       "engineering_fresh": true,
+      "engineering_age_seconds": 76.590853,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "8a147fa7473274763f965176b5bc065b5c35211e",
@@ -291,7 +311,7 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
     "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
     "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
-    "runtime_followup": "pending fresh47 deployed report; previous receipt remains dated"
+    "runtime_followup": "completed verified"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -312,12 +332,11 @@
       "fresh state health",
       "two failing diagnostic regressions",
       "local47/17 CLI0/2",
-      "public bytes hosted47"
+      "public bytes hosted47",
+      "deployed47/17 and exact-commit report bytes verified"
     ],
     "blocked": [],
-    "pending": [
-      "fresh deployed47 and exact-commit runtime bytes"
-    ],
+    "pending": [],
     "next": "Verify official SNMP OBJECT IDENTIFIER numeric arc constraints from primary RFC sources, then add an original bounded offline canonical dotted-decimal OID validator with strict syntax/range/length checks and synthetic boundary/actual CLI tests. No BER packet parser, network discovery, authentication, device writes or vendor compatibility claim. No SNMP module was found in the inspected toolkit tree."
   },
   "attempts": {
@@ -329,12 +348,25 @@
     "scope": "fixed CLI runtime diagnostics",
     "local_product_tests": 47,
     "local_harness_tests": 17,
-    "result": "local and hosted passed",
+    "result": "local hosted and deployed checks passed",
     "equipment_access": false
   },
   "current_run_health": {
     "inspected_revision": "8a147fa7473274763f965176b5bc065b5c35211e",
     "latest_completed_ci": "success",
-    "runtime_followup": "pending fresh47"
+    "runtime_followup": "completed verified",
+    "runtime": {
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594813748",
+      "publication_commit": "dca4c6c108023fed02a6caf3d8a27a1cd33dc9a0",
+      "runtime_blob": "2688486a33bf5277570f21b0dcce327468522289",
+      "checked_at": "2026-12-20T07:09:10.058853+00:00",
+      "product_tests": 47,
+      "harness_tests": 17,
+      "result": "success",
+      "status": "checked_no_change",
+      "engineering_fresh": true,
+      "engineering_age_seconds": 76.590853,
+      "exact_commit_bytes_verified": true
+    }
   }
 }
