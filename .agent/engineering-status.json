@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T22:08:23.254Z",
+  "checked_at": "2026-12-20T23:08:08.505Z",
   "status": "checked_no_change",
-  "inspected_revision": "97257f4c0aa75fc5cd331dbde19ceabf6da3b95a",
+  "inspected_revision": "c26c4e8260dcd4679bcfa05a3a6d1d40d688a25d",
   "execution": "engineering",
   "checks": [
     {
@@ -11,14 +11,14 @@
     },
     {
       "name": "actual engineering checks",
-      "result": "Current head/instructions/CI and prior runtime report original timestamp inspected; no local product rerun or new deployed execution claimed"
+      "result": "Head/instructions/CI and original runtime timestamp inspected; no local product rerun claimed. Fresh deployed followup pending."
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Repository health only; no domain measurement/source refresh"
+    "description": "Repository health only; no domain source-data refresh"
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
@@ -294,40 +294,42 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
     "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
     "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
-    "runtime_followup": "Prior report inspected at original timestamp; no new runtime requested"
+    "runtime_followup": "Fresh deployed verification pending; retained receipt refers to original execution"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Recheck owned repository head, product CI and hourly report, preserving existing domain backlog.",
+  "next_task": "Recheck owned head, product CI and hourly runtime report while preserving existing domain backlog.",
   "lessons": [
     "Engineering checked_at is distinct from actual runtime and upstream timestamps"
   ],
   "task_graph": {
     "completed": [
-      "fresh owned head instructions CI and original runtime timestamp inspected"
+      "fresh owned heads instructions health and prior report original timestamp"
     ],
-    "pending": [],
+    "pending": [
+      "fresh deployed checks and exact publication report verification"
+    ],
     "blocked": [],
-    "next": "Recheck owned repository head, product CI and hourly report, preserving existing domain backlog."
+    "next": "Recheck owned head, product CI and hourly runtime report while preserving existing domain backlog."
   },
   "attempts": {
     "implementation": 0,
     "connector": "One capability probe403; no repeated denied writes",
-    "publication": "Authorized signed-in browser heartbeat"
+    "publication": "Authorized signed-in browser, guarded narrow edits and completed commit destinations"
   },
   "current_run": {
     "scope": "Assigned repository health",
     "local_product_tests": null,
     "local_harness_tests": null,
     "fetched_tests": null,
-    "result": "Read-only health checks, no new product execution claimed",
+    "result": "Fresh repository health inspected; deployed followup pending",
     "equipment_access": false
   },
   "current_run_health": {
-    "assigned": "Three owned repositories inspected, no open assigned issues or latest CI failures",
-    "other_owners": "MCP21:27UTC partial checkpoint inspected; queue checkpoint stale under existing issue1; no other-owner edits",
+    "assigned": "Three owned repositories inspected; no assigned open issues or latest CI failures",
+    "other_owners": "MCP22:22UTC partial checkpoint inspected; queue checkpoint stale under existing issue1; no duplicate issue or other-owner edit",
     "other_owner_paths_modified": false
   }
 }
