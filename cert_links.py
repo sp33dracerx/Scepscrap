@@ -116,8 +116,8 @@ def main():
         if len(data) > MAX_BYTES:
             raise ValueError('HTML exceeds 1 MiB')
         result = inventory(data.decode('utf-8'), args.base_url, reject_query=args.reject_query)
-    except (OSError, ValueError) as exc:
-        parser.error(str(exc))
+    except (OSError, ValueError):
+        parser.exit(2, 'error: invalid or unreadable HTML input\n')
     print(json.dumps(result, indent=2))
 
 
