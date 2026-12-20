@@ -1,28 +1,33 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T06:10:31.066Z",
-  "status": "checked_no_change",
-  "inspected_revision": "cd3ddf6d6ad5d9c8263c7a7ed813f97ebca63fe9",
-  "execution": "Engineering repository health inspection; Actions checks retain actual execution times",
+  "checked_at": "2026-12-20T07:07:53.468Z",
+  "status": "changed_verified",
+  "inspected_revision": "8a147fa7473274763f965176b5bc065b5c35211e",
+  "execution": "Engineering synthetic diagnostic audit and independent hosted verification; Actions execution recorded separately",
   "checks": [
     {
-      "name": "fresh ownership instructions heads issues completed CI",
-      "result": "owned nonarchived; applicable instructions read; assigned issues0; latest completed CI pass"
+      "name": "fresh owned heads instructions issues completed CI",
+      "result": "five owned nonarchived heads inspected; assigned issues0; latest completed CI pass; other-owner paths untouched"
     },
     {
-      "name": "runtime freshness",
-      "result": "inventory report05:15UTC inspected and remains recent; no new inventory suite claimed"
+      "name": "synthetic disclosure regressions and local checks",
+      "result": "two methods failed before; four new methods;47 product/17 harness passed; missing filename/port/decode disclosure reproduced; actual CLI0/2 and immutable input"
     },
     {
-      "name": "local product execution",
-      "result": "not rerun in this engineering inspection; no domain-source refresh"
+      "name": "public source/test bytes and hosted CI",
+      "result": "exact checked hashes match; hosted47 pass",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754"
+    },
+    {
+      "name": "license dependencies privacy source review",
+      "result": "original MIT stdlib narrow error-format change and synthetic fixtures; no new dependencies/shared-pin/workflow changes; no source/data refresh"
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Repository health only; no upstream technical source/data refresh"
+    "description": "Synthetic local diagnostics and repository health; no upstream technical source/data refresh"
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -253,6 +258,18 @@
         "engineering_fresh": true,
         "exact_commit_bytes_verified": true
       }
+    },
+    "cli_diagnostics": {
+      "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
+      "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
+      "local_tests": 47,
+      "harness_tests": 17,
+      "new_methods": 4,
+      "failed_before_methods": 2,
+      "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
+      "contract": "handled OSError/ValueError runtime input failures exit2 with fixed message and no JSON; successful output/API/argparse usage preserved",
+      "limits": "no redaction of successful reports, argument usage errors, shell history or unexpected programming errors",
+      "source_ledger": "existing README primary ledger retained; pure local error formatting, no new external claim"
     }
   },
   "publication": {
@@ -269,62 +286,55 @@
       "engineering_fresh": true,
       "exact_commit_bytes_verified": true
     },
-    "source_commit": "7b7ac13e7552c561a33ced0479712027877f4bdb",
-    "test_commit": "7b7ac13e7552c561a33ced0479712027877f4bdb",
-    "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50584727361",
-    "source_blob": "386fa40a1a52bb589ae7ded9c79644141fc19323",
-    "test_blob": "657bb9c3b77cf34e16f74636bc366997915316b0",
-    "runtime_followup": "completed verified"
+    "source_commit": "8a147fa7473274763f965176b5bc065b5c35211e",
+    "test_commit": "8a147fa7473274763f965176b5bc065b5c35211e",
+    "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
+    "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
+    "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
+    "runtime_followup": "pending fresh47 deployed report; previous receipt remains dated"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Reproduce whether cert_links.py CLI runtime input/read errors expose input fragments or filesystem paths using synthetic invalid UTF-8 and missing-file fixtures. If confirmed, replace raw runtime exception text with a fixed diagnostic, preserving argparse usage errors, API behavior, exit2/no partial JSON and immutable inputs; add actual CLI regressions.",
+  "next_task": "Verify official SNMP OBJECT IDENTIFIER numeric arc constraints from primary RFC sources, then add an original bounded offline canonical dotted-decimal OID validator with strict syntax/range/length checks and synthetic boundary/actual CLI tests. No BER packet parser, network discovery, authentication, device writes or vendor compatibility claim. No SNMP module was found in the inspected toolkit tree.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts.",
     "Canonical envelope/base64 syntax cannot establish certificate content or trust; disclose the stricter parsing subset.",
     "Local product verification and timestamped deployed evidence remain separate.",
     "Passing fixture inventory checks do not establish certificate trust or a live integration.",
-    "Reject obviously oversized character strings before allocating encoded copies; finite acceptance bounds are not a hostile-resource sandbox."
+    "Reject obviously oversized character strings before allocating encoded copies; finite acceptance bounds are not a hostile-resource sandbox.",
+    "Raw runtime OS/decoder/URL exceptions may expose input details; fixed diagnostics have a narrower scope than general output or usage redaction."
   ],
   "task_graph": {
     "completed": [
-      "fresh health and runtime age inspection"
+      "fresh state health",
+      "two failing diagnostic regressions",
+      "local47/17 CLI0/2",
+      "public bytes hosted47"
     ],
     "blocked": [],
-    "pending": [],
-    "next": "Reproduce whether cert_links.py CLI runtime input/read errors expose input fragments or filesystem paths using synthetic invalid UTF-8 and missing-file fixtures. If confirmed, replace raw runtime exception text with a fixed diagnostic, preserving argparse usage errors, API behavior, exit2/no partial JSON and immutable inputs; add actual CLI regressions."
+    "pending": [
+      "fresh deployed47 and exact-commit runtime bytes"
+    ],
+    "next": "Verify official SNMP OBJECT IDENTIFIER numeric arc constraints from primary RFC sources, then add an original bounded offline canonical dotted-decimal OID validator with strict syntax/range/length checks and synthetic boundary/actual CLI tests. No BER packet parser, network discovery, authentication, device writes or vendor compatibility claim. No SNMP module was found in the inspected toolkit tree."
   },
   "attempts": {
     "implementation": 1,
-    "restore": "missing workspace directory corrected then exact files restored",
     "connector_probe": "403 once; no retry",
     "browser_publication": 1
   },
   "current_run": {
-    "scope": "health coordination",
-    "local_product_tests": 0,
-    "local_harness_tests": 0,
-    "result": "health inspected",
+    "scope": "fixed CLI runtime diagnostics",
+    "local_product_tests": 47,
+    "local_harness_tests": 17,
+    "result": "local and hosted passed",
     "equipment_access": false
   },
   "current_run_health": {
-    "inspected_revision": "cd3ddf6d6ad5d9c8263c7a7ed813f97ebca63fe9",
+    "inspected_revision": "8a147fa7473274763f965176b5bc065b5c35211e",
     "latest_completed_ci": "success",
-    "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50584973895",
-      "publication_commit": "15819516bed240b8554cb34d4c830971ddddf0db",
-      "runtime_blob": "b927fd6359b4c1e0ff4ce42805ffcd41dfa4e35f",
-      "checked_at": "2026-12-20T05:15:53.685043+00:00",
-      "status": "checked_no_change",
-      "product_tests": 43,
-      "harness_tests": 17,
-      "result": "success",
-      "engineering_fresh": true,
-      "exact_commit_bytes_verified": true
-    },
-    "runtime_followup": "prior receipt remains dated"
+    "runtime_followup": "pending fresh47"
   }
 }
