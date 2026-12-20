@@ -1,27 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T03:15:27.445Z",
+  "checked_at": "2026-12-20T04:13:15.686Z",
   "status": "checked_no_change",
-  "inspected_revision": "5a899a6e8d3e90134c6154224a1290f18fe030f2",
-  "execution": "Engineering repository health inspection; Actions evidence retains its original execution time",
+  "inspected_revision": "d655adbcc68518f2464b7016df8f170bd6f58b2c",
+  "execution": "Engineering health inspection; domain product tests not rerun here; Actions evidence retains original time",
   "checks": [
     {
-      "name": "fresh ownership instructions head issues and CI",
-      "result": "owned nonarchived; instructions read; open issues0; latest completed CI success"
+      "name": "fresh ownership head instructions issues and CI",
+      "result": "owned nonarchived; assigned issues0; latest completed CI pass; other-owner paths untouched"
     },
     {
-      "name": "runtime freshness",
-      "result": "prior runtime retains original checked_at; dispatch fresh runtime after checkpoint publication"
+      "name": "runtime observation",
+      "result": "prior verified runtime retains actual checked_at around03:14UTC and remains under two hours old; no new product execution claimed"
     },
     {
-      "name": "local product execution",
-      "result": "not rerun in this engineering inspection; no domain-source refresh"
-    },
-    {
-      "name": "fresh deployed behavior and exact-commit report bytes",
-      "result": "39 product/17 harness passed; domain checkpoint fresh; overall checked_no_change",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50574474692",
-      "executed_at": "2026-12-20T03:14:17.301050+00:00"
+      "name": "shared harness",
+      "result": "17 rejection tests passed in toolkit this run; no harness/workflow pin changes"
     }
   ],
   "source_freshness": {
@@ -261,7 +255,7 @@
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Audit offline link-inventory input and output resource bounds with synthetic fixtures; preserve deterministic URL resolution and no-fetch behavior. Toolkit next capability is tracked in its own handoff.",
+  "next_task": "Audit Scepscrap candidate-output and input resource bounds against its current implementation, reproduce any demonstrated boundary failure with synthetic HTML and actual CLI, then implement one bounded correction while preserving deterministic resolution and no-fetch behavior. If no defect is demonstrated, retain checked_no_change and select the next documented backlog node.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts.",
@@ -271,28 +265,27 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh ownership head instructions issues CI inspection",
-      "dated deployed39/17 and exact-commit runtime bytes verified"
+      "fresh health inspection",
+      "prior runtime freshness inspected"
     ],
     "blocked": [],
     "pending": [],
-    "next": "Audit offline link-inventory input and output resource bounds with synthetic fixtures; preserve deterministic URL resolution and no-fetch behavior. Toolkit next capability is tracked in its own handoff."
+    "next": "Audit Scepscrap candidate-output and input resource bounds against its current implementation, reproduce any demonstrated boundary failure with synthetic HTML and actual CLI, then implement one bounded correction while preserving deterministic resolution and no-fetch behavior. If no defect is demonstrated, retain checked_no_change and select the next documented backlog node."
   },
   "attempts": {
     "health_inspection": 1,
     "browser_checkpoint": 1
   },
   "current_run": {
-    "scope": "repository health",
+    "scope": "health and continuation coordination",
     "local_product_tests": 0,
     "local_harness_tests": 0,
-    "result": "health inspected and separate deployed checks passed",
+    "result": "health inspected",
     "equipment_access": false
   },
   "current_run_health": {
-    "inspected_revision": "5a899a6e8d3e90134c6154224a1290f18fe030f2",
+    "inspected_revision": "d655adbcc68518f2464b7016df8f170bd6f58b2c",
     "latest_completed_ci": "success",
-    "runtime_followup": "pending dispatch",
     "runtime": {
       "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50574474692",
       "publication_commit": "6f332f50158fbb6c1de900fd5a099dbbee7900de",
