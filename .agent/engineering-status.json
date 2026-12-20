@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T13:18:00.576Z",
+  "checked_at": "2026-12-20T13:20:54.197Z",
   "status": "checked_no_change",
   "inspected_revision": "3633903efff7633bb65143aa861f28b3069fa3fa",
   "execution": "Engineering repository health inspection; deployed runtime evidence retains actual execution timestamps",
@@ -16,6 +16,10 @@
     {
       "name": "publication",
       "result": "Fresh engineering checkpoint; deployed follow-up pending"
+    },
+    {
+      "name": "deployed verification",
+      "result": "47 product and 17 harness passed; runtime JSON fetched at exact publication commit; engineering checkpoint fresh"
     }
   ],
   "source_freshness": {
@@ -25,7 +29,7 @@
     "description": "Offline repository health only; no live upstream measurements or domain-source refresh"
   },
   "evidence": {
-    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
+    "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
     "inventory": {
       "verified_commit": "db5572eeaa746e59f38a64c899bc6ba05739785d",
       "blobs": {
@@ -171,19 +175,17 @@
       "runtime_checked_at": "2026-12-17T06:13:47.598966+00:00"
     },
     "current_runtime_verification": {
-      "execution": "github_actions",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50274362770",
-      "result": "success",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
+      "publication_commit": "3c010a02eb6515f61830347962d5c474b6ec122c",
+      "runtime_blob": "60e1e8b4123eca0155b59d3186e2e277a366c0ba",
+      "checked_at": "2026-12-20T13:19:30.694053+00:00",
+      "status": "checked_no_change",
+      "product_tests": 47,
       "harness_tests": 17,
-      "product_tests": 27,
-      "product_exit_code": 0,
-      "checked_at": "2026-12-18T10:17:08.631836+00:00",
-      "publication_receipt": "https://github.com/sp33dracerx/Scepscrap/commit/a2f7e8f583ba257a926ac1bd45d82cadec821ded",
-      "runtime_blob": "fa7e8a3df7f6de84f02060959627a09a4832b26a",
-      "receipt_bytes_verified": true,
+      "result": "success",
       "engineering_fresh": true,
-      "overall_status": "checked_no_change",
-      "remaining_gap": null
+      "engineering_age_seconds": 90.118053,
+      "exact_commit_bytes_verified": true
     },
     "pipe_loss_runtime": {
       "run": 50293531152,
@@ -283,16 +285,16 @@
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50623407710",
-      "publication_commit": "265e876bec414600dbc5e0531b952d2f9c6c954f",
-      "runtime_blob": "e5d774fc72a0801f9598d02590ce28630c8c5aec",
-      "checked_at": "2026-12-20T12:11:46.935955+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
+      "publication_commit": "3c010a02eb6515f61830347962d5c474b6ec122c",
+      "runtime_blob": "60e1e8b4123eca0155b59d3186e2e277a366c0ba",
+      "checked_at": "2026-12-20T13:19:30.694053+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
       "result": "success",
       "engineering_fresh": true,
-      "engineering_age_seconds": 81.627955,
+      "engineering_age_seconds": 90.118053,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "8a147fa7473274763f965176b5bc065b5c35211e",
@@ -300,7 +302,7 @@
     "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
     "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
     "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
-    "runtime_followup": "pending actual execution"
+    "runtime_followup": "completed verified"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -312,12 +314,11 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh heads instructions CI and runtime-age inspection"
+      "fresh heads instructions CI and runtime-age inspection",
+      "deployed product/17 harness pass and exact publication-commit runtime report bytes verified"
     ],
     "blocked": [],
-    "pending": [
-      "deployed runtime follow-up"
-    ],
+    "pending": [],
     "next": "Audit thermal_buffer.py energy-balance and runtime arithmetic using independent synthetic balances and extreme finite inputs. Reproduce a concrete defect before one bounded correction; retain explicit fluid/model assumptions and no equipment guarantees."
   },
   "attempts": {
@@ -331,7 +332,7 @@
     "local_product_tests": 0,
     "local_harness_tests": 0,
     "independent_fetched_tests": 0,
-    "result": "Heads, instructions, CI and original runtime timestamps inspected; fresh deployed report pending",
+    "result": "Health inspected and deployed product/17 harness passed; exact publication-commit runtime report bytes verified",
     "equipment_access": false
   },
   "current_run_health": {
