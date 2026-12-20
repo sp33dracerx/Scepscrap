@@ -1,39 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T05:16:27.434Z",
-  "status": "changed_verified",
-  "inspected_revision": "7b7ac13e7552c561a33ced0479712027877f4bdb",
-  "execution": "Engineering local inventory audit and independent hosted verification; Actions execution retained separately",
+  "checked_at": "2026-12-20T06:10:31.066Z",
+  "status": "checked_no_change",
+  "inspected_revision": "cd3ddf6d6ad5d9c8263c7a7ed813f97ebca63fe9",
+  "execution": "Engineering repository health inspection; Actions checks retain actual execution times",
   "checks": [
     {
-      "name": "fresh owned heads instructions issues and CI",
-      "result": "five owned nonarchived heads inspected; assigned issues0; latest completed CI success; other-owner paths untouched"
+      "name": "fresh ownership instructions heads issues completed CI",
+      "result": "owned nonarchived; applicable instructions read; assigned issues0; latest completed CI pass"
     },
     {
-      "name": "local product harness actual CLI",
-      "result": "baseline39 pass; one encoding regression failed before;43 product/17 harness pass after; actual CLI0/2 and immutable sources"
+      "name": "runtime freshness",
+      "result": "inventory report05:15UTC inspected and remains recent; no new inventory suite claimed"
     },
     {
-      "name": "public source/test bytes and hosted CI",
-      "result": "exact hashes match checked bytes; hosted43 pass",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50584727361"
-    },
-    {
-      "name": "license dependencies privacy and source freshness",
-      "result": "original MIT stdlib narrow delta and synthetic fixtures reviewed; no dependencies/shared-pin/workflow changes or external source/data refresh"
-    },
-    {
-      "name": "fresh deployed product/harness and exact-commit report bytes",
-      "result": "43 product/17 harness pass; domain fresh; overall checked_no_change",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50584973895",
-      "executed_at": "2026-12-20T05:15:53.685043+00:00"
+      "name": "local product execution",
+      "result": "not rerun in this engineering inspection; no domain-source refresh"
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Local audit and synthetic data only; no external-source refresh or device measurements"
+    "description": "Repository health only; no upstream technical source/data refresh"
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/49906310608",
@@ -291,7 +280,7 @@
     "Strict original envelope subset, not RFC parser conformance",
     "No ASN.1/X509/signature/date/chain/trust/enrollment or live fetching; not a hostile resource sandbox"
   ],
-  "next_task": "Extend the toolkit with an offline BACnet point inventory validator using existing bacnet_oid numeric bounds, caller-declared device identifiers, duplicate (device, object identifier) detection and explicit nonblank unit labels. Use bounded synthetic JSON and actual CLI tests; do not infer assigned object types, unit correctness, device uniqueness across networks, protocol compatibility or authorization.",
+  "next_task": "Reproduce whether cert_links.py CLI runtime input/read errors expose input fragments or filesystem paths using synthetic invalid UTF-8 and missing-file fixtures. If confirmed, replace raw runtime exception text with a fixed diagnostic, preserving argparse usage errors, API behavior, exit2/no partial JSON and immutable inputs; add actual CLI regressions.",
   "lessons": [
     "Engineering freshness cannot substitute for actual runtime execution or source-data freshness.",
     "Select the exact repository publication receipt; harness tests also emit example receipts.",
@@ -302,15 +291,11 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh state health",
-      "baseline39 and failing encoding regression",
-      "local43/17 CLI0/2",
-      "public bytes hosted43",
-      "fresh deployed report verified at publication commit"
+      "fresh health and runtime age inspection"
     ],
     "blocked": [],
     "pending": [],
-    "next": "Extend the toolkit with an offline BACnet point inventory validator using existing bacnet_oid numeric bounds, caller-declared device identifiers, duplicate (device, object identifier) detection and explicit nonblank unit labels. Use bounded synthetic JSON and actual CLI tests; do not infer assigned object types, unit correctness, device uniqueness across networks, protocol compatibility or authorization."
+    "next": "Reproduce whether cert_links.py CLI runtime input/read errors expose input fragments or filesystem paths using synthetic invalid UTF-8 and missing-file fixtures. If confirmed, replace raw runtime exception text with a fixed diagnostic, preserving argparse usage errors, API behavior, exit2/no partial JSON and immutable inputs; add actual CLI regressions."
   },
   "attempts": {
     "implementation": 1,
@@ -319,16 +304,15 @@
     "browser_publication": 1
   },
   "current_run": {
-    "scope": "HTML input output resource audit",
-    "local_product_tests": 43,
-    "local_harness_tests": 17,
-    "result": "executed checks and deployed report verified",
+    "scope": "health coordination",
+    "local_product_tests": 0,
+    "local_harness_tests": 0,
+    "result": "health inspected",
     "equipment_access": false
   },
   "current_run_health": {
-    "inspected_revision": "7b7ac13e7552c561a33ced0479712027877f4bdb",
+    "inspected_revision": "cd3ddf6d6ad5d9c8263c7a7ed813f97ebca63fe9",
     "latest_completed_ci": "success",
-    "runtime_followup": "completed verified",
     "runtime": {
       "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50584973895",
       "publication_commit": "15819516bed240b8554cb34d4c830971ddddf0db",
@@ -340,6 +324,7 @@
       "result": "success",
       "engineering_fresh": true,
       "exact_commit_bytes_verified": true
-    }
+    },
+    "runtime_followup": "prior receipt remains dated"
   }
 }
