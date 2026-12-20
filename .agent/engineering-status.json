@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T08:16:40.558Z",
+  "checked_at": "2026-12-20T08:19:38.757Z",
   "status": "checked_no_change",
   "inspected_revision": "189fc86841e10434acd3cabd07910b5245720fb9",
-  "execution": "Engineering repository health inspection; prior Actions executions retain original timestamps",
+  "execution": "Engineering health inspection and separately verified deployed execution",
   "checks": [
     {
       "name": "fresh heads instructions ownership issues and CI",
@@ -16,6 +16,10 @@
     {
       "name": "source and publication",
       "result": "no upstream technical source or domain data refresh"
+    },
+    {
+      "name": "deployed verification",
+      "result": "47 product and17 harness passed; report bytes verified at 7293f2c02d992d86366f19109167272e6d029022"
     }
   ],
   "source_freshness": {
@@ -283,16 +287,16 @@
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594813748",
-      "publication_commit": "dca4c6c108023fed02a6caf3d8a27a1cd33dc9a0",
-      "runtime_blob": "2688486a33bf5277570f21b0dcce327468522289",
-      "checked_at": "2026-12-20T07:09:10.058853+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50600946596",
+      "publication_commit": "7293f2c02d992d86366f19109167272e6d029022",
+      "runtime_blob": "c571150dc586464f736f9f37371af12c19d43937",
+      "checked_at": "2026-12-20T08:17:54.562461+00:00",
+      "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
       "result": "success",
-      "status": "checked_no_change",
       "engineering_fresh": true,
-      "engineering_age_seconds": 76.590853,
+      "engineering_age_seconds": 74.004461,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "8a147fa7473274763f965176b5bc065b5c35211e",
@@ -318,12 +322,11 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh heads instructions health latest CI and runtime-age inspection"
+      "fresh heads instructions health latest CI and runtime-age inspection",
+      "deployed product/harness pass and exact publication-commit report bytes verified"
     ],
     "blocked": [],
-    "pending": [
-      "deployed report verification"
-    ],
+    "pending": [],
     "next": "Implement an offline SNMP point-map validator using snmp_oid.parse_oid, caller-declared device and unit labels, device-scoped duplicate detection and deterministic ordering. Add bounded synthetic fixtures and actual CLI checks; no MIB assignment/type/index, network, authentication or device compatibility claim."
   },
   "attempts": {
@@ -337,17 +340,33 @@
     "local_product_tests": 0,
     "local_harness_tests": 0,
     "independent_fetched_product_tests": 0,
-    "result": "health inspected",
+    "result": "health inspected; deployed product and17 harness checks passed with exact runtime bytes verified",
     "equipment_access": false
   },
   "current_run_health": {
     "inspected_revision": "189fc86841e10434acd3cabd07910b5245720fb9",
     "latest_completed_ci": "success",
-    "runtime_followup": "pending current deployment verification",
+    "runtime_followup": "completed verified",
     "coordination": {
       "ercot_mcp_domain_checked_at": "2026-12-20T07:24:42.594692+00:00",
       "ercot_queue_domain_checked_at": "2026-12-16T07:31:43.925527+00:00",
-      "ercot_queue_gap": "separate owner domain checkpoint older than2hours; latest workflow success does not refresh domain evidence"
+      "ercot_queue_gap": "separate owner domain checkpoint older than2hours; latest workflow success does not refresh domain evidence",
+      "issue": "https://github.com/sp33dracerx/ercot-queue-explorer/issues/1",
+      "queue_runtime_report_checked_at": "2026-12-20T08:05:13.168288+00:00",
+      "queue_runtime_blob": "a9f2063e80da1df0d04f8a8161c00bfb60fce59c"
+    },
+    "runtime": {
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50600946596",
+      "publication_commit": "7293f2c02d992d86366f19109167272e6d029022",
+      "runtime_blob": "c571150dc586464f736f9f37371af12c19d43937",
+      "checked_at": "2026-12-20T08:17:54.562461+00:00",
+      "status": "checked_no_change",
+      "product_tests": 47,
+      "harness_tests": 17,
+      "result": "success",
+      "engineering_fresh": true,
+      "engineering_age_seconds": 74.004461,
+      "exact_commit_bytes_verified": true
     }
   }
 }
