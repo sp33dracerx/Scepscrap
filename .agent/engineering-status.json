@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T12:10:25.308Z",
+  "checked_at": "2026-12-20T12:13:21.217Z",
   "status": "checked_no_change",
   "inspected_revision": "f5fb51ca7f39ff7ced2a3dfb7e3e1714eda4a7ec",
-  "execution": "Engineering health inspection; prior runtime execution times retained",
+  "execution": "Engineering health inspection and separately verified deployed execution",
   "checks": [
     {
       "name": "current repository health",
@@ -16,6 +16,10 @@
     {
       "name": "source and applicability",
       "result": "no upstream source-data refresh claimed"
+    },
+    {
+      "name": "deployed verification",
+      "result": "47 product and17 harness passed; exact runtime bytes verified at 265e876bec414600dbc5e0531b952d2f9c6c954f"
     }
   ],
   "source_freshness": {
@@ -283,16 +287,16 @@
   "publication": {
     "status": "published_verified",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50612415196",
-      "publication_commit": "6e68e85bf3c3cdf5841ed89372b67eda9f21b20e",
-      "runtime_blob": "04e69792ddac72fcb805892c98b764439bec3f32",
-      "checked_at": "2026-12-20T10:18:10.860438+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50623407710",
+      "publication_commit": "265e876bec414600dbc5e0531b952d2f9c6c954f",
+      "runtime_blob": "e5d774fc72a0801f9598d02590ce28630c8c5aec",
+      "checked_at": "2026-12-20T12:11:46.935955+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
       "result": "success",
       "engineering_fresh": true,
-      "engineering_age_seconds": 78.589438,
+      "engineering_age_seconds": 81.627955,
       "exact_commit_bytes_verified": true
     },
     "source_commit": "8a147fa7473274763f965176b5bc065b5c35211e",
@@ -318,12 +322,11 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh heads instructions CI and runtime-age inspection"
+      "fresh heads instructions CI and runtime-age inspection",
+      "deployed product/17 harness pass and exact publication-commit runtime report bytes verified"
     ],
     "blocked": [],
-    "pending": [
-      "deployed runtime verification"
-    ],
+    "pending": [],
     "next": "Audit the forward cooling_uncertainty.py correlated temperature-difference path for cancellation and underflow using independent high-precision sensitivity references. Reproduce any concrete defect before a bounded correction; preserve interval versus standard semantics, explicit correlation assumptions and no physical equipment/coverage guarantees."
   },
   "attempts": {
@@ -336,14 +339,34 @@
     "local_product_tests": 0,
     "local_harness_tests": 0,
     "independent_fetched_tests": 0,
-    "result": "health inspected",
+    "result": "health inspected and deployed product/17 harness passed with exact publication-commit runtime report verified",
     "equipment_access": false
   },
   "current_run_health": {
     "inspected_revision": "f5fb51ca7f39ff7ced2a3dfb7e3e1714eda4a7ec",
     "latest_completed_ci": "success",
-    "runtime_followup": "pending refresh and verification",
+    "runtime_followup": "completed verified",
     "coordination_issue": "https://github.com/sp33dracerx/ercot-queue-explorer/issues/1",
-    "coordination_status": "existing owner issue; no duplicate or other-owner file edits"
+    "coordination_status": "existing owner issue; no duplicate or other-owner file edits",
+    "runtime": {
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50623407710",
+      "publication_commit": "265e876bec414600dbc5e0531b952d2f9c6c954f",
+      "runtime_blob": "e5d774fc72a0801f9598d02590ce28630c8c5aec",
+      "checked_at": "2026-12-20T12:11:46.935955+00:00",
+      "status": "checked_no_change",
+      "product_tests": 47,
+      "harness_tests": 17,
+      "result": "success",
+      "engineering_fresh": true,
+      "engineering_age_seconds": 81.627955,
+      "exact_commit_bytes_verified": true
+    },
+    "coordination": {
+      "issue": "https://github.com/sp33dracerx/ercot-queue-explorer/issues/1",
+      "state": "open",
+      "mcp_domain_checked_at": "2026-12-20T11:30:54.690291+00:00",
+      "queue_domain_checked_at": "2026-12-16T07:31:43.925527+00:00",
+      "gap": "Separate-owner stale queue domain checkpoint; no duplicate issue or other-owner file edits"
+    }
   }
 }
