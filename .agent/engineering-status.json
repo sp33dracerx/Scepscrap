@@ -1,33 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T03:10:26.098Z",
+  "checked_at": "2026-12-21T04:08:52.620Z",
   "status": "checked_no_change",
-  "inspected_revision": "707c028c6ff4916e53987afd829fecb043239adf",
+  "inspected_revision": "2cc095ca828e49ab351e3fa0989ec379ada88a81",
   "execution": "engineering",
   "checks": [
     {
       "name": "owned health",
-      "result": "Fresh ownership/nonarchived head, instructions/state/issues0/latest CI success inspected"
+      "result": "Fresh owned/nonarchived head, instructions/checkpoint/issues0 and latest successful CI inspected"
     },
     {
-      "name": "fresh deployed verification",
-      "result": "success",
+      "name": "original-time runtime read",
       "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50719090515",
-      "publication_commit": "707c028c6ff4916e53987afd829fecb043239adf",
-      "runtime_blob": "70fe561333bcce43c533855de728076056573816",
-      "checked_at": "2026-12-21T03:09:12.337785+00:00",
-      "status": "checked_no_change",
-      "product_tests": 47,
-      "harness_tests": 17,
-      "engineering_fresh": true,
-      "publication_parent_scope_bytes_verified": true
+      "executed_at": "2026-12-21T03:09:12.337785+00:00",
+      "result": "Existing recent report passed; no new local/deployed product run this invocation"
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Repository health read checks only; no source freshness/local product rerun; old evidence retains execution times."
+    "description": "Health reads only; no new source freshness/local product run; historical evidence retains actual execution times."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
@@ -283,22 +276,10 @@
     }
   },
   "publication": {
-    "status": "published_verified",
+    "status": "published_product_verified",
     "scope": "Only assigned engineering-status.json",
-    "checkpoint_receipt": "Verify proposed bytes after publication; record final receipt in toolkit checkpoint",
-    "runtime_followup": "Completed fresh execution and exact-publication report verification",
-    "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50719090515",
-      "publication_commit": "707c028c6ff4916e53987afd829fecb043239adf",
-      "runtime_blob": "70fe561333bcce43c533855de728076056573816",
-      "checked_at": "2026-12-21T03:09:12.337785+00:00",
-      "status": "checked_no_change",
-      "product_tests": 47,
-      "harness_tests": 17,
-      "engineering_fresh": true,
-      "result": "success",
-      "publication_parent_scope_bytes_verified": true
-    }
+    "checkpoint_receipt": "Verify proposed bytes after publication; final receipts in toolkit checkpoint",
+    "runtime_followup": "Existing inventory03:09UTC original execution retained"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -310,11 +291,11 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh heads instructions issues CI and original runtime inspection",
-      "checkpoint fingerprints verified",
-      "fresh deployed tests/log/parent/scope/bytes verified"
+      "fresh head instructions issues CI and runtime inspection"
     ],
-    "pending": [],
+    "pending": [
+      "checkpoint bytes"
+    ],
     "blocked": [],
     "next": "Recheck owned head, product CI and hourly runtime report while preserving existing domain backlog."
   },
@@ -323,15 +304,13 @@
     "publication": "Authorized browser guarded checkpoint edit"
   },
   "current_run": {
-    "scope": "Assigned health and checkpoint maintenance",
-    "result": "Fresh deployed47/17 and exact-publication report verified",
-    "equipment_access": false,
-    "deployed_product_tests": 47,
-    "deployed_harness_tests": 17
+    "scope": "Assigned repository health and checkpoint maintenance",
+    "result": "Health passed; original recent inventory runtime inspected",
+    "equipment_access": false
   },
   "current_run_health": {
     "other_owner_paths_modified": false,
-    "toolkit_improvement": "Battery privacy fix;548/17 local, public bytes/fetched3/hosted passed",
-    "next_toolkit_task": "Audit ac_capacity.py voltage-reference, phase and power-factor calculations using independent analytical fixtures and actual CLI checks. Reproduce a concrete defect before changing behavior; preserve caller-supplied usable ratings and no universal load factor or compliance claim."
+    "toolkit_improvement": "AC CLI privacy fix,551/17 local, public bytes/fetched3/hosted passed",
+    "next_toolkit_task": "Audit pump_power.py hydraulic, shaft and electrical power boundaries with independent analytical fixtures, efficiency endpoints and actual CLI checks. Reproduce a concrete defect before changing behavior; preserve caller-declared fluid properties and no equipment sizing or control claim."
   }
 }
