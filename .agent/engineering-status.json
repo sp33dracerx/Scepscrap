@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T06:19:01.714Z",
+  "checked_at": "2026-12-21T07:09:26.426Z",
   "status": "checked_no_change",
-  "inspected_revision": "8382c4bf09906eb8b1f38d425941d33c32e93c84",
+  "inspected_revision": "d51cf3f7a80ca43e980a0859d1a6b19352aef538",
   "execution": "engineering",
   "checks": [
     {
@@ -10,17 +10,9 @@
       "result": "Fresh owned nonarchived head, instructions/state/issues0 and latest successful CI inspected"
     },
     {
-      "name": "existing deployed verification",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50739059003",
-      "publication_commit": "8382c4bf09906eb8b1f38d425941d33c32e93c84",
-      "runtime_blob": "5fdb7c67ed6316f7e1487b86dee181d3c0757a3a",
-      "checked_at": "2026-12-21T05:57:04.297968+00:00",
-      "status": "checked_no_change",
-      "product_tests": 47,
-      "harness_tests": 17,
-      "engineering_fresh": true,
-      "publication_parent_scope_bytes_verified": true,
-      "result": "Inspected actual scheduled execution with original time; no new local product execution"
+      "name": "original-time runtime inspection",
+      "executed_at": "2026-12-21T05:57:04.297968+00:00",
+      "result": "Existing recent passing runtime inspected; no new local or deployed product execution in this invocation"
     }
   ],
   "source_freshness": {
@@ -294,10 +286,10 @@
     }
   },
   "publication": {
-    "status": "published_verified",
-    "scope": "Only assigned engineering-status.json",
-    "checkpoint_receipt": "Verify proposed bytes after publication; final receipts in toolkit checkpoint",
-    "runtime_followup": "Recent scheduled runtime verified at original05:57UTC execution time",
+    "status": "published_product_verified",
+    "scope": "Only engineering-status.json",
+    "checkpoint_receipt": "Verify public proposed bytes; final receipts in toolkit checkpoint",
+    "runtime_followup": "Original execution time retained; heartbeat is not product execution",
     "runtime": {
       "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50739059003",
       "publication_commit": "8382c4bf09906eb8b1f38d425941d33c32e93c84",
@@ -320,11 +312,10 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh heads instructions issues CI and runtime reads",
-      "actual scheduled log parent scope bytes verified"
+      "fresh heads instructions issues CI runtime reads"
     ],
     "pending": [
-      "checkpoint bytes"
+      "checkpoint byte verification"
     ],
     "blocked": [],
     "next": "Recheck owned head, product CI and hourly runtime report while preserving existing domain backlog."
@@ -335,14 +326,12 @@
   },
   "current_run": {
     "scope": "Assigned health/checkpoint maintenance",
-    "result": "Recent scheduled47/17 and log/parent/scope/bytes verified",
-    "equipment_access": false,
-    "deployed_product_tests": 47,
-    "deployed_harness_tests": 17
+    "result": "Fresh health and original-time recent runtime inspection",
+    "equipment_access": false
   },
   "current_run_health": {
     "other_owner_paths_modified": false,
-    "toolkit_improvement": "Independent cooling regression audit;558/17 local, public bytes/fetched4/hosted558 passed",
-    "next_toolkit_task": "Audit heat_exchanger.py parallel/counterflow terminal approaches, equal/near-equal LMTD limits and UA units with independent high-precision analytical fixtures and actual CLI checks. Reproduce a concrete defect before changing behavior; preserve explicit unsupported-physical-validity and no equipment-sizing or control claims."
+    "toolkit_improvement": "Exchanger regression audit;561/17 local, public bytes/fetched3/hosted561 pass",
+    "next_toolkit_task": "Audit mixing.py two-stream heat-capacity weighting and conservation with independent exact fixtures, zero-flow boundaries, stream permutation and actual CLI checks. Reproduce a concrete defect before changing behavior; preserve constant-property assumptions and no equipment-control or fluid-compatibility claim."
   }
 }
