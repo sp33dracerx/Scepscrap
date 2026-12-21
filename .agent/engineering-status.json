@@ -1,29 +1,27 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T23:10:35.953Z",
+  "checked_at": "2026-12-21T00:19:07.577Z",
   "status": "checked_no_change",
-  "inspected_revision": "1c40af493f9da3b9d977d37d5e261cf7ac581038",
+  "inspected_revision": "27996bd8915a1dd86ab33418894a1e1816eb9a27",
   "execution": "engineering",
   "checks": [
     {
       "name": "owned repository health",
-      "result": "Fresh owned nonarchived head/instructions/state inspected; assigned issues0 and latest completed CI passed"
+      "result": "Fresh owner/nonarchived head, applicable instructions, own checkpoint and runtime inspected; open issues0; latest completed CI passed",
+      "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50693006718"
     },
     {
-      "name": "actual engineering checks",
-      "result": "Head/instructions/CI and original runtime timestamp inspected; no local product rerun claimed. Fresh deployed followup pending."
-    },
-    {
-      "name": "fresh deployed runtime",
-      "result": "Product47 and harness17 passed; own engineering fresh; exact publication report verified",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50692810128"
+      "name": "existing deployed runtime inspected",
+      "result": "Existing report checks exit0 and engineering fresh at actual execution; no new local product execution this run",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50696316289",
+      "executed_at": "2026-12-20T23:43:30.448731+00:00"
     }
   ],
   "source_freshness": {
     "measurement_time": null,
     "publication_time": null,
     "fetch_time": null,
-    "description": "Repository health only; no domain source-data refresh"
+    "description": "Repository health inspection only; no live source data or new domain freshness claim. Existing evidence retains original execution and source review times."
   },
   "evidence": {
     "runtime_report_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50630348504",
@@ -280,26 +278,11 @@
     }
   },
   "publication": {
-    "status": "published_verified",
-    "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50692810128",
-      "publication_commit": "1c40af493f9da3b9d977d37d5e261cf7ac581038",
-      "runtime_blob": "29a5db26568ca0980d5af030c31237e92c1b7043",
-      "checked_at": "2026-12-20T23:09:18.559077+00:00",
-      "status": "checked_no_change",
-      "product_tests": 47,
-      "harness_tests": 17,
-      "result": "success",
-      "engineering_fresh": true,
-      "engineering_age_seconds": 70.054077,
-      "exact_commit_bytes_verified": true
-    },
-    "source_commit": "8a147fa7473274763f965176b5bc065b5c35211e",
-    "test_commit": "8a147fa7473274763f965176b5bc065b5c35211e",
-    "ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50594522754",
-    "source_blob": "ffd77245198ccdc31f76bff8992eefd40210e9a5",
-    "test_blob": "f432df503f8e1969170178f435aea4d1bc6da8ce",
-    "runtime_followup": "Completed fresh deployed execution and exact-publication report verification"
+    "status": "engineering_heartbeat_pending_remote_verification",
+    "inspected_product_ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50693006718",
+    "inspected_runtime": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50696316289",
+    "runtime_execution_time": "2026-12-20T23:43:30.448731+00:00",
+    "scope": "Only assigned engineering-status.json changed; prior product evidence retained"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -311,32 +294,26 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh owned heads instructions health and prior report original timestamp",
-      "fresh engineering heartbeat published",
-      "fresh deployed product/harness and exact-publication report verified"
+      "fresh ownership instructions head issues CI runtime inspection"
     ],
-    "pending": [],
+    "pending": [
+      "heartbeat public byte verification"
+    ],
     "blocked": [],
     "next": "Recheck owned head, product CI and hourly runtime report while preserving existing domain backlog."
   },
   "attempts": {
-    "implementation": 0,
-    "connector": "One capability probe403; no repeated denied writes",
-    "publication": "Authorized signed-in browser, guarded narrow edits and completed commit destinations"
+    "health_inspection": 1,
+    "publication": "Authorized browser guarded engineering checkpoint edit"
   },
   "current_run": {
-    "scope": "Assigned repository health",
-    "local_product_tests": null,
-    "local_harness_tests": null,
-    "fetched_tests": null,
-    "result": "Repository health inspected; fresh deployed product47 and harness17 passed; exact publication report verified; no local product rerun claimed",
-    "equipment_access": false,
-    "deployed_product_tests": 47,
-    "deployed_harness_tests": 17
+    "scope": "Assigned repository health and checkpoint maintenance",
+    "result": "Read-only head/instructions/issues/CI/runtime inspection passed; no product change or new local product run",
+    "equipment_access": false
   },
   "current_run_health": {
-    "assigned": "Three owned repositories inspected; no assigned open issues or latest CI failures",
-    "other_owners": "MCP22:22UTC partial checkpoint inspected; queue checkpoint stale under existing issue1; no duplicate issue or other-owner edit",
-    "other_owner_paths_modified": false
+    "other_owner_paths_modified": false,
+    "toolkit_improvement": "Independent punch-list acceptance audit public;538 product/17 harness local, hosted538 and fetched4 passed",
+    "next_toolkit_task": "Audit waste_heat.py energy balance and parasitic accounting with independent analytical fixtures, zero/coincident demand and actual CLI checks. Reproduce a concrete defect before changing existing behavior; retain offline assumptions and no dispatch."
   }
 }
