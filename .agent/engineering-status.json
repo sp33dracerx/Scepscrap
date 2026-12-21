@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T10:07:18.524Z",
+  "checked_at": "2026-12-21T10:09:12.419Z",
   "status": "checked_no_change",
-  "inspected_revision": "4f811f96f0d1dc134e2f65849ae9256aaab362bf",
+  "inspected_revision": "9724aed210f2b01ced1dc30c7a723581b446fb88",
   "execution": "engineering",
   "checks": [
     {
@@ -13,6 +13,19 @@
       "name": "original-time runtime inspection",
       "executed_at": "2026-12-21T08:16:49.946703+00:00",
       "result": "Existing passing runtime inspected; no local product execution here. Subsequent receipts recorded in toolkit engineering ledger."
+    },
+    {
+      "name": "fresh deployed verification",
+      "result": "success",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50777000219",
+      "publication_commit": "9724aed210f2b01ced1dc30c7a723581b446fb88",
+      "runtime_blob": "536bb2d97bbaa29d1a023661dca5af05a94c9184",
+      "checked_at": "2026-12-21T10:08:30.613771+00:00",
+      "status": "checked_no_change",
+      "product_tests": 47,
+      "harness_tests": 17,
+      "engineering_fresh": true,
+      "publication_parent_scope_bytes_verified": true
     }
   ],
   "source_freshness": {
@@ -283,18 +296,29 @@
       "harness_tests": 17,
       "engineering_fresh": true,
       "publication_parent_scope_bytes_verified": true
+    },
+    "current_deployed_runtime": {
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50777000219",
+      "publication_commit": "9724aed210f2b01ced1dc30c7a723581b446fb88",
+      "runtime_blob": "536bb2d97bbaa29d1a023661dca5af05a94c9184",
+      "checked_at": "2026-12-21T10:08:30.613771+00:00",
+      "status": "checked_no_change",
+      "product_tests": 47,
+      "harness_tests": 17,
+      "engineering_fresh": true,
+      "publication_parent_scope_bytes_verified": true
     }
   },
   "publication": {
-    "status": "published_product_verified",
+    "status": "published_verified",
     "scope": "Only engineering-status.json",
     "checkpoint_receipt": "Verify public bytes; final receipts in toolkit ledger",
-    "runtime_followup": "Original execution times retained; heartbeat is not product execution",
+    "runtime_followup": "Fresh47/17 and exact runtime publication verified",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50739059003",
-      "publication_commit": "8382c4bf09906eb8b1f38d425941d33c32e93c84",
-      "runtime_blob": "5fdb7c67ed6316f7e1487b86dee181d3c0757a3a",
-      "checked_at": "2026-12-21T05:57:04.297968+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50777000219",
+      "publication_commit": "9724aed210f2b01ced1dc30c7a723581b446fb88",
+      "runtime_blob": "536bb2d97bbaa29d1a023661dca5af05a94c9184",
+      "checked_at": "2026-12-21T10:08:30.613771+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
@@ -312,11 +336,11 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh heads instructions issues CI runtime reads"
+      "fresh heads instructions issues CI runtime reads",
+      "checkpoint bytes verified",
+      "fresh runtime checks and publication verified"
     ],
-    "pending": [
-      "checkpoint byte verification"
-    ],
+    "pending": [],
     "blocked": [],
     "next": "Recheck owned head, product CI and hourly runtime report while preserving existing domain backlog."
   },
@@ -326,8 +350,10 @@
   },
   "current_run": {
     "scope": "Assigned health/checkpoint maintenance",
-    "result": "Fresh health and original-time runtime inspection",
-    "equipment_access": false
+    "result": "Fresh deployed47/17 and log parent sole-path bytes verified",
+    "equipment_access": false,
+    "deployed_product_tests": 47,
+    "deployed_harness_tests": 17
   },
   "current_run_health": {
     "other_owner_paths_modified": false,
