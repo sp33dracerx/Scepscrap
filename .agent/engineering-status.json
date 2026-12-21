@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T05:10:12.008Z",
+  "checked_at": "2026-12-21T06:19:01.714Z",
   "status": "checked_no_change",
-  "inspected_revision": "445a1ba725a238f9848aee7d4400eaf783d810b0",
+  "inspected_revision": "8382c4bf09906eb8b1f38d425941d33c32e93c84",
   "execution": "engineering",
   "checks": [
     {
       "name": "owned health",
-      "result": "Fresh owned/nonarchived head, instructions/state/issues0 and latest successful CI inspected"
+      "result": "Fresh owned nonarchived head, instructions/state/issues0 and latest successful CI inspected"
     },
     {
-      "name": "fresh deployed verification",
-      "result": "success",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50732987688",
-      "publication_commit": "445a1ba725a238f9848aee7d4400eaf783d810b0",
-      "runtime_blob": "812eebe00e522790598570b540c7b1fdc4460b27",
-      "checked_at": "2026-12-21T05:09:05.857603+00:00",
+      "name": "existing deployed verification",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50739059003",
+      "publication_commit": "8382c4bf09906eb8b1f38d425941d33c32e93c84",
+      "runtime_blob": "5fdb7c67ed6316f7e1487b86dee181d3c0757a3a",
+      "checked_at": "2026-12-21T05:57:04.297968+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
       "engineering_fresh": true,
-      "publication_parent_scope_bytes_verified": true
+      "publication_parent_scope_bytes_verified": true,
+      "result": "Inspected actual scheduled execution with original time; no new local product execution"
     }
   ],
   "source_freshness": {
@@ -280,23 +280,33 @@
         "engineering_age_seconds": 76.590853,
         "exact_commit_bytes_verified": true
       }
+    },
+    "current_scheduled_runtime": {
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50739059003",
+      "publication_commit": "8382c4bf09906eb8b1f38d425941d33c32e93c84",
+      "runtime_blob": "5fdb7c67ed6316f7e1487b86dee181d3c0757a3a",
+      "checked_at": "2026-12-21T05:57:04.297968+00:00",
+      "status": "checked_no_change",
+      "product_tests": 47,
+      "harness_tests": 17,
+      "engineering_fresh": true,
+      "publication_parent_scope_bytes_verified": true
     }
   },
   "publication": {
     "status": "published_verified",
     "scope": "Only assigned engineering-status.json",
     "checkpoint_receipt": "Verify proposed bytes after publication; final receipts in toolkit checkpoint",
-    "runtime_followup": "Completed fresh execution and exact-publication report verification",
+    "runtime_followup": "Recent scheduled runtime verified at original05:57UTC execution time",
     "runtime": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50732987688",
-      "publication_commit": "445a1ba725a238f9848aee7d4400eaf783d810b0",
-      "runtime_blob": "812eebe00e522790598570b540c7b1fdc4460b27",
-      "checked_at": "2026-12-21T05:09:05.857603+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50739059003",
+      "publication_commit": "8382c4bf09906eb8b1f38d425941d33c32e93c84",
+      "runtime_blob": "5fdb7c67ed6316f7e1487b86dee181d3c0757a3a",
+      "checked_at": "2026-12-21T05:57:04.297968+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
       "engineering_fresh": true,
-      "result": "success",
       "publication_parent_scope_bytes_verified": true
     }
   },
@@ -311,10 +321,11 @@
   "task_graph": {
     "completed": [
       "fresh heads instructions issues CI and runtime reads",
-      "checkpoint fingerprints verified",
-      "fresh deployed tests and log/parent/scope/bytes verified"
+      "actual scheduled log parent scope bytes verified"
     ],
-    "pending": [],
+    "pending": [
+      "checkpoint bytes"
+    ],
     "blocked": [],
     "next": "Recheck owned head, product CI and hourly runtime report while preserving existing domain backlog."
   },
@@ -324,14 +335,14 @@
   },
   "current_run": {
     "scope": "Assigned health/checkpoint maintenance",
-    "result": "Fresh deployed47/17 and exact-publication report verified",
+    "result": "Recent scheduled47/17 and log/parent/scope/bytes verified",
     "equipment_access": false,
     "deployed_product_tests": 47,
     "deployed_harness_tests": 17
   },
   "current_run_health": {
     "other_owner_paths_modified": false,
-    "toolkit_improvement": "Pump-power CLI privacy;554/17 local, public bytes/fetched3/hosted passed",
-    "next_toolkit_task": "Audit cooling.py sensible heat/flow direction, explicit fluid properties and numerical-range handling with independent analytical fixtures and actual CLI checks. Reproduce a concrete defect before changing behavior; preserve fluid assumptions and no equipment sizing or control claim."
+    "toolkit_improvement": "Independent cooling regression audit;558/17 local, public bytes/fetched4/hosted558 passed",
+    "next_toolkit_task": "Audit heat_exchanger.py parallel/counterflow terminal approaches, equal/near-equal LMTD limits and UA units with independent high-precision analytical fixtures and actual CLI checks. Reproduce a concrete defect before changing behavior; preserve explicit unsupported-physical-validity and no equipment-sizing or control claims."
   }
 }
