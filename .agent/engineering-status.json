@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T00:19:07.577Z",
+  "checked_at": "2026-12-21T00:22:29.356Z",
   "status": "checked_no_change",
-  "inspected_revision": "27996bd8915a1dd86ab33418894a1e1816eb9a27",
+  "inspected_revision": "f257a551853c6fabc02d9677f9f2f7352f40f052",
   "execution": "engineering",
   "checks": [
     {
@@ -278,11 +278,13 @@
     }
   },
   "publication": {
-    "status": "engineering_heartbeat_pending_remote_verification",
+    "status": "published_verified",
     "inspected_product_ci": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50693006718",
     "inspected_runtime": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50696316289",
     "runtime_execution_time": "2026-12-20T23:43:30.448731+00:00",
-    "scope": "Only assigned engineering-status.json changed; prior product evidence retained"
+    "scope": "Assigned engineering-status.json only; exact proposed bytes verified at prior public head. This receipt is additive; product evidence retains original execution times.",
+    "verified_engineering_blob": "e190bf40cb8be4257036a7c489202a84cedece97",
+    "verified_engineering_revision": "f257a551853c6fabc02d9677f9f2f7352f40f052"
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -294,11 +296,10 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh ownership instructions head issues CI runtime inspection"
+      "fresh ownership instructions head issues CI runtime inspection",
+      "published engineering bytes match proposed fingerprint and only assigned checkpoint path changed"
     ],
-    "pending": [
-      "heartbeat public byte verification"
-    ],
+    "pending": [],
     "blocked": [],
     "next": "Recheck owned head, product CI and hourly runtime report while preserving existing domain backlog."
   },
