@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T07:09:26.426Z",
+  "checked_at": "2026-12-21T08:15:03.103Z",
   "status": "checked_no_change",
-  "inspected_revision": "d51cf3f7a80ca43e980a0859d1a6b19352aef538",
+  "inspected_revision": "93f174d0fa202975b10180c85869cbe4f2f2bdb5",
   "execution": "engineering",
   "checks": [
     {
@@ -10,9 +10,9 @@
       "result": "Fresh owned nonarchived head, instructions/state/issues0 and latest successful CI inspected"
     },
     {
-      "name": "original-time runtime inspection",
+      "name": "original runtime inspection",
       "executed_at": "2026-12-21T05:57:04.297968+00:00",
-      "result": "Existing recent passing runtime inspected; no new local or deployed product execution in this invocation"
+      "result": "Existing passing runtime read at original time; fresh execution will be checked separately. No local product suite executed here."
     }
   ],
   "source_freshness": {
@@ -288,7 +288,7 @@
   "publication": {
     "status": "published_product_verified",
     "scope": "Only engineering-status.json",
-    "checkpoint_receipt": "Verify public proposed bytes; final receipts in toolkit checkpoint",
+    "checkpoint_receipt": "Public bytes verified separately; latest subsequent runtime receipts recorded in toolkit engineering ledger",
     "runtime_followup": "Original execution time retained; heartbeat is not product execution",
     "runtime": {
       "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50739059003",
@@ -326,12 +326,12 @@
   },
   "current_run": {
     "scope": "Assigned health/checkpoint maintenance",
-    "result": "Fresh health and original-time recent runtime inspection",
+    "result": "Fresh health and original-time runtime inspection; subsequent runtime receipts in toolkit ledger",
     "equipment_access": false
   },
   "current_run_health": {
     "other_owner_paths_modified": false,
-    "toolkit_improvement": "Exchanger regression audit;561/17 local, public bytes/fetched3/hosted561 pass",
-    "next_toolkit_task": "Audit mixing.py two-stream heat-capacity weighting and conservation with independent exact fixtures, zero-flow boundaries, stream permutation and actual CLI checks. Reproduce a concrete defect before changing behavior; preserve constant-property assumptions and no equipment-control or fluid-compatibility claim."
+    "toolkit_improvement": "Independent mixing regression audit;564/17 local, public bytes/fetched3/hosted564 pass",
+    "next_toolkit_task": "Audit water_balance.py fill-spill-withdraw conservation, capacity/pump limits and outage behavior with an independent integer ledger, multi-interval fixtures and actual CLI checks. Reproduce a concrete defect before changing behavior; preserve declared interval ordering and no physical-validation or actuation claim."
   }
 }
