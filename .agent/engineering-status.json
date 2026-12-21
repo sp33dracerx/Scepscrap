@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T03:08:11.325Z",
+  "checked_at": "2026-12-21T03:10:26.098Z",
   "status": "checked_no_change",
-  "inspected_revision": "abafcc2f747ef5c09a04c9695805f830a79ff481",
+  "inspected_revision": "707c028c6ff4916e53987afd829fecb043239adf",
   "execution": "engineering",
   "checks": [
     {
@@ -10,10 +10,17 @@
       "result": "Fresh ownership/nonarchived head, instructions/state/issues0/latest CI success inspected"
     },
     {
-      "name": "original-time runtime read",
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50706113218",
-      "executed_at": "2026-12-21T01:14:31.361275+00:00",
-      "result": "Inventory report nearing2h; fresh deployed follow-up pending"
+      "name": "fresh deployed verification",
+      "result": "success",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50719090515",
+      "publication_commit": "707c028c6ff4916e53987afd829fecb043239adf",
+      "runtime_blob": "70fe561333bcce43c533855de728076056573816",
+      "checked_at": "2026-12-21T03:09:12.337785+00:00",
+      "status": "checked_no_change",
+      "product_tests": 47,
+      "harness_tests": 17,
+      "engineering_fresh": true,
+      "publication_parent_scope_bytes_verified": true
     }
   ],
   "source_freshness": {
@@ -169,10 +176,10 @@
       "runtime_checked_at": "2026-12-17T06:13:47.598966+00:00"
     },
     "current_runtime_verification": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50706113218",
-      "publication_commit": "9591b89845064dc371ffec83a40aed0a7736330d",
-      "runtime_blob": "45162b01397ce69943f7f96a26e92ae16421a7b8",
-      "checked_at": "2026-12-21T01:14:31.361275+00:00",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50719090515",
+      "publication_commit": "707c028c6ff4916e53987afd829fecb043239adf",
+      "runtime_blob": "70fe561333bcce43c533855de728076056573816",
+      "checked_at": "2026-12-21T03:09:12.337785+00:00",
       "status": "checked_no_change",
       "product_tests": 47,
       "harness_tests": 17,
@@ -276,10 +283,22 @@
     }
   },
   "publication": {
-    "status": "published_product_verified",
+    "status": "published_verified",
     "scope": "Only assigned engineering-status.json",
     "checkpoint_receipt": "Verify proposed bytes after publication; record final receipt in toolkit checkpoint",
-    "runtime_followup": "Fresh inventory pending"
+    "runtime_followup": "Completed fresh execution and exact-publication report verification",
+    "runtime": {
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/50719090515",
+      "publication_commit": "707c028c6ff4916e53987afd829fecb043239adf",
+      "runtime_blob": "70fe561333bcce43c533855de728076056573816",
+      "checked_at": "2026-12-21T03:09:12.337785+00:00",
+      "status": "checked_no_change",
+      "product_tests": 47,
+      "harness_tests": 17,
+      "engineering_fresh": true,
+      "result": "success",
+      "publication_parent_scope_bytes_verified": true
+    }
   },
   "unresolved_gaps": [
     "Strict original envelope subset, not RFC parser conformance",
@@ -291,12 +310,11 @@
   ],
   "task_graph": {
     "completed": [
-      "fresh heads instructions issues CI and original runtime inspection"
+      "fresh heads instructions issues CI and original runtime inspection",
+      "checkpoint fingerprints verified",
+      "fresh deployed tests/log/parent/scope/bytes verified"
     ],
-    "pending": [
-      "engineering checkpoint byte verification",
-      "fresh inventory execution"
-    ],
+    "pending": [],
     "blocked": [],
     "next": "Recheck owned head, product CI and hourly runtime report while preserving existing domain backlog."
   },
@@ -306,8 +324,10 @@
   },
   "current_run": {
     "scope": "Assigned health and checkpoint maintenance",
-    "result": "Health passed; inventory deployed follow-up pending",
-    "equipment_access": false
+    "result": "Fresh deployed47/17 and exact-publication report verified",
+    "equipment_access": false,
+    "deployed_product_tests": 47,
+    "deployed_harness_tests": 17
   },
   "current_run_health": {
     "other_owner_paths_modified": false,
