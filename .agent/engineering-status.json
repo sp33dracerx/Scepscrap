@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T13:04:42.667Z",
+  "checked_at": "2026-12-29T12:31:15.639Z",
   "status": "checked_no_change",
-  "inspected_revision": "d48599f2431d2685f0743faef1debfd525c9d4c7",
+  "inspected_revision": "ba969d4175c334e1fed91f890ffc69cd5ce68560",
   "execution": "engineering",
   "checks": [
     {
@@ -32,6 +32,12 @@
       "result": "Owner/nonarchived head, instructions/handoff/checkpoint, zero open issues and latest successful workflow inspected. No local inventory tests or source changes in this review.",
       "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/52271223834",
       "workflow_updated_at": "2026-12-28T09:59:42Z"
+    },
+    {
+      "name": "Repository health review",
+      "result": "Current owned nonarchived head, instructions/handoff/status, zero open issues and latest successful workflow inspected. No new source changes or local product execution.",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/52443667317",
+      "workflow_updated_at": "2026-12-29T03:47:46Z"
     }
   ],
   "source_freshness": {
@@ -315,10 +321,10 @@
       "publication_parent_scope_bytes_verified": true
     },
     "health_review": {
-      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/52271223834",
+      "workflow_run": "https://github.com/sp33dracerx/Scepscrap/actions/runs/52443667317",
       "source_change": false,
       "local_product_execution": false,
-      "scope": "Read health; existing backlog and limitations retained"
+      "scope": "Health metadata only; prior behavioral evidence and backlog retained"
     }
   },
   "publication": {
